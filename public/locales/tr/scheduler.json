@@ -1,0 +1,44 @@
+{
+     "title": "Zamanlayıcı",
+     "refresh": {
+          "original": "Yenile",
+          "loading": "Yenileniyor..."
+     },
+     "clear-jobs": "Görevleri Temizle",
+     "form": {
+          "title": "Tarama zamanla",
+          "interval": {
+               "label": "Aralık",
+               "values": {
+                    "daily": "Günlük",
+                    "weekly": "Haftalık",
+                    "monthly": "Aylık"
+               },
+               "placeholder": "Görev Aralığı Seçin"
+          },
+          "scan-type": {
+               "label": "Tarama Türü",
+               "placeholder": "Tarama Türü Seçin"
+          },
+          "days": {
+               "label": "Haftanın günü",
+               "values": {
+                    "mon": "Pazartesi",
+                    "tue": "Salı",
+                    "wed": "Çarşamba",
+                    "thu": "Perşembe",
+                    "fri": "Cuma",
+                    "sat": "Cumartesi",
+                    "sun": "Pazar"
+               },
+               "placeholder": "Haftanın bir gününü seçin"
+          },
+          "hour": "Saat",
+          "minute": "Dakika",
+          "button": {
+               "pending": "Lütfen Bekleyin...",
+               "original": "Zamanla"
+          },
+          "scheduled-time": "Zamanlanan Saat: {{time}}"
+     }
+}

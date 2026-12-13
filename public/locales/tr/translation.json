@@ -1,0 +1,35 @@
+{
+     "sidebar": {
+          "overview": "Genel Bakış",
+          "scan": "Tarama",
+          "quarantine": "Karantina",
+          "history": "Geçmiş",
+          "stats": "İstatistikler",
+          "scheduler": "Zamanlayıcı",
+          "settings": "Ayarlar",
+          "about": "ClamAV GUI Hakkında"
+     },
+     "num-suffix": {
+          "kilo": "B",
+          "million": "Mn",
+          "billion": "Mr",
+          "trillion": "Tn"
+     },
+     "size-suffix": {
+          "byte": "Bayt",
+          "kb": "KB",
+          "mb": "MB",
+          "gb": "GB",
+          "tb": "TB"
+     },
+     "log": {
+          "title": "Günlük",
+          "page-name": "Günlük Görüntüleyici",
+          "log-id": "Günlük Kimliği:",
+          "back": "Geri",
+          "please-wait": "Lütfen bekleyin..."
+     },
+     "splash-screen-text": "Yükleniyor...",
+     "copy-command": "Komutu Kopyala",
+     "date-picker-label": "Bir tarih seçin"
+}

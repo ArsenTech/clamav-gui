@@ -1,0 +1,65 @@
+{
+     "definitions": {
+          "title": "Tanımlar",
+          "status": {
+               "updating": "Tanımlar güncelleniyor...",
+               "checking": "Veritabanı durumu denetleniyor...",
+               "outdated": "Güncelleme Gerekli!",
+               "updated": "Güncel!"
+          },
+          "last-updated": "Son Güncelleme: {{date}}",
+          "update": {
+               "pending": "Güncelleniyor...",
+               "original": "Veritabanını Güncelle"
+          },
+          "exit-codes": [
+               "Virüs tanımları başarıyla güncellendi",
+               "Bazı güncelleme kaynaklarına ulaşılamamış olabilir"
+          ],
+          "clamav-version": "ClamAV v{{engine}}, Veritabanı Sürümü: {{dbVersion}}",
+          "version": "Virüs tanımları veritabanı sürümü"
+     },
+     "gui": {
+          "title": "Arayüz Güncelleyici",
+          "checking": {
+               "main": "Yeni sürüm denetleniyor...",
+               "secondary": "Lütfen Bekleyin..."
+          },
+          "updating": {
+               "main": "Arayüz güncelleniyor...",
+               "secondary": "İçeriklerin indirilmesi tamamlanana kadar lütfen bekleyin..."
+          },
+          "needs-update": {
+               "main": "Yeni Sürüm Mevcut!",
+               "secondary": "İyileştirmeler için arayüzü güncellediğinizden emin olun."
+          },
+          "updated": {
+               "main": "Arayüz Güncel!",
+               "secondary": "Yeni güncelleme yok"
+          },
+          "failed-check": {
+               "main": "Güncellemeler denetlenemedi",
+               "secondary": "Yeni sürümü denetlemek için lütfen daha sonra tekrar deneyin."
+          },
+          "completed": {
+               "main": "Arayüz yeni sürüme güncellendi!",
+               "secondary": "Güncellemeyi tamamlamak için uygulamayı yeniden başlattığınızdan emin olun."
+          },
+          "failed-update": {
+               "main": "Arayüz güncellenemedi",
+               "secondary": "Lütfen daha sonra tekrar deneyin."
+          },
+          "buttons": {
+               "relaunch": "Yeniden Başlat",
+               "update": {
+                    "pending": "Güncelleniyor...",
+                    "original": "Güncelle"
+               },
+               "check": {
+                    "pending": "Denetleniyor...",
+                    "original": "Güncellemeleri Denetle"
+               },
+               "changelog": "Değişiklik Günlüğünü Aç"
+          }
+     }
+}

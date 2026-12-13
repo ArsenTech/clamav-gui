@@ -1,0 +1,92 @@
+{
+     "pagination": {
+          "rows-count": "{{filtered}} satırdan {{selected}} tanesi seçildi.",
+          "row-per-page": "Sayfa başına satır",
+          "page-count": "Sayfa {{index}} / {{count}}",
+          "buttons": {
+               "first": "İlk sayfaya git",
+               "previous": "Önceki sayfaya git",
+               "next": "Sonraki sayfaya git",
+               "last": "Son sayfaya git"
+          }
+     },
+     "view": {
+          "title": "Görünüm",
+          "toggle": "Sütunları aç/kapat"
+     },
+     "filter": {
+          "threats": "Tehditlerde Ara...",
+          "history": {
+               "title": "Duruma Göre Filtrele",
+               "all": "Tümü",
+               "success": "Başarılı",
+               "warning": "Uyarı",
+               "error": "Hata",
+               "acknowledged": "Onaylandı"
+          }
+     },
+     "not-found": {
+          "threats": "Tehdit bulunamadı.",
+          "history": "Kayıt bulunamadı.",
+          "scheduler": "Zamanlanmış tarama bulunamadı."
+     },
+     "heading": {
+          "threats": {
+               "id": "Tehdit Kimliği",
+               "threat": "Tehdit",
+               "path": "Yol",
+               "detected-at": "Algılanma Tarihi"
+          },
+          "quarantine": {
+               "id": "Enfekte Tehdit Kimliği",
+               "quarantined-at": "Karantina Tarihi",
+               "size": "Boyut"
+          },
+          "history": {
+               "id": "Kayıt Kimliği",
+               "timestamp": "Zaman Damgası",
+               "event": "Olay",
+               "details": "Ayrıntılar"
+          },
+          "scheduler": {
+               "job-name": "Görev Adı",
+               "interval": "Aralık",
+               "scan-type": "Tür",
+               "last-scan": "Son Tarama",
+               "next-scan": "Sonraki Tarama"
+          },
+          "status": "Durum",
+          "actions": "İşlemler"
+     },
+     "actions": {
+          "open-menu": "Menüyü aç",
+          "quarantine": "Karantinaya Al",
+          "delete": "Kalıcı olarak sil",
+          "open": "Bulunduğu Klasörü Aç",
+          "scan-now": "Şimdi Tara",
+          "view-log": "Günlüğü Görüntüle",
+          "reveal-log": "Günlük Dosyasını Göster",
+          "restore": "Geri Yükle",
+          "remove-job": "Görevi Kaldır",
+          "view-details": "Ayrıntıları Görüntüle"
+     },
+     "status": {
+          "threats": {
+               "quarantined": "Karantinada",
+               "deleted": "Silindi",
+               "detected": "Algılandı"
+          },
+          "history": {
+               "success": "Başarılı",
+               "warning": "Uyarı",
+               "error": "Hata",
+               "acknowledged": "Onaylandı"
+          }
+     },
+     "interval": {
+          "daily": "Günlük",
+          "weekly": "Haftalık",
+          "monthly": "Aylık"
+     },
+     "mark-as-acknowledged": "Onaylandı Olarak İşaretle"
+}

@@ -1,0 +1,92 @@
+{
+     "actions": {
+          "cancel": "İptal",
+          "clear": "Temizle",
+          "delete": "Sil",
+          "restore": "Geri Yükle",
+          "delete-settings": "Ayarları Sil",
+          "restore-defaults": "Varsayılanlara Sıfırla",
+          "delete-job": "Görevi Kaldır",
+          "clear-jobs": "Görevleri Temizle",
+          "remove": "Kaldır",
+          "stop": "Durdur",
+          "turn-off": "Kapat"
+     },
+     "clear-all": {
+          "title": "Geçmiş temizlensin mi?",
+          "desc": "Bu işlem tüm tarama, güncelleme ve eylem geçmişini silecektir. Günlükler ve karantina öğeleri etkilenmeyecektir."
+     },
+     "clear-acknowledged": {
+          "title": "Onaylanan kayıtlar temizlensin mi?",
+          "desc": "Bu işlem yalnızca onaylanmış geçmiş kayıtlarını silecektir. Çözülmemiş olaylar kalacaktır."
+     },
+     "clear-errors": {
+          "title": "Tüm hatalar temizlensin mi?",
+          "desc": "Bu işlem geçmiş tablosundaki tüm hataları silecektir. Diğer olaylar kalacaktır."
+     },
+     "clear-warnings": {
+          "title": "Tüm uyarılar temizlensin mi?",
+          "desc": "Bu işlem geçmiş tablosundaki tüm uyarıları silecektir. Diğer olaylar kalacaktır."
+     },
+     "clear-last-24h": {
+          "title": "Son 24 saatteki tüm kayıtlar temizlensin mi?",
+          "desc": "Bu işlem son 24 saat içinde eklenen kayıtları silecektir. Diğer olaylar kalacaktır."
+     },
+     "clear-last-7d": {
+          "title": "Son 7 gündeki tüm kayıtlar temizlensin mi?",
+          "desc": "Bu işlem son 7 gün içinde eklenen kayıtları silecektir. Diğer olaylar kalacaktır."
+     },
+     "clear-last-30d": {
+          "title": "Son 30 gündeki tüm kayıtlar temizlensin mi?",
+          "desc": "Bu işlem son 30 gün içinde eklenen kayıtları silecektir. Diğer olaylar kalacaktır."
+     },
+     "restore": {
+          "title": "Bu işlem dosyayı karantinadan geri yükleyecektir.",
+          "desc": "Devam edilsin mi?"
+     },
+     "delete": {
+          "title": "Bu dosyayı kalıcı olarak silmek istediğinizden emin misiniz?",
+          "desc": "Bu işlem geri alınamaz."
+     },
+     "bulk-restore": {
+          "title": "Bu işlem karantinadaki tüm tehditleri geri yükleyecektir.",
+          "desc": "Devam edilsin mi?"
+     },
+     "bulk-delete": {
+          "title": "Karantinadaki tüm tehditleri silmek istediğinizden emin misiniz?",
+          "desc": "Bu işlem geri alınamaz."
+     },
+     "delete-settings": {
+          "title": "Bu işlem tüm ClamAV GUI ayarlarını, istisnaları ve tercihleri kalıcı olarak silecektir.",
+          "desc": "Devam edilsin mi?"
+     },
+     "restore-defaults": {
+          "title": "Bu işlem tüm ClamAV GUI ayarlarını, istisnaları ve tercihleri kalıcı olarak varsayılan değerlere döndürecektir.",
+          "desc": "Devam edilsin mi?"
+     },
+     "delete-threats": {
+          "title": "Bu dosyayı kalıcı olarak silmek istediğinizden emin misiniz?",
+          "desc": "Bu işlem geri alınamaz."
+     },
+     "clear-threats": {
+          "title": "Algılanan tüm tehditleri silmek istediğinizden emin misiniz?",
+          "desc": "Bu işlem geri alınamaz."
+     },
+     "delete-job": {
+          "title": "Bu işlem seçili zamanlanmış tarama görevini kaldıracaktır",
+          "desc": "Devam edilsin mi?"
+     },
+     "clear-jobs": {
+          "title": "Bu işlem tüm zamanlanmış tarama görevlerini kaldıracaktır",
+          "desc": "Devam edilsin mi?"
+     },
+     "scan": {
+          "title": "{{scanName}} durdurulsun mu?",
+          "desc": "Bu işlem tüm tarama sürecini iptal edecek ve tarama seçenekleri menüsüne dönecektir."
+     },
+     "folder-path-form-desc": "Devam edilsin mi?",
+     "real-time-scan": {
+          "title": "Gerçek Zamanlı Taramayı kapatmak istediğinizden emin misiniz?",
+          "desc": "Gerçek zamanlı korumayı devre dışı bırakmak cihazınızı tehditlere açık bırakabilir."
+     }
+}

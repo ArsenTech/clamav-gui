@@ -1,0 +1,53 @@
+{
+     "main-scan": {
+          "name": "Ana Tarama",
+          "desc": "Yaygın konumları şimdi tara"
+     },
+     "full-scan": {
+          "name": "Tam Tarama",
+          "desc": "Her şeyi tara (biraz zaman alabilir)"
+     },
+     "custom-scan": {
+          "name": "Özel Tarama",
+          "desc": "Taramak için bir klasör seçin"
+     },
+     "file-scan": {
+          "name": "Dosya Taraması",
+          "desc": "Taramak için bir dosya seçin"
+     },
+     "quarantine": {
+          "name": "Karantina",
+          "desc": "Yalıtılan zararlı dosyaları görüntüleyin"
+     },
+     "update": {
+          "name": "Güncelle",
+          "desc": "ClamAV veritabanından virüs tanımlarını güncelleyin"
+     },
+     "history": {
+          "name": "Geçmiş",
+          "desc": "ClamAV GUI işlem geçmişini görüntüleyin"
+     },
+     "real-time": {
+          "name": "Gerçek Zamanlı Tarama",
+          "desc": "Yeni oluşturulan dosyaları gerçek zamanlı olarak tarar"
+     },
+     "indicator": {
+          "safe": "Cihaz güvende!",
+          "alert": "Cihaz Risk Altında!",
+          "warning": "Bazı koruma ayarları devre dışı.",
+          "outdated": "Virüs tanımları 7 günden eski. Hemen güncelleyin!",
+          "last-scan": "Son Tarama:",
+          "never-scanned": "Hiç Taranmadı"
+     },
+     "definition": {
+          "title": "Tanımlar: {{status}}",
+          "updated": "Güncel",
+          "outdated": "Güncel Değil",
+          "loading": "Yükleniyor..."
+     },
+     "turn-on-realtime": "Gerçek Zamanlı Taramayı Aç",
+     "dialog-title": {
+          "file": "Taramak için bir dosya seçin",
+          "folder": "Taramak için klasörleri seçin"
+     }
+}

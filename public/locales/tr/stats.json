@@ -1,0 +1,84 @@
+{
+     "title": "İstatistikler",
+     "refresh": {
+          "original": "Antivirüs İstatistiklerini Yenile",
+          "loading": "Yenileniyor..."
+     },
+     "device-info": {
+          "title": "Cihaz Bilgileri",
+          "os": "İşletim Sistemi:",
+          "host-name": "Ana Bilgisayar Adı:"
+     },
+     "loading": "Yükleniyor...",
+     "no-data": "Henüz Veri Yok",
+     "date": {
+          "last-30-secs": "Son 30 Saniye",
+          "last-6-months": "Son 6 Ay"
+     },
+     "disk": {
+          "title": "Sabit Disk",
+          "desc": "Sabit Disk G/Ç",
+          "read-stat": "Okuma: {{read}}/sn",
+          "write-stat": "Yazma: {{write}}/sn",
+          "labels": {
+               "read": "Okuma Hızı",
+               "write": "Yazma Hızı"
+          }
+     },
+     "ram": {
+          "title": "Bellek",
+          "desc": "Mevcut RAM kullanımı",
+          "stat": "{{total}} ({{used}} Kullanılan)",
+          "usage": "Kullanım (%):"
+     },
+     "cpu": {
+          "title": "CPU Etkinliği",
+          "desc": "Temel Frekansa Dayalı Mevcut CPU Etkinliği",
+          "speed-stat": "Hız: {{freq}} GHz",
+          "util-stat": "Kullanım: %{{util}}",
+          "utilization": "Kullanım (%):"
+     },
+     "stat-label": "Tehditler",
+     "threats": {
+          "title": "Tehdit Durumu Özeti",
+          "quarantined": "Karantinada",
+          "skipped": "Atlandı",
+          "deleted": "Temizlendi",
+          "unresolved": "Çözümlenmedi"
+     },
+     "virus-types": {
+          "title": "Zararlı Yazılım Türüne Göre Tehditler",
+          "trojan": "Truva Atı",
+          "ransomware": "Fidye Yazılımı",
+          "spyware": "Casus Yazılım",
+          "rootkit": "Rootkit",
+          "other": "Diğer"
+     },
+     "scan": {
+          "title": "Tarama Türüne Göre Tehditler",
+          "main": "Ana Tarama",
+          "full": "Tam Tarama",
+          "custom": "Özel Tarama",
+          "file": "Dosya Taraması",
+          "real-time": "Gerçek Zamanlı Tarama"
+     },
+     "activity": {
+          "title": "Tarama Etkinliği",
+          "unresolved": "Çözümlenmedi",
+          "resolved": "Çözümlendi"
+     },
+     "month": [
+          "Ocak",
+          "Şubat",
+          "Mart",
+          "Nisan",
+          "Mayıs",
+          "Haziran",
+          "Temmuz",
+          "Ağustos",
+          "Eylül",
+          "Ekim",
+          "Kasım",
+          "Aralık"
+     ]
+}

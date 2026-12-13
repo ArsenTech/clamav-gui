@@ -1,0 +1,209 @@
+{
+     "title": "Ayarlar",
+     "json-settings": "JSON Ayarları",
+     "window-titles": {
+          "general": "Genel Ayarlar",
+          "advanced": "Gelişmiş Ayarlar",
+          "scan": "Tarama Ayarları",
+          "update": "Güncellemeler"
+     },
+     "export": {
+          "button-title": "Ayarları Dışa Aktar",
+          "title": "ClamAV GUI Ayarlarını Dışa Aktar",
+          "success": "Ayarlar başarıyla dışa aktarıldı",
+          "error": "Ayarlar dışa aktarılamadı"
+     },
+     "import": {
+          "button-title": "Ayarları İçe Aktar",
+          "title": "ClamAV GUI Ayarlarını İçe Aktar",
+          "empty-content": "Görünüşe göre ayarlar içeriği büyük ölçüde boş",
+          "success": "Ayarlar başarıyla içe aktarıldı",
+          "error": "Ayarlar içe aktarılamadı"
+     },
+     "scan-profile": {
+          "title": "Etkin Tarama Profili",
+          "main": "Ana Tarama",
+          "custom": "Özel Tarama",
+          "file": "Dosya Taraması"
+     },
+     "tabs": {
+          "general": "Genel",
+          "advanced": "Gelişmiş",
+          "scan": "Tarama",
+          "update": "Güncelleme"
+     },
+     "general": {
+          "appearance": {
+               "title": "Görünüm",
+               "theme": {
+                    "title": "Tema",
+                    "system": "Sistem",
+                    "light": "Açık",
+                    "dark": "Koyu"
+               },
+               "color": {
+                    "title": "Renk",
+                    "blue": "Mavi",
+                    "green": "Yeşil",
+                    "rose": "Gül",
+                    "amber": "Kehribar"
+               }
+          },
+          "date-format": {
+               "title": "Tarih Biçimi",
+               "us": {
+                    "title": "Amerikan",
+                    "format": "aa/gg/yyyy ss:dd:sn"
+               },
+               "eu": {
+                    "title": "Avrupa",
+                    "format": "gg/aa/yyyy ss:dd:sn"
+               },
+               "iso": {
+                    "title": "Uluslararası",
+                    "format": "yyyy-aa-gg ss:dd:sn"
+               }
+          },
+          "ui": {
+               "title": "Kullanıcı Arayüzü",
+               "scheduler-ui": {
+                    "title": "Zamanlayıcı Arayüzünü Etkinleştir",
+                    "desc": "Zamanlayıcı sayfasına erişim sağlar"
+               },
+               "language": {
+                    "title": "Dil",
+                    "desc": "ClamAV GUI'nin arayüz dili"
+               },
+               "badge": {
+                    "title": "Rozet Görünürlüğü",
+                    "desc": "Arayüz rozetlerinde simgeleri veya metni göster",
+                    "placeholder": "Rozet görünürlük türünü seçin",
+                    "options": {
+                         "icon": "Yalnızca Simge",
+                         "icon-text": "Simge ve Metin",
+                         "text": "Yalnızca Metin"
+                    }
+               },
+               "sidebar": {
+                    "title": "Kenar Çubuğu Daraltma Durumu",
+                    "desc": "Bu seçenekle kenar çubuğunun nasıl daraltılacağını denetleyin",
+                    "placeholder": "Daraltma durumu seçin",
+                    "options": {
+                         "off-canvas": "Tuval Dışı Pencere",
+                         "icon": "Simgeye kadar"
+                    }
+               },
+               "reduce-motion": {
+                    "title": "Hareketi Azalt",
+                    "desc": "Uygulama genelindeki geçişleri ve animasyonları azaltarak yanıt hızını artırır."
+               }
+          },
+          "notifs": {
+               "title": "Bildirimler",
+               "scan-start": {
+                    "title": "Tarama Başladığında",
+                    "desc": "Tarama başlatıldığında bildirim gösterir"
+               },
+               "scan-finish": {
+                    "title": "Tarama Tamamlandığında",
+                    "desc": "Tarama tamamlandığında bildirim gösterir"
+               }
+          }
+     },
+     "scan": {
+          "title": "Tarama Ayarları",
+          "desc": "Bu ayarların tümü yalnızca Ana Tarama, Özel Tarama ve Dosya Taramasında uygulanır",
+          "confirm-stop": {
+               "title": "Durdurmayı Onayla",
+               "desc": "Taramayı durdurduğunuzda onay mesajı göster."
+          },
+          "mac-os-exclusion": {
+               "title": "macOS sistem istisnalarını dahil et",
+               "desc": "macOS sistem yollarını istisnalara ekler"
+          },
+          "exclusions": {
+               "title": "Dizin İstisnaları",
+               "add-button": "İstisna ekle",
+               "no-exclusions": "Henüz Klasör İstisnası yok",
+               "form-title": "İstisnalara Dizin Ekle",
+               "modal-title": "Bu işlem dizin yolunu istisnalardan kaldıracaktır"
+          }
+     },
+     "folder-path-form": {
+          "path": "Dizin Yolu",
+          "browse": "Gözat",
+          "add": "Ekle",
+          "close": "Kapat",
+          "dialog-title": "Eklenecek bir klasör yolu seçin"
+     },
+     "advanced": {
+          "title": "Gelişmiş Arayüz Seçenekleri",
+          "desc": "Bazı özellikleri bozabilir ve algılama doğruluğunu düşürebilir",
+          "scan-desc": "Tüm tarama profilleri için gelişmiş seçenekler. Algılama doğruluğunu düşürebilir",
+          "dev-mode": {
+               "title": "Geliştirici Modu",
+               "desc": "Her veride kimliği gösterir. Geliştiriciler için idealdir!"
+          },
+          "real-time-scan": {
+               "title": "Gerçek Zamanlı Tarama",
+               "desc": "Dosyalar oluşturulduğunda veya değiştirildiğinde otomatik olarak tarar."
+          },
+          "behavior": {
+               "title": "Davranış",
+               "desc": "ClamAV GUI diğer durumlarda nasıl davransın?",
+               "placeholder": "ClamAV Davranışı",
+               "choices": {
+                    "balanced": "Dengeli",
+                    "safe": "Güvenli",
+                    "strict": "Sıkı",
+                    "expert": "Uzman"
+               }
+          },
+          "logs": {
+               "title": "Günlükler",
+               "auto-scroll": {
+                    "title": "Metni otomatik kaydır",
+                    "desc": "Yeni bir günlük eklendiğinde günlüğü otomatik olarak kaydırır"
+               },
+               "max-lines": {
+                    "title": "Maksimum Günlük Satırı",
+                    "desc": "Günlüğü belirtilen maksimum satır sayısına kadar gösterir",
+                    "placeholder": "Maksimum satır sayısını seçin",
+                    "lines": "{{lines}} satır"
+               }
+          },
+          "danger-zone": {
+               "title": "Tehlikeli Alan",
+               "desc": "ClamAV GUI ile ilgili ayarları silmeden önce dikkatli olun",
+               "delete": {
+                    "title": "Ayarları Sil (Kalıcı)",
+                    "desc": "Bu işlem tüm ayar verilerini temizleyecektir",
+                    "button": "Ayarları Sil"
+               },
+               "restore": {
+                    "title": "Varsayılanlara Sıfırla",
+                    "desc": "Bu işlem tüm ayarları varsayılan değerlerine sıfırlayacaktır",
+                    "button": "Varsayılanlara Sıfırla"
+               },
+               "pending": "Lütfen bekleyin..."
+          },
+          "realtime-paths": {
+               "title": "Gerçek Zamanlı Taramada İzlenen Yollar",
+               "desc": "Şu anda Gerçek Zamanlı tarama tarafından izlenen klasörlerin listesi",
+               "add-button": "Yol Ekle",
+               "no-paths": "İzlenen yol yok",
+               "form-title": "İzlenecek bir yol ekle",
+               "modal-title": "Bu işlem klasörü izlenen yollardan kaldıracak ve klasörü tehditlere açık bırakabilecektir."
+          },
+          "tray-startup": {
+               "title": "Sistem Tepsisi ve Başlangıç Ayarları",
+               "desc": "Sistem tepsisi ve başlangıç davranışını denetleyin",
+               "close-behavior": {
+                    "title": "Kapatma düğmesi davranışı",
+                    "desc": "Pencere kapatma düğmesine basıldığında ne olacağını seçin",
+                    "minimize-to-tray": "Sistem tepsisine küçült",
+                    "exit": "Uygulamadan çık"
+               }
+          }
+     }
+}

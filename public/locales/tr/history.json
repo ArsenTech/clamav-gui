@@ -1,0 +1,119 @@
+{
+     "title": "Geçmiş",
+     "refresh": {
+          "original": "Yenile",
+          "loading": "Yenileniyor..."
+     },
+     "clear": {
+          "title": "Geçmişi Temizle",
+          "all": "Tümünü Temizle",
+          "acknowledged": "Onaylananları Temizle",
+          "errors": "Hataları Temizle",
+          "warnings": "Uyarıları Temizle",
+          "last-24-hours": "Son 24 Saati Temizle",
+          "last-7-days": "Son 7 Günü Temizle",
+          "last-30-days": "Son 30 Günü Temizle",
+          "by-date": "Belirli bir tarihe kadar temizle",
+          "by-range": "Tarih aralığına göre temizle",
+          "loading": "Temizleniyor..."
+     },
+     "export": {
+          "title": "Geçmişi Dışa Aktar",
+          "dialog-title": "Geçmiş Verilerini Dışa Aktar",
+          "csv": "CSV Dosyası",
+          "json": "JSON Dosyası"
+     },
+     "clear-messages": {
+          "all": "Geçmiş Temizlendi!",
+          "acknowledged": "Onaylanan Kayıtlar Temizlendi!",
+          "error": "Tüm Hatalar Temizlendi!",
+          "warning": "Tüm Uyarılar Temizlendi!",
+          "last24-hours": "Son 24 saatteki kayıtlar temizlendi!",
+          "last7-days": "Son 7 gündeki kayıtlar temizlendi!",
+          "last30-days": "Son 30 gündeki kayıtlar temizlendi!",
+          "by-date": "Belirtilen tarihe kadarki kayıtlar temizlendi!",
+          "by-range": "Belirtilen aralıktaki kayıtlar temizlendi!"
+     },
+     "events": {
+          "real-time-error": "Gerçek Zamanlı Tarama Başarısız",
+          "real-time-start": "Gerçek Zamanlı Tarama Başlatıldı",
+          "real-time-stop": "Gerçek Zamanlı Tarama Durduruldu",
+          "quarantine-threat": "Tehdit Karantinaya Alındı",
+          "restore-threat": "Tehdit Geri Yüklendi",
+          "delete-threat": "Tehdit Silindi",
+          "scan-start": "Tarama Başlatıldı",
+          "scan-finish": "Tarama Tamamlandı",
+          "def-update-start": "Tanım Güncellemesi Başlatıldı",
+          "def-update-finish": "Tanım Güncellemesi Tamamlandı",
+          "def-update-error": "Tanım Güncellemesi Başarısız",
+          "scheduler-create": "Yeni Zamanlanmış Tarama Görevi Oluşturuldu",
+          "scheduler-delete": "Zamanlanmış Tarama Görevi Silindi",
+          "scheduler-trigger": "Zamanlanmış Tarama Görevi Tetiklendi",
+          "file-delete": "Dosya Silindi",
+          "file-delete-error": "Dosya Silinemedi",
+          "gui-updater-check-error": "Arayüz güncelleme denetimi başarısız oldu",
+          "gui-updater-started": "Arayüz güncellemesi başlatıldı",
+          "gui-updater-finished": "Arayüz güncellemesi tamamlandı",
+          "gui-updater-error": "Arayüz güncellemesi başarısız oldu",
+          "gui-updater-updated": "Arayüz güncel",
+          "gui-updater-needed": "Yeni Arayüz Güncellemesi Mevcut"
+     },
+     "behavior": {
+          "balanced": "Dengeli",
+          "safe": "Güvenli",
+          "strict": "Sıkı",
+          "expert": "Uzman"
+     },
+     "details": {
+          "real-time-error": "Gerçek zamanlı tarama başlatılamadı: {{err}}",
+          "real-time-start_one": "Gerçek zamanlı tarama {{behavior}} modunda başlatıldı, bir yol izleniyor",
+          "real-time-start_two": "Gerçek zamanlı tarama {{behavior}} modunda başlatıldı, iki yol izleniyor",
+          "real-time-start_few": "Gerçek zamanlı tarama {{behavior}} modunda başlatıldı, {{count}} yol izleniyor",
+          "real-time-start_many": "Gerçek zamanlı tarama {{behavior}} modunda başlatıldı, {{count}} yol izleniyor",
+          "real-time-start_other": "Gerçek zamanlı tarama {{behavior}} modunda başlatıldı, {{count}} yol izleniyor",
+          "real-time-stop": "Gerçek zamanlı tarama durduruldu",
+          "quarantine-threat": "{{threat}} karantinaya taşındı",
+          "restore-threat": "{{threat}} karantinadan geri yüklendi",
+          "delete-threat": "{{threat}} karantinadan silindi",
+          "scan-start": "{{scanType}} taraması başlatıldı",
+          "scan-finish": {
+               "state_zero": "Tarama başarıyla tamamlandı, hiç tehdit bulunmadı",
+               "state_one": "Tarama başarıyla tamamlandı, bir tehdit bulundu",
+               "state_two": "Tarama başarıyla tamamlandı, iki tehdit bulundu",
+               "state_few": "Tarama başarıyla tamamlandı, {{count}} tehdit bulundu",
+               "state_many": "Tarama başarıyla tamamlandı, {{count}} tehdit bulundu",
+               "state_other": "Tarama başarıyla tamamlandı, {{count}} tehdit bulundu",
+               "partial": "Tarama hatalarla tamamlandı; bazı dosyalar taranamamış olabilir",
+               "clamav-error": "ClamAV hatası nedeniyle tarama başarısız oldu",
+               "error": "Tarama başarısız oldu (çıkış kodu {{code}})"
+          },
+          "def-update-start": "ClamAV veritabanı güncellemesi başlatıldı",
+          "def-update-finish": {
+               "success": "Virüs tanımları zaten güncel",
+               "warning": "Güncelleme uyarılarla tamamlandı",
+               "error": "Güncelleme başarısız oldu (çıkış kodu {{code}})"
+          },
+          "scheduler-create": "Yeni Zamanlanmış Görev Başarıyla Oluşturuldu: {{task}}",
+          "scheduler-delete": "Tarama Görevi Başarıyla Silindi: {{task}}",
+          "scheduler-trigger-error": "Zamanlanmış görev çalıştırılamadı: {{task}}",
+          "scheduler-trigger": "Zamanlanmış görev elle tetiklendi: {{task}}",
+          "file-delete": "Dosya silindi: {{path}}",
+          "file-delete-error": "Dosya silinemedi: {{path}} ({{err}})",
+          "gui-updater-check-error": "Güncellemeler denetlenemedi: {{err}}",
+          "gui-updater-started": "ClamAV GUI şimdi yeni sürüme güncelleniyor",
+          "gui-updater-finished": "ClamAV GUI yeni sürüme başarıyla güncellendi",
+          "gui-updater-error": "Arayüz güncellenemedi: {{err}}",
+          "gui-updater-updated": "ClamAV GUI'nin en son sürümünü kullanıyorsunuz: v{{version}}",
+          "gui-updater-needed": "ClamAV GUI'nin yeni sürümü mevcut"
+     },
+     "clear-date": {
+          "title": "Belirli bir tarihe kadar temizle",
+          "desc": "Belirtilen tarihe kadar olan olayları temizlemek için bir tarih seçin. Diğer olaylar kalacaktır.",
+          "date-label": "Temizlenecek tarih"
+     },
+     "clear-range": {
+          "title": "Tarih aralığına göre temizle",
+          "desc": "Belirtilen aralıktaki olayları temizlemek için bir tarih aralığı seçin. Diğer olaylar kalacaktır.",
+          "range-label": "Temizlenecek tarih aralığı"
+     }
+}

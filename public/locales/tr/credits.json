@@ -1,0 +1,54 @@
+{
+     "titles": "Katkılar",
+     "credits-data": {
+          "coreTech": {
+               "title": "Temel Teknolojiler",
+               "entries": [
+                    "ClamAV (Antivirüs Motoru)",
+                    "ClamScan (İsteğe Bağlı Tarayıcı)",
+                    "FreshClam (İmza Güncellemeleri)"
+               ]
+          },
+          "interface": {
+               "title": "Arayüz ve Platform",
+               "entries": [
+                    "Tauri (Masaüstü Çalışma Zamanı)",
+                    "React (Arayüz/Deneyim)",
+                    "Rust (Arka Uç ve Güvenlik)",
+                    "React Router (Gezinme)",
+                    "ShadCN UI (Tasarım Sistemi)",
+                    "Tailwind CSS (Biçimlendirme)",
+                    "Specta (Tür Güvenli IPC)"
+               ]
+          },
+          "system": {
+               "title": "Sistem Tümleştirmesi",
+               "entries": [
+                    "Windows Görev Zamanlayıcısı",
+                    "Windows Güvenlik API'leri",
+                    "Süreç ve Sinyal Yönetimi",
+                    "Komut Satırı Tümleştirmesi (ClamAV araçları)"
+               ]
+          },
+          "ecosystem": {
+               "title": "Açık Kaynak Ekosistemi",
+               "entries": [
+                    "ClamAV Topluluğu",
+                    "Tauri Topluluğu",
+                    "Rust Ekosistemi",
+                    "Açık Kaynak Katkıda Bulunanlar"
+               ]
+          }
+     },
+     "special-thanks": {
+          "title": "Özel Teşekkürler",
+          "notes": {
+               "early-test": "Erken dönem testleri ve geri bildirimler",
+               "bug-report-test": "Kritik hata bildirimleri ve gerçek ortam testleri"
+          },
+          "desc": {
+               "line1": "Ön sürüm sürümlerini test eden ve sorunları doğrudan bildiren kullanıcılara özel teşekkürler.",
+               "line2": "Kullanıcılara, gizliliğe ve açık kaynaklı yazılımlara saygı duyularak geliştirildi. <bold>ArsenTech tarafından sevgi ve güvenle yapıldı</bold>"
+          }
+     }
+}

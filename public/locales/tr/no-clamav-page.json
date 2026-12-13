@@ -1,0 +1,45 @@
+{
+     "title": "Hoppala, <primary>ClamAV</primary> henüz yüklenmemiş",
+     "step": "Adım {{current}} / {{total}}",
+     "installation": {
+          "title": "Kurulum",
+          "info": "ClamAV'ı buradaki kurulum kılavuzunu izleyerek yüklediğinizden emin olun:",
+          "linux-commands": "Önerilen Linux Komutları"
+     },
+     "add-to-path": {
+          "title": "ClamAV'ı Algılanabilir Hâle Getirme",
+          "windows": {
+               "cmd": "Komut İstemi'ni açın ve şunu yazın:",
+               "if-returns-path": "Yolu döndürdüğünde (örnek: <code>C:\\Program Files\\ClamAV</code>):",
+               "steps": [
+                    "Başlat Menüsünü açın ve <code>env</code> yazın",
+                    "\"Sistem ortam değişkenlerini düzenleyin\" öğesine tıklayın.",
+                    "Sistem Özellikleri penceresinde \"Ortam Değişkenleri\" düğmesine tıklayın.",
+                    "<code>Path</code> değişkenini bulun, <bold>Düzenle</bold>'ye tıklayın ve <code>where clamscan</code> komutunun verdiği yolu ekleyin.",
+                    "Sırasıyla <bold>Tamam</bold>, <bold>Tamam</bold>, <bold>Uygula</bold> ve <bold>Tamam</bold> düğmelerine tıklayın"
+               ],
+               "verification": "Komut İstemi'ni açıp şunu yazarak doğrulayın:"
+          },
+          "linux": {
+               "cmd": "Tercih ettiğiniz uçbirimi açın ve şunu yazın:",
+               "nano": "Yolu döndürdüğünde (örnek: <code>/path/to/clamav/bin</code>), <bold>~/.bashrc</bold> dosyasını nano ile açın:",
+               "snippet": "<bold>~/.bashrc</bold> dosyasının sonuna şu satırı ekleyin:",
+               "kbd-shortcut": "<save/> ve ardından <exit/> tuşlarına basın, sonra uçbirimi şu komutla yeniden yükleyin:",
+               "verification": "Şunu yazarak doğrulayın:"
+          },
+          "macos": {
+               "info": "macOS Uçbirimini açın ve şunu yazın:",
+               "symlink-info": "ClamAV yüklü ancak algılanmıyorsa Homebrew kurulum yolunuza bağlı olarak sembolik bağlantı oluşturmanız gerekebilir.",
+               "min-requirement": "Minimum İşletim Sistemi Gereksinimi: <bold>macOS 10.13 High Sierra</bold>"
+          },
+          "check-step": "ClamAV yüklenip algılanabilir hâle geldiğinde, ClamAV GUI'yi ücretsiz etkinleştirmek için aşağıdaki <bold>Kullanılabilirliği Denetle</bold> düğmesine tıklayın"
+     },
+     "buttons": {
+          "prev": "Önceki",
+          "next": "Sonraki",
+          "check": {
+               "pending": "Denetleniyor...",
+               "original": "Kullanılabilirliği Denetle"
+          }
+     }
+}
