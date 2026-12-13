@@ -6,6 +6,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ---
 
 ## [1.0.8] - Unreleased
+### Added Languages
+- **🇹🇷 Turkish** - Thanks [@Voyagerroc](https://github.com/Voyagerroc)
 ### Improved
 - Cleaned up unused Rust definitions and platform-specific code to eliminate compiler warnings.
 
@@ -15,7 +17,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [1.0.7] - 2026-10-22 (October 2026 Update)
 ### Added Languages
-  - **🇨🇳 Mandarin Chinese** - Thanks [@123qiu-jie](https://github.com/123qiu-jie)!
+- **🇨🇳 Mandarin Chinese** - Thanks [@123qiu-jie](https://github.com/123qiu-jie)!
 ### Added
 - Antivirus page contexts to reduce prop drilling and replace nested `setX={setX}` props
   - History
