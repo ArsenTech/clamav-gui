@@ -7,7 +7,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [1.0.8] - Unreleased
 ### Added Languages
-- **🇹🇷 Turkish** - Thanks [@Voyagerroc](https://github.com/Voyagerroc)
+- **🇹🇷 Turkish** - Fixes [#29](https://github.com/ArsenTech/clamav-gui/issues/29), Thanks [@Voyagerroc](https://github.com/Voyagerroc)
 ### Improved
 - Cleaned up unused Rust definitions and platform-specific code to eliminate compiler warnings.
 
