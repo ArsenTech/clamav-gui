@@ -1,0 +1,15 @@
+{
+     "title": "Karantina",
+     "no-threats": {
+          "title": "Karantinada Tehdit Yok",
+          "desc": "Sisteminiz temiz ve sorunsuz görünüyor!"
+     },
+     "bulk-actions": {
+          "refresh": {
+               "original": "Yenile",
+               "loading": "Yenileniyor..."
+          },
+          "clear": "Tümünü Temizle",
+          "restore": "Tümünü Geri Yükle"
+     }
+}

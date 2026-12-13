@@ -1,0 +1,100 @@
+{
+     "copy-command": {
+          "success": "Komut Kopyalandı",
+          "error": "Komut kopyalanamadı"
+     },
+     "fetch-error": {
+          "history": "Son geçmiş verileri yüklenemedi",
+          "scheduler": "Zamanlanmış taramalar yüklenemedi",
+          "exclusions": "Mevcut istisnalar yüklenemedi",
+          "realtime-paths": "Gerçek zamanlı tarama yolları yüklenemedi",
+          "date": "Tarih bilgisi alınamadı"
+     },
+     "scan-status-error": "Tarama durumu alınamadı",
+     "scan-stop-error": "Tarama durdurulamadı",
+     "scan-start-error": "Tarama başlatılamadı",
+     "log-reveal-error": "Günlük dosyası gösterilemedi",
+     "acknowledge-history": {
+          "success": "Kayıt onaylandı!",
+          "error": "Kayıt onaylandı olarak işaretlenemedi"
+     },
+     "trigger-scan": {
+          "success": "Tarama Görevi Tetiklendi",
+          "error": "Zamanlanmış görev çalıştırılamadı"
+     },
+     "quarantine": {
+          "success": "Tehdit karantinaya alındı!",
+          "error": "Tehdit karantinaya alınamadı"
+     },
+     "history-clear-errror": "Geçmiş temizlenemedi",
+     "export": {
+          "success": "Geçmiş verileri {{fileName}} olarak dışa aktarıldı",
+          "error": "Geçmiş verileri dışa aktarılamadı"
+     },
+     "schedule-scan-error": "Tarama görevi zamanlanamadı",
+     "remove-job": {
+          "success": "Zamanlanmış tarama görevi kaldırıldı!",
+          "error": "Zamanlanmış tarama görevi kaldırılamadı"
+     },
+     "clear-jobs": {
+          "success": "Tüm zamanlanmış tarama görevleri temizlendi!",
+          "error": "Tüm zamanlanmış tarama görevleri temizlenemedi"
+     },
+     "threat-deleted": {
+          "success": "Tehdit kalıcı olarak silindi!",
+          "error": "Tehdit silinemedi"
+     },
+     "threat-quarantined": {
+          "success": "Tüm tehditler karantinaya alındı",
+          "error": "Tüm tehditler karantinaya alınamadı"
+     },
+     "threat-bulk-delete": {
+          "success": "Tüm tehditler silindi",
+          "error": "Tüm tehditler silinemedi"
+     },
+     "restore-settings": {
+          "success": "Ayarlar varsayılan değerlere döndürüldü",
+          "error": "Varsayılan değerler geri yüklenemedi"
+     },
+     "delete-settings": {
+          "success": "Ayarlar başarıyla silindi",
+          "error": "Ayarlar silinemedi"
+     },
+     "def-update-error": "Virüs tanımları güncellenemedi",
+     "save-settings-error": "Ayarlar kaydedilemedi",
+     "restore-quarantine": {
+          "success": "Dosya karantinadan geri yüklendi!",
+          "error": "Dosya karantinadan geri yüklenemedi"
+     },
+     "delete-quarantine": {
+          "success": "Dosya kalıcı olarak silindi",
+          "error": "Dosya karantinadan silinemedi"
+     },
+     "bulk-restore-quarantine": {
+          "success": "Tüm tehditler geri yüklendi",
+          "error": "Tüm tehditler geri yüklenemedi"
+     },
+     "bulk-delete-quarantine": {
+          "success": "Tüm tehditler silindi",
+          "error": "Tüm tehditler silinemedi"
+     },
+     "form-validations": {
+          "interval": "Lütfen tekrar aralığı türünü seçin",
+          "scanType": "Lütfen tarama türünü seçin",
+          "days": "Lütfen haftanın bir gününü seçin",
+          "hours": {
+               "min": "Saat 0 ile 23 arasında olmalıdır",
+               "max": "23 saatten büyük olamaz"
+          },
+          "minutes": {
+               "min": "Dakika 0 ile 59 arasında olmalıdır",
+               "max": "59 dakikadan büyük olamaz"
+          },
+          "directory-path": {
+               "required": "Dizin yolu gereklidir.",
+               "too-long": "Dizin yolu çok uzun."
+          },
+          "date-no-future": "Girilen tarih gelecekte olamaz",
+          "invalid-range": "Tam bir tarih aralığı seçin"
+     }
+}

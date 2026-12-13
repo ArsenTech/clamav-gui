@@ -1,0 +1,70 @@
+{
+     "labels": {
+          "recursive": "Özyinelemeli (alt klasörler dahil)",
+          "crossFs": "Diğer bağlı dosya sistemlerini tara",
+          "followDirSymlinks": "Dizin sembolik bağlantılarını izle",
+          "followFileSymlinks": "Dosya sembolik bağlantılarını izle",
+          "quiet": "Normal çıktıyı gizle",
+          "verbose": "Ayrıntılı günlük çıktısı ver",
+          "infected": "Yalnızca enfekte dosyaları listele",
+          "noSummary": "Tarama özetini gizle",
+          "bell": "Algılamada ses çal",
+          "debug": "Hata ayıklama çıktısı",
+          "algorithmicDetection": "Algoritmik algılama",
+          "heuristicAlerts": "Sezgisel uyarılar",
+          "heuristicPrecedence": "Sezgisel tarama önceliği",
+          "detectPUA": "İstenmeyen Olabilecek Uygulamaları (PUA) algıla",
+          "detectStructured": "SSN ve kredi kartı numaralarını algıla",
+          "structuredSSNFormat": "SSN biçimi",
+          "structuredSSNCount": "SSN algılama eşiği",
+          "structuredCCCount": "Kredi kartı algılama eşiği",
+          "scanPE": "PE dosyalarını tara",
+          "scanELF": "ELF dosyalarını tara",
+          "scanOLE2": "Office / MSI dosyalarını tara",
+          "scanPDF": "PDF dosyalarını tara",
+          "scanHTML": "HTML dosyalarını tara",
+          "scanArchive": "Arşivleri tara",
+          "scanMail": "E-posta dosyalarını tara",
+          "detectBroken": "Bozuk çalıştırılabilir dosyaları algıla",
+          "maxFileSize": "Maksimum dosya boyutu (KB)",
+          "maxScanSize": "Maksimum tarama boyutu (KB)",
+          "alertEncrypted": "Şifreli arşiv veya belgelerde uyar",
+          "maxFiles": "Maksimum çıkarılacak dosya sayısı",
+          "maxRecursion": "Arşiv yineleme sınırı",
+          "maxDirRecursion": "Dizin yineleme derinliği",
+          "noCerts": "Authenticode doğrulamasını devre dışı bırak",
+          "disableCache": "Önbelleği devre dışı bırak",
+          "officialDbOnly": "Yalnızca resmî veritabanlarını kullan",
+          "leaveTemps": "Geçici dosyaları silme",
+          "bytecode": "Bayt kodunu (bytecode) etkinleştir",
+          "bytecodeUnsigned": "İmzasız bayt koduna izin ver",
+          "bytecodeTimeout": "Bayt kodu zaman aşımı (ms)",
+          "databasePath": "Veritabanı yolu",
+          "tempDir": "Geçici dosyalar dizini"
+     },
+     "descriptions": {
+          "debug": "libclamav hata ayıklama mesajlarını gösterir.",
+          "heuristicAlerts": "Yanlış pozitif uyarıları artırabilir.",
+          "bytecodeUnsigned": "Tehlikelidir. Yalnızca test amacıyla kullanın."
+     },
+     "option-group": {
+          "detection": "Algılama",
+          "file-types": "Dosya Türleri",
+          "filesystem": "Dosya Sistemi",
+          "limits-performance": "Sınırlar ve Performans",
+          "output": "Çıktı",
+          "advanced": "Gelişmiş Tarama Seçenekleri"
+     },
+     "choices": {
+          "sym-links": [
+               "Hiçbir zaman",
+               "Yalnızca açıkça belirtilirse",
+               "Her zaman"
+          ],
+          "ssn-formats": [
+               "xxx-yy-zzzz",
+               "xxxyyzzzz",
+               "Her iki biçim"
+          ]
+     }
+}

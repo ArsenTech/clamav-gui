@@ -1,0 +1,92 @@
+{
+     "title": "Tarama",
+     "scan-complete": "Tarama Tamamlandı!",
+     "dialog-title": {
+          "file": "Taramak için bir dosya seçin",
+          "folder": "Taramak için klasörleri seçin"
+     },
+     "choose-scan-type": "Bir Tarama Türü Seçin",
+     "scan-type": {
+          "title": "Tarama Türü: {{scanType}}",
+          "main": {
+               "name": "Ana Tarama",
+               "desc": "Yaygın konumları zararlı dosyalara karşı denetle"
+          },
+          "full": {
+               "name": "Tam Tarama",
+               "desc": "Bu cihazdaki her şeyi tara (biraz zaman alabilir)"
+          },
+          "custom": {
+               "name": "Özel Tarama",
+               "desc": "Taramak için bir klasör seçin"
+          },
+          "file": {
+               "name": "Dosya Taraması",
+               "desc": "Taramak için bir dosya seçin"
+          },
+          "fallback": "Bilinmeyen Tarama"
+     },
+     "process": {
+          "preparing": "Tarama Hazırlanıyor...",
+          "percentage": "%{{percentage}} - {{scanned}}/{{total}} dosya tarandı",
+          "files": "{{scanned}} dosya tarandı",
+          "scanning": "Taranıyor..."
+     },
+     "progress": "%{{percentage}} tarandı",
+     "items": {
+          "currently-scanned": "Şu anda taranan",
+          "location": "Tarama Konumu",
+          "findings": "Bulgular",
+          "start-time": "Başlangıç Saati",
+          "threat": "{{threats}} Tehdit"
+     },
+     "stop-scan": "Taramayı Durdur",
+     "full-scan-warn": "Tam taramalar disk boyutuna bağlı olarak biraz zaman alabilir.",
+     "start-scan": "Taramayı Başlat",
+     "choose": {
+          "file": "Dosya Seç",
+          "folder": "Klasör Seç"
+     },
+     "finished": {
+          "error": "Tarama Başarısız",
+          "partial": "Tarama kısıtlı/erişilemeyen dosyalarla tamamlandı",
+          "no-threats": "Hiç tehdit algılanmadı!",
+          "with-threats_one": "Bir tehdit inceleme gerektiriyor",
+          "with-threats_two": "İki tehdit inceleme gerektiriyor",
+          "with-threats_few": "{{count}} tehdit inceleme gerektiriyor",
+          "with-threats_many": "{{count}} tehdit inceleme gerektiriyor",
+          "with-threats_other": "{{count}} tehdit inceleme gerektiriyor"
+     },
+     "close": "Kapat",
+     "back-to-overview": "Genel bakışa dön",
+     "exit-code": [
+          "Tarama başarıyla tamamlandı",
+          "Tehditler algılandı",
+          "Bazı dosyalar erişim kısıtlamaları nedeniyle taranamadı"
+     ],
+     "exit-code-fallback": "Tarama bir iç hata nedeniyle başarısız oldu",
+     "exit-code-formatting": "{{msg}} (Çıkış Kodu: {{exitCode}})",
+     "please-wait": "Lütfen bekleyin...",
+     "resolve": {
+          "title": "Çözümle",
+          "quarantine": "Tümünü Karantinaya Al",
+          "delete": "Tümünü Sil",
+          "success": "Başarıyla Çözümlendi!"
+     },
+     "notification": {
+          "scan-finish": {
+               "title": "Tarama Tamamlandı!",
+               "desc_zero": "Hiç tehdit bulunmadı",
+               "desc_one": "Bir tehdit bulundu",
+               "desc_two": "İki tehdit bulundu",
+               "desc_few": "{{count}} tehdit bulundu",
+               "desc_many": "{{count}} tehdit bulundu",
+               "desc_other": "{{count}} tehdit bulundu",
+               "with-err": "Tarama Hatalarla Tamamlandı"
+          },
+          "scan-start": {
+               "title": "Tarama Başlatıldı!",
+               "desc": "{{scanName}} başlatıldı"
+          }
+     }
+}

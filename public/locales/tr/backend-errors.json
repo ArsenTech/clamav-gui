@@ -1,0 +1,84 @@
+{
+     "no-files": {
+          "quarantine": "Karantina için dosya belirtilmedi",
+          "deletion": "Silme için dosya belirtilmedi"
+     },
+     "no-ids": {
+          "restoration": "Geri yükleme için kimlik belirtilmedi",
+          "clear-quarantine": "Karantinayı temizlemek için kimlik belirtilmedi"
+     },
+     "days": {
+          "gt-zero": "Gün sayısı 0'dan büyük olmalıdır",
+          "exceed-365": "Gün sayısı 365'i aşamaz"
+     },
+     "id-empty": "Kimlik boş olamaz",
+     "date-empty": "Tarih boş olamaz",
+     "history": {
+          "date-not-found": "Geçmiş tarih dosyası bulunamadı",
+          "item-not-found": "Geçmiş kaydı bulunamadı"
+     },
+     "antivirus": {
+          "no-monitoring-paths": "İzleme için yol belirtilmedi",
+          "threat-empty": "Tehdit adı boş olamaz",
+          "restore-dest-exists": "Geri yükleme hedefi zaten mevcut",
+          "no-scan-targets": "Tarama hedefi belirtilmedi",
+          "no-curr-scan": "Şu anda çalışan bir tarama yok",
+          "no-realtime-paths": "Gerçek zamanlı tarama için yol belirtilmedi",
+          "scan-already-running": "Tarama zaten çalışıyor",
+          "scan-failed": "Tarama başarısız oldu",
+          "invalid-scan-target": "Geçersiz tarama hedefi: {{path}}"
+     },
+     "log": {
+          "id-empty": "Günlük kimliği boş olamaz",
+          "no-file": "Günlük dosyası bulunamadı"
+     },
+     "file": {
+          "path-empty": "Dosya yolu boş olamaz",
+          "no-longer-exists": "Dosya artık mevcut değil",
+          "quarantined": "Dosya zaten karantinada",
+          "path-not-found": "Yol bulunamadı: {{path}}",
+          "parent-dir-create-error": "Üst dizin oluşturulamadı: {{error}}",
+          "invalid-paths": "Şu yollar mevcut değil: {{paths}}"
+     },
+     "clamav": {
+          "not-found": "ClamAV bulunamadı. Lütfen ClamAV'ı yükleyip clamscan komutunun PATH içinde erişilebilir olduğundan emin olun veya bir sorun varsa hatayı bildirin.",
+          "scan-error": "ClamAV tarama hatası",
+          "cmd-not-found": "{{command}} bulunamadı."
+     },
+     "scheduler": {
+          "job": {
+               "exists": "Zamanlanmış görev zaten mevcut",
+               "not-found": "Zamanlanmış görev scheduler.json içinde bulunamadı"
+          },
+          "task": {
+               "name-empty": "Görev adı boş olamaz",
+               "command-empty": "Görev komutu boş olamaz"
+          },
+          "time-empty": "Saat boş olamaz",
+          "error": {
+               "create": "Zamanlanmış görev oluşturulamadı",
+               "delete": "Zamanlanmış görev silinemedi",
+               "run": "Zamanlanmış görev çalıştırılamadı"
+          },
+          "invalid": {
+               "hours": "Saat değeri 0 ile 23 arasında olmalıdır",
+               "minutes": "Dakika değeri 0 ile 59 arasında olmalıdır"
+          },
+          "unsupported": {
+               "custom-scan": "Özel tarama zamanlaması henüz desteklenmiyor",
+               "scan-type": "Desteklenmeyen tarama türü",
+               "platform": "Zamanlayıcı bu platformda henüz desteklenmiyor"
+          },
+          "schtasks-failed": "schtasks sorgusu başarısız oldu: {{error}}"
+     },
+     "bulk-actions": {
+          "quarantine-failed_one": "Karantina işlemi başarısız oldu.",
+          "quarantine-failed_other": "{{count}} karantina işleminin tümü başarısız oldu.",
+          "delete-failed_one": "Silme işlemi başarısız oldu.",
+          "delete-failed_other": "{{count}} silme işleminin tümü başarısız oldu.",
+          "restore-failed_one": "Geri yükleme işlemi başarısız oldu.",
+          "restore-failed_other": "{{count}} geri yükleme işleminin tümü başarısız oldu.",
+          "clear-failed_one": "Temizleme işlemi başarısız oldu.",
+          "clear-failed_other": "{{count}} temizleme işleminin tümü başarısız oldu."
+     }
+}

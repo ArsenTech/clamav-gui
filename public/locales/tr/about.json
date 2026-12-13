@@ -1,0 +1,22 @@
+{
+     "title": "ClamAV GUI Hakkında",
+     "version": "Sürüm {{version}}",
+     "desc": {
+          "line1": "Dosya tarama ve tehdit algılama için tasarlanmış, antivirüsü profesyonel gösteren ve tamamen ClamAV (özgür ve açık kaynaklı komut satırı antivirüsü) gibi çalışan sade, açık kaynaklı bir arayüz.",
+          "line2": "Tauri, React ve modern masaüstü/web araçlarıyla geliştirilmiştir. Bu yazılım olduğu gibi sunulur. Hiçbir veri toplanmaz veya iletilmez. Bu arayüz ClamAV'ın <code>clamscan</code> ve <code>freshclam</code> motorlarını kullanır. Tarama türleri, hangi konumların ve hangi sınırların kullanılacağını tanımlayan hazır profillerdir.",
+          "line3": "ClamAV, Cisco Systems, Inc.'in ticari markasıdır. Bu proje bağımsız, açık kaynaklı bir grafik arayüzdür; Cisco ile bağlantılı değildir ve Cisco tarafından desteklenmemektedir.",
+          "line4": "Bu proje topluluk odaklıdır. Geri bildirimleriniz geleceğini şekillendirir."
+     },
+     "clamav-version": "ClamAV v{{engine}}, Veritabanı Sürümü: {{dbVersion}}",
+     "all-rights-reserved": "Tüm Hakları Saklıdır",
+     "translated-by": "Türkçe çeviri: [Erol Taşcı](https://github.com/Voyagerroc)",
+     "def-version": "Virüs tanımları veritabanı sürümü",
+     "buttons": {
+          "bug-report": "Hata bildir",
+          "feature-request": "Özellik iste",
+          "contribute": "Katkıda bulun",
+          "translate": "Dilini Ekle"
+     },
+     "identifier": "Tanımlayıcı: {{value}}",
+     "tauri-version": "Tauri sürümü: v{{version}}"
+}

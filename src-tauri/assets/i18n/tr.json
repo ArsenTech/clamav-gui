@@ -1,0 +1,17 @@
+{
+     "tray": {
+          "open": "Arayüzü Aç",
+          "about": "ClamAV GUI Hakkında",
+          "settings": "Arayüz Ayarları",
+          "scan": {
+               "title": "Tara",
+               "main": "Ana Taramayı Başlat",
+               "full": "Tam Taramayı Başlat",
+               "custom": "Özel Taramayı Başlat",
+               "file": "Dosya Taramasını Başlat"
+          },
+          "quit": "Çıkış",
+          "update": "Güncelle",
+          "tooltip": "ClamAV GUI sistem tepsisinde çalışıyor"
+     }
+}
