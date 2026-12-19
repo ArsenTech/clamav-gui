@@ -1,6 +1,12 @@
 {
      "title": "Paramètres",
      "json-settings": "Paramètres JSON",
+     "window-titles": {
+          "general": "Paramètres généraux",
+          "advanced": "Paramètres avancés",
+          "scan": "Paramètres d'analyse",
+          "update": "Mises à jour"
+     },
      "export": {
           "button-title": "Exporter les Paramètres",
           "title": "Exporter les paramètres de ClamAV GUI",
@@ -39,7 +45,8 @@
                     "title": "Couleur",
                     "blue": "Bleu",
                     "green": "Vert",
-                    "rose": "Rose"
+                    "rose": "Rose",
+                    "amber": "Ambre"
                }
           },
           "date-format": {
@@ -76,6 +83,19 @@
                          "icon-text": "Icône et Texte",
                          "text": "Texte uniquement"
                     }
+               },
+               "sidebar": {
+                    "title": "Repli de la barre latérale",
+                    "desc": "Choisissez comment la barre latérale se replie",
+                    "placeholder": "Choisir un mode de repli",
+                    "options": {
+                         "off-canvas": "Masquer entièrement",
+                         "icon": "Réduire aux icônes"
+                    }
+               },
+               "reduce-motion": {
+                    "title": "Réduire les animations",
+                    "desc": "Améliore la réactivité en réduisant les transitions et les animations dans l'application."
                }
           },
           "notifs": {
@@ -96,6 +116,10 @@
           "confirm-stop": {
                "title": "Confirmation d'arrêt du scan",
                "desc": "Afficher un message de confirmation quand on souhaite arrêter le scan."
+          },
+          "mac-os-exclusion": {
+               "title": "Inclure les exclusions système de macOS",
+               "desc": "Ajoute les chemins système de macOS aux exclusions"
           },
           "exclusions": {
                "title": "Exclusion de répertoires",
@@ -170,6 +194,16 @@
                "no-paths": "Aucun chemin actuel à suivre",
                "form-title": "Ajouter un chemin à suivre",
                "modal-title": "Ceci supprimera le dossier des chemins surveillés, ce qui peut exposer le dossier aux menaces."
+          },
+          "tray-startup": {
+               "title": "Paramètres de la zone de notification et du démarrage",
+               "desc": "Contrôle le comportement dans la zone de notification et au démarrage",
+               "close-behavior": {
+                    "title": "Comportement du bouton de fermeture",
+                    "desc": "Choisissez ce qui se passe lorsque vous cliquez sur le bouton de fermeture de la fenêtre",
+                    "minimize-to-tray": "Réduire dans la zone de notification",
+                    "exit": "Quitter l'application"
+               }
           }
      }
 }

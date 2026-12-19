@@ -28,6 +28,18 @@
           "title": "Effacer tous les avertissements ?",
           "desc": "Cela supprimera tous les avertissements dans le tableau d'historique. Le reste de ces événements restera."
      },
+     "clear-last-24h": {
+          "title": "Effacer toutes les entrées des dernières 24 heures ?",
+          "desc": "Cela supprimera les entrées ajoutées au cours des dernières 24 heures. Le reste de ces événements restera."
+     },
+     "clear-last-7d": {
+          "title": "Effacer toutes les entrées des 7 derniers jours ?",
+          "desc": "Cela supprimera les entrées ajoutées au cours des 7 derniers jours. Le reste de ces événements restera."
+     },
+     "clear-last-30d": {
+          "title": "Effacer toutes les entrées des 30 derniers jours ?",
+          "desc": "Cela supprimera les entrées ajoutées au cours des 30 derniers jours. Le reste de ces événements restera."
+     },
      "restore": {
           "title": "Cette opération restaurera les fichiers présents en quarantaine.",
           "desc": "Continuer ?"

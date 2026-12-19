@@ -27,6 +27,11 @@
                "kbd-shortcut": "Appuyez sur <save/>, puis <exit/>, rechargez le terminal en utilisant :",
                "verification": "Vérifiez en tapant :"
           },
+          "macos": {
+               "info": "Ouvrez le terminal macOS, puis tapez :",
+               "symlink-info": "Si clamscan est installé mais n'est pas détecté, vous devrez peut-être créer un lien symbolique selon le chemin d'installation de Homebrew.",
+               "min-requirement": "Version minimale requise : <bold>macOS 10.13 High Sierra</bold>"
+          },
           "check-step": "Une fois que vous avez installé ClamAV et ajouté le chemin de ClamAV à la variable d'environnement <code>PATH</code>, cliquez sur le bouton <bold>Vérifier la disponibilité</bold> ci-dessous pour activer ClamAV GUI gratuitement"
      },
      "buttons": {
