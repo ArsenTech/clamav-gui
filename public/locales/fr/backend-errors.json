@@ -1,0 +1,84 @@
+{
+     "no-files": {
+          "quarantine": "Aucun fichier fourni pour la mise en quarantaine",
+          "deletion": "Aucun fichier fourni pour la suppression"
+     },
+     "no-ids": {
+          "restoration": "Aucun ID fourni pour la restauration",
+          "clear-quarantine": "Aucun ID fourni pour vider la quarantaine"
+     },
+     "days": {
+          "gt-zero": "Le nombre de jours doit être supérieur à 0",
+          "exceed-365": "Le nombre de jours ne peut pas dépasser 365"
+     },
+     "id-empty": "L'ID ne peut pas être vide",
+     "date-empty": "La date ne peut pas être vide",
+     "history": {
+          "date-not-found": "Fichier d'historique de cette date introuvable",
+          "item-not-found": "Entrée de l'historique introuvable"
+     },
+     "antivirus": {
+          "no-monitoring-paths": "Aucun chemin fourni pour la surveillance",
+          "threat-empty": "Le nom de la menace ne peut pas être vide",
+          "restore-dest-exists": "La destination de restauration existe déjà",
+          "no-scan-targets": "Aucune cible d'analyse fournie",
+          "no-curr-scan": "Aucune analyse n'est en cours",
+          "no-realtime-paths": "Aucun chemin fourni pour l'analyse en temps réel",
+          "scan-already-running": "Une analyse est déjà en cours",
+          "scan-failed": "Échec de l'analyse",
+          "invalid-scan-target": "Cible d'analyse non valide : {{path}}"
+     },
+     "log": {
+          "id-empty": "L'ID du log ne peut pas être vide",
+          "no-file": "Fichier journal introuvable"
+     },
+     "file": {
+          "path-empty": "Le chemin du fichier ne peut pas être vide",
+          "no-longer-exists": "Le fichier n'existe plus",
+          "quarantined": "Le fichier est déjà en quarantaine",
+          "path-not-found": "Le chemin n'existe pas : {{path}}",
+          "parent-dir-create-error": "Échec de la création du dossier parent : {{error}}",
+          "invalid-paths": "Les chemins suivants n'existent pas : {{paths}}"
+     },
+     "clamav": {
+          "not-found": "ClamAV est introuvable. Installez ClamAV et assurez-vous que clamscan est disponible dans le PATH, ou signalez le bug si un problème est survenu.",
+          "scan-error": "Erreur d'analyse ClamAV",
+          "cmd-not-found": "{{command}} est introuvable."
+     },
+     "scheduler": {
+          "job": {
+               "exists": "La tâche planifiée existe déjà",
+               "not-found": "Tâche planifiée introuvable dans scheduler.json"
+          },
+          "task": {
+               "name-empty": "Le nom de la tâche ne peut pas être vide",
+               "command-empty": "La commande de la tâche ne peut pas être vide"
+          },
+          "time-empty": "L'heure ne peut pas être vide",
+          "error": {
+               "create": "Échec de la création de la tâche planifiée",
+               "delete": "Échec de la suppression de la tâche planifiée",
+               "run": "Échec de l'exécution de la tâche planifiée"
+          },
+          "invalid": {
+               "hours": "Les heures doivent être comprises entre 0 et 23",
+               "minutes": "Les minutes doivent être comprises entre 0 et 59"
+          },
+          "unsupported": {
+               "custom-scan": "La planification d'analyses personnalisées n'est pas encore prise en charge",
+               "scan-type": "Type d'analyse non pris en charge",
+               "platform": "Le planificateur n'est pas encore pris en charge sur cette plateforme"
+          },
+          "schtasks-failed": "Échec de la requête schtasks : {{error}}"
+     },
+     "bulk-actions": {
+          "quarantine-failed_one": "L'opération de mise en quarantaine a échoué.",
+          "quarantine-failed_other": "Les {{count}} opérations de mise en quarantaine ont toutes échoué.",
+          "delete-failed_one": "L'opération de suppression a échoué.",
+          "delete-failed_other": "Les {{count}} opérations de suppression ont toutes échoué",
+          "restore-failed_one": "L'opération de restauration a échoué.",
+          "restore-failed_other": "Les {{count}} opérations de restauration ont toutes échoué",
+          "clear-failed_one": "L'opération d'effacement a échoué.",
+          "clear-failed_other": "Les {{count}} opérations d'effacement ont toutes échoué"
+     }
+}

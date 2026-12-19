@@ -5,6 +5,7 @@
           "file": "Choisir un fichier à analyser",
           "folder": "Choisir plusieurs dossiers à analyser"
      },
+     "choose-scan-type": "Choisir un type d'analyse",
      "scan-type": {
           "title": "Type d'analyse : {{scanType}}",
           "main": {
@@ -31,6 +32,7 @@
           "files": "{{scanned}} fichiers analysés",
           "scanning": "Analyse en cours..."
      },
+     "progress": "{{percentage}}% analysés",
      "items": {
           "currently-scanned": "Actuellement analysé",
           "location": "Emplacement de l'analyse",
@@ -47,6 +49,7 @@
      },
      "finished": {
           "error": "Échec de l'analyse",
+          "partial": "Analyse terminée avec des fichiers restreints ou inaccessibles",
           "no-threats": "Aucune menace détectée !",
           "with-threats_one": "Une menace nécessite une attention",
           "with-threats_two": "Deux menaces nécessitent une attention",

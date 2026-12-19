@@ -32,15 +32,18 @@
      },
      "heading": {
           "threats": {
+               "id": "ID de la menace",
                "threat": "Menace",
                "path": "Chemin",
                "detected-at": "Date de détection"
           },
           "quarantine": {
+               "id": "ID de la menace infectée",
                "quarantined-at": "Date de mise en quarantaine",
                "size": "Taille"
           },
           "history": {
+               "id": "ID de l'entrée",
                "timestamp": "Horodatage",
                "event": "Événement",
                "details": "Détails"
