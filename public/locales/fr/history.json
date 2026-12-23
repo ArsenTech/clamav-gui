@@ -10,6 +10,11 @@
           "acknowledged": "Effacer les événements traités",
           "errors": "Effacer les erreurs",
           "warnings": "Effacer les avertissements",
+          "last-24-hours": "Effacer les dernières 24 heures",
+          "last-7-days": "Effacer les 7 derniers jours",
+          "last-30-days": "Effacer les 30 derniers jours",
+          "by-date": "Effacer jusqu'à une date",
+          "by-range": "Effacer par plage de dates",
           "loading": "Effacement en cours..."
      },
      "export": {
@@ -22,7 +27,12 @@
           "all": "Historique effacé !",
           "acknowledged": "Entrées traitées effacées !",
           "error": "Toutes les erreurs effacées !",
-          "warning": "Tous les avertissements effacés !"
+          "warning": "Tous les avertissements effacés !",
+          "last24-hours": "Entrées des dernières 24 heures effacées !",
+          "last7-days": "Entrées des 7 derniers jours effacées !",
+          "last30-days": "Entrées des 30 derniers jours effacées !",
+          "by-date": "Entrées jusqu'à la date choisie effacées !",
+          "by-range": "Entrées de la plage choisie effacées !"
      },
      "events": {
           "real-time-error": "Échec de l'analyse en temps réel",
@@ -40,7 +50,13 @@
           "scheduler-delete": "Tâche d'analyse planifiée supprimée",
           "scheduler-trigger": "Tâche d'analyse planifiée déclenchée",
           "file-delete": "Fichier supprimé",
-          "file-delete-error": "Échec de la suppression du fichier"
+          "file-delete-error": "Échec de la suppression du fichier",
+          "gui-updater-check-error": "Échec de la recherche de mise à jour de l'interface",
+          "gui-updater-started": "Mise à jour de l'interface démarrée",
+          "gui-updater-finished": "Mise à jour de l'interface terminée",
+          "gui-updater-error": "Échec de la mise à jour de l'interface",
+          "gui-updater-updated": "L'interface est à jour",
+          "gui-updater-needed": "Mise à jour de l'interface disponible"
      },
      "behavior": {
           "balanced": "Équilibré",
@@ -82,6 +98,22 @@
           "scheduler-trigger-error": "Échec de l'exécution de la tâche planifiée : {{task}}",
           "scheduler-trigger": "Tâche planifiée déclenchée manuellement : {{task}}",
           "file-delete": "Le fichier a été supprimé : {{path}}",
-          "file-delete-error": "Échec de la suppression du fichier : {{path}} ({{err}})"
+          "file-delete-error": "Échec de la suppression du fichier : {{path}} ({{err}})",
+          "gui-updater-check-error": "Échec de la recherche de mises à jour : {{err}}",
+          "gui-updater-started": "ClamAV GUI est en cours de mise à jour vers la nouvelle version",
+          "gui-updater-finished": "ClamAV GUI a été mis à jour avec succès vers la nouvelle version",
+          "gui-updater-error": "Échec de la mise à jour de l'interface : {{err}}",
+          "gui-updater-updated": "Vous utilisez la dernière version de ClamAV GUI : v{{version}}",
+          "gui-updater-needed": "Une nouvelle version de ClamAV GUI est disponible"
+     },
+     "clear-date": {
+          "title": "Effacer jusqu'à une date",
+          "desc": "Choisissez une date pour effacer les événements jusqu'à cette date. Le reste de ces événements restera.",
+          "date-label": "Date limite"
+     },
+     "clear-range": {
+          "title": "Effacer par plage de dates",
+          "desc": "Choisissez une plage pour effacer les événements compris dans celle-ci. Le reste de ces événements restera.",
+          "range-label": "Plage de dates à effacer"
      }
 }

@@ -7,8 +7,10 @@
           "history": "Échec du chargement des données d'historique récentes",
           "scheduler": "Échec du chargement des analyses planifiées",
           "exclusions": "Échec du chargement des exclusions existantes",
-          "realtime-paths": "Échec du chargement des chemins pour l'analyse en temps réel"
+          "realtime-paths": "Échec du chargement des chemins pour l'analyse en temps réel",
+          "date": "Échec de la récupération de la date"
      },
+     "scan-status-error": "Échec de la récupération de l'état de l'analyse",
      "scan-stop-error": "Échec de l'arrêt de l'analyse",
      "scan-start-error": "Échec du démarrage de l'analyse",
      "log-reveal-error": "Échec de l'affichage du fichier journal",
@@ -91,6 +93,8 @@
           "directory-path": {
                "required": "Le chemin du dossier est requis.",
                "too-long": "Le chemin du dossier est trop long."
-          }
+          },
+          "date-no-future": "La date ne peut pas être dans le futur",
+          "invalid-range": "Sélectionnez une plage de dates complète"
      }
 }
