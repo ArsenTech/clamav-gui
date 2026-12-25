@@ -134,10 +134,10 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [ ] Continue writing the Troubleshooting Guide once it has new or missing info
 - [ ] Continue writing the FAQ section once it has new or missing info
 - [ ] Translate new parts after running `npm run i18n:missing-keys [lang-codes]`
-  - **🇫🇷 French** (`fr`) - 99% translated
-  - **🇵🇱 Polish** (`pl`) - 83% translated
-  - **🇹🇷 Turkish** (`tr`) - 99% translated
-  - **🇨🇳 Mandarin Chinese**  (`zh-CN`) - 91% translated
+  - [ ] **🇫🇷 French** (`fr`) — 99%
+  - [ ] **🇵🇱 Polish** (`pl`) — 83%
+  - [ ] **🇹🇷 Turkish** (`tr`) — 99%
+  - [ ] **🇨🇳 Mandarin Chinese** (`zh-CN`) — 91%
 
 ### Built With
 - [![Tauri][tauri-shield]][tauri-url]
