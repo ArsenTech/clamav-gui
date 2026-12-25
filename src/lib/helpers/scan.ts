@@ -1,7 +1,7 @@
 import { FILE_SCAN_WHITELIST } from "../constants/settings";
 import { DESC_WHITELIST, SCAN_SETTINGS } from "../constants/settings/scan-options";
 import { Mutable } from "../types";
-import { ScanOptionKeys, ScanProfileValues } from "../types/settings";
+import { AllScanOptionKeys, ScanProfileValues } from "../types/settings";
 
 export function mapScanSettingsToArgs(
   settings: ScanProfileValues,
@@ -50,15 +50,15 @@ export function hydrateProfile(profile: ScanProfileValues, isFile = false) {
   const whitelist = new Set(FILE_SCAN_WHITELIST)
   const result: Mutable<ScanProfileValues> = {};
   for (const key in SCAN_SETTINGS) {
-    if(!whitelist.has(key as ScanOptionKeys) && isFile) continue;
-    const opt = SCAN_SETTINGS[key as ScanOptionKeys];
+    if(!whitelist.has(key as AllScanOptionKeys) && isFile) continue;
+    const opt = SCAN_SETTINGS[key as AllScanOptionKeys];
     if (opt.value.default !== undefined)
-      result[key as ScanOptionKeys] = opt.value.default;
+      result[key as AllScanOptionKeys] = opt.value.default;
   }
   return { ...result, ...profile };
 }
 
-const DESC_KEYS: Set<ScanOptionKeys> = new Set(DESC_WHITELIST)
-export function isDescKey(key: ScanOptionKeys): key is typeof DESC_WHITELIST[number] {
-  return DESC_KEYS.has(key as ScanOptionKeys);
+const DESC_KEYS: Set<AllScanOptionKeys> = new Set(DESC_WHITELIST)
+export function isDescKey(key: AllScanOptionKeys): key is typeof DESC_WHITELIST[number] {
+  return DESC_KEYS.has(key as AllScanOptionKeys);
 }

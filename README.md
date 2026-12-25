@@ -94,7 +94,7 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
   - [X] Add/fix missing `.DirIcon`
   - [X] Review AppImage desktop/icon metadata
   - [ ] Retest AppImage catalog submission
-- [ ] Ability to search settings
+- [X] Ability to search settings
 
 #### v1.0.9
 - [ ] Investigate Linux AppImage compatibility on newer Kubuntu/Ubuntu versions

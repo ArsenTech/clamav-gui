@@ -1,6 +1,6 @@
 import { BadgeVisibility, ScanProfile, ScanType, SidebarCollapsible } from "./enums";
 import { COLORS } from "../constants/colors";
-import { SCAN_SETTINGS } from "../constants/settings/scan-options";
+import { ADVANCED_SCAN_SETTINGS, SCAN_SETTINGS } from "../constants/settings/scan-options";
 import { DateFormatType, BehaviorMode } from "./enums";
 import { THEMES } from "../constants/settings";
 import { LucideIcon } from "lucide-react";
@@ -10,9 +10,11 @@ export type CloseButtonBehavior = "exit" | "minimize-to-tray";
 export type DateFormat = "dd/MM/yyyy HH:mm:ss" | "MM/dd/yyyy HH:mm:ss" | "yyyy-MM-dd HH:mm:ss"
 export type Theme = typeof THEMES[number];
 
-export type ScanOptionKeys = keyof typeof SCAN_SETTINGS;
+export type AllScanOptionKeys = keyof typeof SCAN_SETTINGS;
+export type AdvancedScanKeys = keyof typeof ADVANCED_SCAN_SETTINGS
+export type ScanOptionKeys = Exclude<AllScanOptionKeys,AdvancedScanKeys>
 export type ScanProfileValues = {
-     [K in ScanOptionKeys]?: string | number | boolean;
+     [K in AllScanOptionKeys]?: string | number | boolean;
 };
 export interface ISchedulerFormValues{
      interval: SchedulerType["interval"] | null,

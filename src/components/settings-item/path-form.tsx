@@ -17,9 +17,10 @@ interface Props{
      formTitle: string;
      description?: string
      onSubmit: (values: PathFormType) => void
-     onDelete: (path: string) => void
+     onDelete: (path: string) => void,
+     id?: string
 }
-export default function FolderPathForm({data, onSubmit, onDelete, title, addButtonText, confirmationTitle, emptyText, formTitle, description}: Props){
+export default function FolderPathForm({data, onSubmit, onDelete, title, addButtonText, confirmationTitle, emptyText, formTitle, description, id}: Props){
      const [isOpen, setIsOpen] = useState(false);
      const [isOpenDelete, setIsOpenDelete] = useState(false)
      const [currPath, setCurrPath] = useState("")
@@ -37,6 +38,7 @@ export default function FolderPathForm({data, onSubmit, onDelete, title, addButt
                          {addButtonText}
                     </Button>
                )}
+               id={id}
           >
                {data.length > 0 ? (
                     <ul className="space-y-2">

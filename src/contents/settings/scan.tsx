@@ -76,6 +76,7 @@ export default function ScanSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("confirm-stop.title")}
                          description={t("confirm-stop.desc")}
+                         id="confirm-stop"
                     >
                          <Switch
                               checked={settings.confirmStopScan}
@@ -86,6 +87,7 @@ export default function ScanSettings({scanProfile}: SettingsProps){
                          <SettingsOption
                               title={t("mac-os-exclusion.title")}
                               description={t("mac-os-exclusion.desc")}
+                              id="mac-os-exclusion"
                          >
                               <Switch
                                    checked={includeMacSystemExclusions}
@@ -108,6 +110,8 @@ export default function ScanSettings({scanProfile}: SettingsProps){
                          >
                               {visibleOptions.map(option=>(
                                    <SettingsOption
+                                        key={option.optionKey}
+                                        id={option.optionKey}
                                         title={scanTxt(`labels.${option.optionKey}`)}
                                         description={option.flag}
                                         tooltip={isDescKey(option.optionKey) ? scanTxt(`descriptions.${option.optionKey}`) : undefined}
@@ -162,6 +166,7 @@ export default function ScanSettings({scanProfile}: SettingsProps){
                          data={dirExclusions}
                          onSubmit={values=>handleExclusionAction(values.path,"exclude")}
                          onDelete={path=>handleExclusionAction(path,"remove")}
+                         id="exclusions"
                     />
                )}
           </div>

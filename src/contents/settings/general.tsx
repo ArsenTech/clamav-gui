@@ -30,7 +30,7 @@ export default function GeneralSettings(){
                     className="space-y-4"
                >
                     <p className="text-muted-foreground font-semibold">{t("appearance.theme.title")}</p>
-                    <div className="flex justify-center items-center flex-wrap gap-3">
+                    <div className="flex justify-center items-center flex-wrap gap-3" id="theme">
                          {THEME_SETTINGS.theme.map(({theme, Icon})=>(
                               <div key={theme} className={cn("bgxt-card-foreground rounded-md shadow-sm border p-4 flex justify-center items-center gap-2 flex-col h-32 min-w-32 flex-1 text-center hover:border-primary hover:cursor-pointer transition-all",currTheme===theme ? "border-primary bg-primary/10" : "border-border bg-card")} onClick={()=>setTheme(theme)}>
                                    <Icon className="size-16"/>
@@ -41,7 +41,7 @@ export default function GeneralSettings(){
                          ))}
                     </div>
                     <p className="text-muted-foreground font-semibold">{t("appearance.color.title")}</p>
-                    <div className="flex justify-center items-center flex-wrap gap-3">
+                    <div className="flex justify-center items-center flex-wrap gap-3" id="color">
                          {THEME_SETTINGS.color.map(({name, className, hoverClass})=>(
                               <div key={name} className={cn("bgxt-card-foreground rounded-md shadow-sm border p-4 flex justify-center items-center gap-2 flex-col h-32 min-w-32 flex-1 text-center hover:border-blue-600 hover:cursor-pointer transition-all",currColor===name ? "border-primary bg-primary/10" : "border-border bg-card",hoverClass)} onClick={()=>setColor(name)}>
                                    <Palette className={cn("size-16",className)}/>
@@ -54,6 +54,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("ui.sidebar.title")}
                          description={t("ui.sidebar.desc")}
+                         id="sidebar-state"
                     >
                          <Select
                               value={settings.sidebarCollapsible}
@@ -77,6 +78,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("ui.reduce-motion.title")}
                          description={t("ui.reduce-motion.desc")}
+                         id="reduce-motion"
                     >
                          <Switch
                               checked={settings.reduceMotion}
@@ -88,6 +90,7 @@ export default function GeneralSettings(){
                     Icon={Calendar}
                     title={t("date-format.title")}
                     className="space-y-2"
+                    id="date-format"
                >
                     {DATE_TIME_FORMATS.map(({format,type})=>(
                          <Item
@@ -114,6 +117,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("ui.scheduler-ui.title")}
                          description={t("ui.scheduler-ui.desc")}
+                         id="scheduler-ui"
                     >
                          <Switch
                               checked={settings.enableSchedulerUI}
@@ -123,6 +127,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("ui.language.title")}
                          description={t("ui.language.desc")}
+                         id="language"
                     >
                          <Suspense fallback={<Skeleton className="h-9 w-32"/>}>
                               <LanguageSelector/>
@@ -131,6 +136,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("ui.badge.title")}
                          description={t("ui.badge.desc")}
+                         id="badge"
                     >
                          <Select
                               value={settings.badgeVisibility}
@@ -164,6 +170,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("notifs.scan-start.title")}
                          description={t("notifs.scan-start.desc")}
+                         id="notif-scan-start"
                     >
                          <Switch
                               disabled={!settings.notifPermitted}
@@ -174,6 +181,7 @@ export default function GeneralSettings(){
                     <SettingsOption
                          title={t("notifs.scan-finish.title")}
                          description={t("notifs.scan-finish.desc")}
+                         id="notif-scan-finish"
                     >
                          <Switch
                               disabled={!settings.notifPermitted}

@@ -6,11 +6,12 @@ interface Props{
      title: string,
      description: string,
      children: React.ReactNode,
-     tooltip?: string
+     tooltip?: string,
+     id?: string
 }
-export default function SettingsOption({title, description, children, tooltip}: Props){
+export default function SettingsOption({title, description, children, tooltip, id}: Props){
      return (
-          <div className="flex flex-row items-center justify-between">
+          <div className="flex flex-row items-center justify-between" id={id}>
                <div className="space-y-1">
                     <Label className="flex items-center gap-2">
                          {title}

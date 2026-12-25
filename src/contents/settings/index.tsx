@@ -10,19 +10,16 @@ import { useSettings } from "@/context/settings";
 import { useTranslation } from "react-i18next";
 import { SettingsTab, ScanProfile } from "@/lib/types/enums";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { DEFAULT_SETTINGS } from "@/lib/constants/settings";
 import useWindowTitle from "@/hooks/use-window-title";
 import { Skeleton } from "@/components/ui/skeleton";
-import { InputGroup, InputGroupAddon, InputGroupInput } from "@/components/ui/input-group";
+import SettingsSearch from "@/components/settings-item/settings-search";
+import useSettingsSearch from "@/hooks/use-settings-search";
 
 const ImportExportSettings = lazy(()=>import("@/components/settings-item/import-export"));
 
 export default function SettingsContent(){
      const [searchParams] = useSearchParams();
      const {settings, setSettings} = useSettings();
-     const [scanProfile, setScanProfile] = useState<ScanProfile>(
-          settings.currScanProfile || DEFAULT_SETTINGS.currScanProfile
-     );
      const [tab, setTab] = useState(()=>searchParams.get("tab") ?? (localStorage.getItem("settings-tab") || SettingsTab.General));
      const changeTab = (tab: SettingsTab) => {
           setTab(tab);
@@ -34,6 +31,7 @@ export default function SettingsContent(){
      useWindowTitle(!activeTab ? t("window-titles.general") : t(`window-titles.${activeTab.page}`, {
           defaultValue: t("window-titles.general")
      }))
+     const {scrollRef, handleSearch} = useSettingsSearch({changeTab, tab})
      return (
           <>
           <div className="flex justify-between items-center gap-2 w-full">
@@ -42,12 +40,10 @@ export default function SettingsContent(){
                     <div className="flex items-center gap-3">
                          <Label>{t("scan-profile.title")}</Label>
                          <Select
-                              value={scanProfile}
-                              onValueChange={v=>{
-                                   const profile = v as ScanProfile;
-                                   setScanProfile(profile);
-                                   setSettings({ currScanProfile: profile });
-                              }}
+                              value={settings.currScanProfile}
+                              onValueChange={value =>
+                                   setSettings({ currScanProfile: value as ScanProfile })
+                              }
                          >
                               <SelectTrigger className="w-48">
                                    <SelectValue />
@@ -73,17 +69,10 @@ export default function SettingsContent(){
                     </Suspense>
                </div>
           </div>
-          <InputGroup>
-               <InputGroupInput
-                    placeholder="Search for a setting..."
-               />
-               <InputGroupAddon>
-                    <Search/>
-               </InputGroupAddon>
-          </InputGroup>
+          <SettingsSearch onSearch={handleSearch}/>
           <Tabs
                onValueChange={tab=>changeTab(tab as SettingsTab)}
-               defaultValue={tab}
+               value={tab}
                className="w-full"
           >
                <TabsList className="w-full">
@@ -94,7 +83,7 @@ export default function SettingsContent(){
                          </TabsTrigger>
                     ))}
                </TabsList>
-               <ScrollArea className="h-[calc(100dvh-220px)]">
+               <ScrollArea className="h-[82dvh]" ref={scrollRef}>
                     {activeTab && (
                          <TabsContent value={activeTab.page}>
                               <Suspense fallback={<activeTab.Loader/>}>

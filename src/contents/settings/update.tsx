@@ -106,6 +106,7 @@ export default function UpdateSettings(){
                     Icon={BugOff}
                     title={t("definitions.title")}
                     className="flex flex-col items-center gap-4"
+                    id="definitions"
                >
                     <div className="flex justify-center items-center gap-4">
                          <Icon className={cn("size-12",isRequired ? "text-destructive" : "text-emerald-600", (isUpdatingDefs || isInitializing) && "text-muted-foreground")}/>
@@ -147,6 +148,7 @@ export default function UpdateSettings(){
                     Icon={RotateCcw}
                     title={t("gui.title")}
                     className="flex justify-center items-center gap-2 flex-col"
+                    id="gui"
                >
                     <h2 className={cn(
                          "text-xl md:text-2xl lg:text-3xl font-semibold",

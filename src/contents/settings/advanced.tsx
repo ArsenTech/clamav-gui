@@ -1,4 +1,4 @@
-import { SCAN_SETTINGS } from "@/lib/constants/settings/scan-options";
+import { ADVANCED_SCAN_SETTINGS } from "@/lib/constants/settings/scan-options";
 import { Switch } from "@/components/ui/switch";
 import { useSettings } from "@/context/settings";
 import { DEFAULT_BACKEND_SETTINGS, DEFAULT_SETTINGS, FILE_SCAN_WHITELIST, MAX_LONG_LINES_CHOICES, SCAN_OPTION_ICON } from "@/lib/constants/settings";
@@ -17,7 +17,7 @@ import { toast } from "sonner";
 import { store } from "@/lib/store";
 import SettingsOption from "@/components/settings-item/settings-option";
 import { useTranslation } from "react-i18next";
-import { CloseButtonBehavior, IBackendSettings, ScanOptionKeys } from "@/lib/types/settings";
+import { CloseButtonBehavior, IBackendSettings, AllScanOptionKeys } from "@/lib/types/settings";
 import { ObjectEntries } from "@/lib/helpers";
 import { ChoiceOption } from "@/components/settings-item/scan-option";
 import { ActionType, DangerZoneConfState } from "@/lib/types";
@@ -68,8 +68,8 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
           await updatePaths(newArr);
      }
      const visibleOptions = useMemo(()=>{
-          const options = ObjectEntries(SCAN_SETTINGS).filter(([_,option])=>option.group==="advanced");
-          return scanProfile === "file" ? options.filter(([k])=>FILE_SCAN_WHITELIST.includes(k as ScanOptionKeys)) : options;
+          const options = ObjectEntries(ADVANCED_SCAN_SETTINGS);
+          return scanProfile === "file" ? options.filter(([k])=>FILE_SCAN_WHITELIST.includes(k as AllScanOptionKeys)) : options;
      },[scanProfile])
      const handleDangerZoneAction = (type: ActionType) => {
           if (isPending) return;
@@ -117,6 +117,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("dev-mode.title")}
                          description={t("dev-mode.desc")}
+                         id="dev-mode"
                     >
                          <Switch
                               checked={settings.developerMode}
@@ -126,12 +127,14 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("real-time-scan.title")}
                          description={t("real-time-scan.desc")}
+                         id="real-time-scan"
                     >
                          <RealTimeToggle/>
                     </SettingsOption>
                     <SettingsOption
                          title={t("behavior.title")}
                          description={t("behavior.desc")}
+                         id="behavior"
                     >
                          <Select
                               value={settings.behavior}
@@ -169,6 +172,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("tray-startup.close-behavior.title")}
                          description={t("tray-startup.close-behavior.desc")}
+                         id="close-behavior"
                     >
                          <SelectorField
                               value={closeBehavior}
@@ -191,6 +195,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("logs.auto-scroll.title")}
                          description={t("logs.auto-scroll.desc")}
+                         id="log-autoscroll"
                     >
                          <Switch
                               checked={settings.autoScrollText}
@@ -200,6 +205,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("logs.max-lines.title")}
                          description={t("logs.max-lines.desc")}
+                         id="log-max-lines"
                     >
                          <Select
                               value={settings.maxLogLines.toString()}
@@ -230,6 +236,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                          return (
                               <SettingsOption
                                    key={key}
+                                   id={key}
                                    title={scanTxt(`labels.${key}`)}
                                    description={option.flag}
                                    tooltip={isDescKey(key) ? scanTxt(`descriptions.${key}`) : undefined}
@@ -283,6 +290,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                          data={monitoringPaths}
                          onSubmit={values=>handlePathAction(values.path,"add")}
                          onDelete={path=>handlePathAction(path,"remove")}
+                         id="monitored-paths"
                     />
                )}
                <SettingsItem
@@ -295,6 +303,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("danger-zone.delete.title")}
                          description={t("danger-zone.delete.desc")}
+                         id="delete-settings"
                     >
                          <LoadingButton
                               isLoading={isPending}
@@ -309,6 +318,7 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                     <SettingsOption
                          title={t("danger-zone.restore.title")}
                          description={t("danger-zone.restore.desc")}
+                         id="restore-settings"
                     >
                          <LoadingButton
                               isLoading={isPending}

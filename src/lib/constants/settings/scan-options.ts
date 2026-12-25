@@ -1,5 +1,132 @@
 import { ScanOptionGroup } from "@/lib/types/enums";
-import { ScanOptionKeys } from "@/lib/types/settings";
+import { AllScanOptionKeys } from "@/lib/types/settings";
+
+export const ADVANCED_SCAN_SETTINGS = {
+  // Output
+  debug: {
+    flag: "--debug",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+
+  // Detection
+  heuristicAlerts: {
+    flag: "--heuristic-alerts",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: true },
+  },
+  heuristicPrecedence: {
+    flag: "--heuristic-scan-precedence",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+  structuredSSNFormat: {
+    flag: "--structured-ssn-format",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: ["detectStructured"],
+    value: {
+      kind: "choice",
+      default: 0,
+      choices: [ 0, 1, 2 ],
+      choiceKey: "ssn-formats"
+    },
+  },
+  structuredSSNCount: {
+    flag: "--structured-ssn-count",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: ["detectStructured"],
+    value: { kind: "input", inputType: "number", min: 1, max: 100, default: undefined },
+  },
+  structuredCCCount: {
+    flag: "--structured-cc-count",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: ["detectStructured"],
+    value: { kind: "input", inputType: "number", min: 1, max: 100, default: undefined },
+  },
+
+  // File Types
+  detectBroken: {
+    flag: "--detect-broken",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+
+  // Advanced
+  noCerts: {
+    flag: "--nocerts",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+  disableCache: {
+    flag: "--disable-cache",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+  officialDbOnly: {
+    flag: "--official-db-only",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+  leaveTemps: {
+    flag: "--leave-temps",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: false },
+  },
+  bytecode: {
+    flag: "--bytecode",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "yes-no", default: true },
+  },
+  bytecodeUnsigned: {
+    flag: "--bytecode-unsigned",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: ["bytecode"],
+    value: { kind: "yes-no", default: false },
+  },
+  bytecodeTimeout: {
+    flag: "--bytecode-timeout",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: ["bytecode"],
+    value: { kind: "input", inputType: "number", min: 100, max: 60000, default: undefined },
+  },
+  databasePath: {
+    flag: "--database",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "input", inputType: "path", default: undefined, min: undefined, max: undefined },
+  },
+  tempDir: {
+    flag: "--tempdir",
+    group: ScanOptionGroup.Advanced,
+    conflictsWith: [],
+    dependsOn: [],
+    value: { kind: "input", inputType: "path", default: undefined, min: undefined, max: undefined },
+  }
+} as const
 
 export const SCAN_SETTINGS = {
   // File System
@@ -78,12 +205,12 @@ export const SCAN_SETTINGS = {
     dependsOn: [],
     value: { kind: "yes-no", default: false },
   },
-  debug: {
-    flag: "--debug",
-    group: ScanOptionGroup.Advanced,
+  alertEncrypted: {
+    flag: "--alert-encrypted",
+    group: ScanOptionGroup.Output,
     conflictsWith: [],
     dependsOn: [],
-    value: { kind: "yes-no", default: false },
+    value: {kind: "yes-no", default: true}
   },
 
   // Detection
@@ -93,20 +220,6 @@ export const SCAN_SETTINGS = {
     conflictsWith: [],
     dependsOn: [],
     value: { kind: "yes-no", default: true },
-  },
-  heuristicAlerts: {
-    flag: "--heuristic-alerts",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: true },
-  },
-  heuristicPrecedence: {
-    flag: "--heuristic-scan-precedence",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: false },
   },
   detectPUA: {
     flag: "--detect-pua",
@@ -121,32 +234,6 @@ export const SCAN_SETTINGS = {
     conflictsWith: [],
     dependsOn: [],
     value: { kind: "yes-no", default: false },
-  },
-  structuredSSNFormat: {
-    flag: "--structured-ssn-format",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: ["detectStructured"],
-    value: {
-      kind: "choice",
-      default: 0,
-      choices: [ 0, 1, 2 ],
-      choiceKey: "ssn-formats"
-    },
-  },
-  structuredSSNCount: {
-    flag: "--structured-ssn-count",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: ["detectStructured"],
-    value: { kind: "input", inputType: "number", min: 1, max: 100, default: undefined },
-  },
-  structuredCCCount: {
-    flag: "--structured-cc-count",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: ["detectStructured"],
-    value: { kind: "input", inputType: "number", min: 1, max: 100, default: undefined },
   },
 
   // File Types
@@ -199,13 +286,6 @@ export const SCAN_SETTINGS = {
     dependsOn: [],
     value: { kind: "yes-no", default: true },
   },
-  detectBroken: {
-    flag: "--detect-broken",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: false },
-  },
 
   // Limits / Performance
   maxFileSize: {
@@ -221,13 +301,6 @@ export const SCAN_SETTINGS = {
     conflictsWith: [],
     dependsOn: [],
     value: { kind: "input", inputType: "number", min: 64, max: 1024 * 1024, default: 400_000 },
-  },
-  alertEncrypted: {
-    flag: "--alert-encrypted",
-    group: ScanOptionGroup.Output,
-    conflictsWith: [],
-    dependsOn: [],
-    value: {kind: "yes-no", default: true}
   },
   maxFiles: {
     flag: "--max-files",
@@ -252,75 +325,13 @@ export const SCAN_SETTINGS = {
   },
 
   // Advanced
-  noCerts: {
-    flag: "--nocerts",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: false },
-  },
-  disableCache: {
-    flag: "--disable-cache",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: false },
-  },
-  officialDbOnly: {
-    flag: "--official-db-only",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: false },
-  },
-  leaveTemps: {
-    flag: "--leave-temps",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: false },
-  },
-  bytecode: {
-    flag: "--bytecode",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "yes-no", default: true },
-  },
-  bytecodeUnsigned: {
-    flag: "--bytecode-unsigned",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: ["bytecode"],
-    value: { kind: "yes-no", default: false },
-  },
-  bytecodeTimeout: {
-    flag: "--bytecode-timeout",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: ["bytecode"],
-    value: { kind: "input", inputType: "number", min: 100, max: 60000, default: undefined },
-  },
-  databasePath: {
-    flag: "--database",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "input", inputType: "path", default: undefined, min: undefined, max: undefined },
-  },
-  tempDir: {
-    flag: "--tempdir",
-    group: ScanOptionGroup.Advanced,
-    conflictsWith: [],
-    dependsOn: [],
-    value: { kind: "input", inputType: "path", default: undefined, min: undefined, max: undefined },
-  },
+  ...ADVANCED_SCAN_SETTINGS
 } as const
 
 export const SCAN_SETTINGS_GROUPED = Object.groupBy(
   Object.entries(SCAN_SETTINGS).map(([key,obj])=>({
   ...obj,
-  optionKey: key as ScanOptionKeys
+  optionKey: key as AllScanOptionKeys
 })),({group})=>group)
 
 export const DESC_WHITELIST = ["debug","heuristicAlerts","bytecodeUnsigned"] as const

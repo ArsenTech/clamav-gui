@@ -1,5 +1,5 @@
 import { Files, Folder, Monitor, Moon, Sun, Gauge, ChevronsLeftRightEllipsis, ShieldCheck, SearchCode, LucideProps } from "lucide-react";
-import { IBackendSettings, IDateFormatSettings, ISettings, IThemeSettings, ScanOptionKeys } from "@/lib/types/settings";
+import { IBackendSettings, IDateFormatSettings, ISettings, IThemeSettings, AllScanOptionKeys } from "@/lib/types/settings";
 import { DateFormatType, ScanProfile, ScanOptionGroup, BehaviorMode, BadgeVisibility, SidebarCollapsible } from "@/lib/types/enums";
 
 export const THEMES = ["dark", "light", "system"] as const
@@ -41,7 +41,7 @@ export const DEFAULT_BACKEND_SETTINGS: IBackendSettings = {
      includeMacSystemExclusions: false,
      closeButtonBehavior: "minimize-to-tray",
 }
-export const FILE_SCAN_WHITELIST: ScanOptionKeys[] = [
+export const FILE_SCAN_WHITELIST: AllScanOptionKeys[] = [
      "algorithmicDetection",
      "heuristicAlerts",
      "detectPUA",

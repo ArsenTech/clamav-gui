@@ -68,3 +68,13 @@ export function getRandomEmoji(): "hmm" | "shrug" | "uncertain" {
   const randomIndex = Math.floor(Math.random()*array.length)
   return array[randomIndex]
 }
+
+export function findTitle(value: unknown, query: string): string | undefined {
+  if (!value || typeof value !== "object") return;
+
+  for (const [key, child] of Object.entries(value)) {
+    if ( key === "title" && typeof child === "string" && child.toLowerCase().includes(query)) return child;
+    const found = findTitle(child, query);
+    if (found) return found;
+  }
+}
