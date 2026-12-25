@@ -11,6 +11,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Expanded **🇫🇷 French** - Thanks [@mountaa](https://github.com/mountaa)
 ### Improved
 - Cleaned up unused Rust definitions and platform-specific code to eliminate compiler warnings.
+- Improved Linux AppImage packaging compliance
+  - Verified `.DirIcon` presence and PNG icon validity
+  - Added the `Utility` desktop application category
+  - Validated desktop entry and icon metadata
 
 [1.0.8]: https://github.com/ArsenTech/clamav-gui/releases/tag/v1.0.8
 

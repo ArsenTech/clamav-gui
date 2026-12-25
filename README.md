@@ -90,15 +90,17 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
   - [ ] Run initial `freshclam` update
   - [ ] Provide actionable permission/configuration errors
   - [ ] Investigate and possibly fix ClamAV availability detection
-- [ ] Investigate Linux AppImage compatibility on newer Kubuntu/Ubuntu versions
-  - GVFS/GIO symbol issue
-  - EGL_BAD_PARAMETER white screen
-  - Prefer `.deb` on Debian/Ubuntu-based systems when AppImage fails
 - [ ] Investigate Linux AppImage packaging compliance
   - [X] Add/fix missing `.DirIcon`
   - [X] Review AppImage desktop/icon metadata
   - [ ] Retest AppImage catalog submission
 - [ ] Ability to search settings
+
+#### v1.0.9
+- [ ] Investigate Linux AppImage compatibility on newer Kubuntu/Ubuntu versions
+  - GVFS/GIO symbol issue
+  - EGL_BAD_PARAMETER white screen
+  - Prefer `.deb` on Debian/Ubuntu-based systems when AppImage fails
 
 #### v1.1.x (Planned, Major)
 - [ ] ClamAV Engine Updater
