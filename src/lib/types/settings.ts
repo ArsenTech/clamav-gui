@@ -63,7 +63,8 @@ export interface IBackendSettings{
      monitoringPaths: string[],
      includeMacSystemExclusions: boolean,
      closeButtonBehavior: CloseButtonBehavior,
-     clamAvPath: string
+     clamAvPath: string,
+     freshclamPath: string
 }
 export interface ISettingsMetadata{
      schemaVersion: 1

@@ -129,3 +129,9 @@ export enum ScanResult {
     Failed = "failed",
     ClamavError = "clamav-error"
 }
+export enum FreshclamStatus{
+     Ready = "ready",
+     Missing = "missing",
+     Invalid = "invalid",
+     PermissionDenied = "permission-denied"
+}

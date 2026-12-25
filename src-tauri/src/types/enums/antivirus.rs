@@ -48,3 +48,12 @@ pub enum BehaviorMode {
     Strict,
     Expert,
 }
+
+#[derive(Debug, Clone, Serialize, specta::Type)]
+#[serde(rename_all = "kebab-case")]
+pub enum FreshclamStatus {
+    Ready,
+    Missing,
+    Invalid,
+    PermissionDenied,
+}

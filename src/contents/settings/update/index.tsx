@@ -18,6 +18,7 @@ import { useTranslation } from "react-i18next";
 import { useLocale } from "@/i18n/locale";
 import { IClamAvVersion } from "@/lib/types";
 import { getClamAvVersion } from "@/data/app";
+import FreshclamSettings from "./freshclam";
 
 export default function UpdateSettings(){
      const [updateState, setUpdateState] = useState<IDefsUpdaterState>(INITIAL_DEF_UPDATE_STATE);
@@ -103,48 +104,6 @@ export default function UpdateSettings(){
      return (
           <div className="px-1 py-2 space-y-3">
                <SettingsItem
-                    Icon={BugOff}
-                    title={t("definitions.title")}
-                    className="flex flex-col items-center gap-4"
-                    id="definitions"
-               >
-                    <div className="flex justify-center items-center gap-4">
-                         <Icon className={cn("size-12",isRequired ? "text-destructive" : "text-emerald-600", (isUpdatingDefs || isInitializing) && "text-muted-foreground")}/>
-                         <div className="text-center sm:text-left space-y-0.5">
-                              <h2 className={cn(
-                                   "text-xl md:text-2xl lg:text-3xl xl:text-[32px] font-semibold",
-                                   isRequired && !isUpdatingDefs ? "text-red-900 dark:text-red-300" :
-                                   (isUpdatingDefs || isInitializing) ? "text-muted-foreground" :
-                                   "text-emerald-900 dark:text-emerald-300")}
-                              >{t(`definitions.status.${definitionsText}`)}</h2>
-                              {lastUpdated && (
-                                   <p className="text-sm text-muted-foreground">
-                                        {t("definitions.last-updated",{
-                                             date: formatDistanceToNow(lastUpdated,{
-                                                  includeSeconds: true,
-                                                  addSuffix: true,
-                                                  locale: dateFns
-                                             })
-                                        })}
-                                   </p>
-                              )}
-                         </div>
-                    </div>
-                    <Button disabled={isUpdatingDefs} onClick={handleUpdateDefs}>
-                         <RotateCw className={cn(isUpdatingDefs && "animate-spin")}/>
-                         {isUpdatingDefs ? t("definitions.update.pending") : t("definitions.update.original")}
-                    </Button>
-                    {clamAvVersion && (
-                         <p className="text-sm text-muted-foreground" title={t("definitions.version")}>{t("definitions.clamav-version",{
-                              engine: clamAvVersion.engine,
-                              dbVersion: clamAvVersion.dbVersion
-                         })}</p>
-                    )}
-                    {exitMsg!==null && (
-                         <p className="text-sm text-muted-foreground">{exitCodes[exitMsg]}</p>
-                    )}
-               </SettingsItem>
-               <SettingsItem
                     Icon={RotateCcw}
                     title={t("gui.title")}
                     className="flex justify-center items-center gap-2 flex-col"
@@ -186,6 +145,49 @@ export default function UpdateSettings(){
                          </Button>
                     )}
                </SettingsItem>
+               <SettingsItem
+                    Icon={BugOff}
+                    title={t("definitions.title")}
+                    className="flex flex-col items-center gap-4"
+                    id="definitions"
+               >
+                    <div className="flex justify-center items-center gap-4">
+                         <Icon className={cn("size-12",isRequired ? "text-destructive" : "text-emerald-600", (isUpdatingDefs || isInitializing) && "text-muted-foreground")}/>
+                         <div className="text-center sm:text-left space-y-0.5">
+                              <h2 className={cn(
+                                   "text-xl md:text-2xl lg:text-3xl xl:text-[32px] font-semibold",
+                                   isRequired && !isUpdatingDefs ? "text-red-900 dark:text-red-300" :
+                                   (isUpdatingDefs || isInitializing) ? "text-muted-foreground" :
+                                   "text-emerald-900 dark:text-emerald-300")}
+                              >{t(`definitions.status.${definitionsText}`)}</h2>
+                              {lastUpdated && (
+                                   <p className="text-sm text-muted-foreground">
+                                        {t("definitions.last-updated",{
+                                             date: formatDistanceToNow(lastUpdated,{
+                                                  includeSeconds: true,
+                                                  addSuffix: true,
+                                                  locale: dateFns
+                                             })
+                                        })}
+                                   </p>
+                              )}
+                         </div>
+                    </div>
+                    <Button disabled={isUpdatingDefs} onClick={handleUpdateDefs}>
+                         <RotateCw className={cn(isUpdatingDefs && "animate-spin")}/>
+                         {isUpdatingDefs ? t("definitions.update.pending") : t("definitions.update.original")}
+                    </Button>
+                    {clamAvVersion && (
+                         <p className="text-sm text-muted-foreground" title={t("definitions.version")}>{t("definitions.clamav-version",{
+                              engine: clamAvVersion.engine,
+                              dbVersion: clamAvVersion.dbVersion
+                         })}</p>
+                    )}
+                    {exitMsg!==null && (
+                         <p className="text-sm text-muted-foreground">{exitCodes[exitMsg]}</p>
+                    )}
+               </SettingsItem>
+               <FreshclamSettings/>
           </div>
      )
 }

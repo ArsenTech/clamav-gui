@@ -3,13 +3,9 @@ use tauri::{command, Emitter};
 
 use crate::{
     helpers::{
-        history::append_update_history,
-        log::{initialize_log, log_err, log_info},
-        new_id, resolve_command, silent_command,
-    },
-    types::{
-        enums::history::{HistoryDetails, HistoryStatus, HistoryType, LogCategory},
-        structs::history::HistoryItem,
+        history::append_update_history, log::{initialize_log, log_err, log_info}, new_id, path::{check_freshclam_config, get_freshclam_config, get_freshclam_path}, settings::get_settings_as_string, silent_command,
+    }, system::backend_errors, types::{
+        enums::{antivirus::FreshclamStatus, history::{HistoryDetails, HistoryStatus, HistoryType, LogCategory}, settings::SettingKeyString}, structs::history::HistoryItem,
     },
 };
 
@@ -36,13 +32,22 @@ pub fn update_definitions(app: tauri::AppHandle) -> Result<(), String> {
         },
         &log_file,
     );
-    let freshclam = resolve_command("freshclam")?;
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    )?;
+    let config_path = get_settings_as_string(&app, SettingKeyString::FreshclamPath)?;
+    let freshclam_config = get_freshclam_config(config_path)?;
+    let freshclam = get_freshclam_path(custom_path)?;
     std::thread::spawn(move || {
         let _ = app.emit("freshclam:start", ()).map_err(|e| e.to_string());
 
-        let output = silent_command(&freshclam)
-            .arg("--stdout")
-            .output();
+        let mut cmd = silent_command(&freshclam);
+        cmd.arg("--stdout");
+        if let Some(config) = freshclam_config {
+            cmd.arg("--config-file").arg(config);
+        }
+        let output = cmd.output();
         match output {
             Ok(out) => {
                 let stdout = String::from_utf8_lossy(&out.stdout);
@@ -115,12 +120,35 @@ pub fn update_definitions(app: tauri::AppHandle) -> Result<(), String> {
 
 #[command]
 #[specta(result)]
-pub fn get_clamav_version() -> Result<String, String> {
-    let freshclam = resolve_command("freshclam")?;
-    let output = silent_command(&freshclam)
-        .arg("--version")
-        .output()
-        .map_err(|e| e.to_string())?;
-
+pub fn get_clamav_version(app: tauri::AppHandle) -> Result<String, String> {
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    )?;
+    let config_path = get_settings_as_string(&app, SettingKeyString::FreshclamPath)?;
+    let freshclam_config = get_freshclam_config(config_path)?;
+    let freshclam = get_freshclam_path(custom_path)?;
+    let mut cmd = silent_command(&freshclam);
+    cmd.arg("--stdout");
+    if let Some(config) = freshclam_config {
+        cmd.arg("--config-file").arg(config);
+    }
+    let output = cmd.output().map_err(|e| e.to_string())?;
     Ok(String::from_utf8_lossy(&output.stdout).trim().to_string())
+}
+
+#[tauri::command]
+#[specta::specta]
+pub fn get_freshclam_status(
+    app: tauri::AppHandle
+) -> Result<FreshclamStatus, String> {
+    let config_path = get_settings_as_string(
+        &app,
+        SettingKeyString::FreshclamPath
+    )?;
+    match get_freshclam_config(config_path)? {
+        Some(path) => check_freshclam_config(&path),
+        None => Err(backend_errors::NO_AUTO_FRESHCLAM_CONF_DETECTION.into()),
+        // "Automatic Freshclam config detection is not implemented"
+    }
 }

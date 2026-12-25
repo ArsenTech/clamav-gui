@@ -47,3 +47,5 @@ pub const INVALID_SCAN: &str = "antivirus.invalid-scan-target";
 pub const NO_COMMAND: &str = "clamav.cmd-not-found";
 pub const INVALID_PATHS: &str = "file.invalid-paths";
 pub const SCHTASKS_ERROR: &str = "scheduler.schtasks-failed";
+pub const NO_FRESHCLAM_CONFIG: &str = "antivirus.no-freshclam-config";
+pub const NO_AUTO_FRESHCLAM_CONF_DETECTION: &str = "antivirus.no-auto-freshclam-config";

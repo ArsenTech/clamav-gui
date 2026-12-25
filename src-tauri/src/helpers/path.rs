@@ -3,8 +3,7 @@
 use std::path::PathBuf;
 
 use crate::{
-    helpers::resolve_command,
-    system::backend_errors::{self}
+    helpers::resolve_command, system::backend_errors::{self}, types::enums::antivirus::FreshclamStatus
 };
 
 #[cfg(windows)]
@@ -81,4 +80,57 @@ pub fn get_clamav_path(custom_dir: Option<String>) -> Result<PathBuf, String> {
     }
 
     Err(backend_errors::NO_CLAMAV.into())
+}
+
+pub fn get_freshclam_path(custom_dir: Option<String>) -> Result<PathBuf, String> {
+    if let Some(dir) = custom_dir.filter(|p| !p.trim().is_empty()) {
+        let executable = if cfg!(windows) {
+            "freshclam.exe"
+        } else {
+            "freshclam"
+        };
+
+        let path = PathBuf::from(dir).join(executable);
+
+        return path.is_file()
+            .then_some(path)
+            .ok_or_else(|| backend_errors::NO_CLAMAV.into());
+    }
+
+    resolve_command("freshclam")
+}
+
+pub fn get_freshclam_config(custom_path: Option<String>) -> Result<Option<PathBuf>, String> {
+    let Some(path) = custom_path.filter(|p| !p.trim().is_empty()) else {
+        return Ok(None);
+    };
+
+    let path = PathBuf::from(path);
+
+    if !path.is_file() {
+        return Err(backend_errors::NO_FRESHCLAM_CONFIG.into());
+    }
+
+    Ok(Some(path))
+}
+
+pub fn check_freshclam_config(path: &std::path::Path) -> Result<FreshclamStatus, String> {
+    if !path.is_file() {
+        return Err(backend_errors::NO_FRESHCLAM_CONFIG.into());
+        // "Freshclam configuration not found"
+    }
+    match std::fs::read_to_string(path) {
+        Ok(contents) => {
+            if contents.lines().any(|line| line.trim() == "Example") {
+                Ok(FreshclamStatus::Invalid)
+            } else {
+                Ok(FreshclamStatus::Ready)
+            }
+        }
+        Err(err) => match err.kind() {
+            std::io::ErrorKind::NotFound => Ok(FreshclamStatus::Missing),
+            std::io::ErrorKind::PermissionDenied => Ok(FreshclamStatus::PermissionDenied),
+            _ => Err(err.to_string()),
+        },
+    }
 }

@@ -22,7 +22,7 @@ use crate::{
         start_real_time_scan,
         stats::get_stats,
         stop_real_time_scan,
-        update::{get_clamav_version, update_definitions},
+        update::{get_clamav_version, update_definitions, get_freshclam_status},
         gui_updater::{append_updater_error,append_updater_finish_log,append_updater_start_log,append_updater_updated_log,append_updater_needed_log}
     },
     helpers::{
@@ -99,7 +99,8 @@ pub fn run() {
         append_updater_needed_log,
         get_scan_status,
         clear_by_date,
-        clear_by_range
+        clear_by_range,
+        get_freshclam_status
     ]);
 
     tauri::Builder::default()
