@@ -230,7 +230,7 @@ export default function ScanContent(){
                                    />
                               </Suspense>
                          </div>
-                         <ScrollArea className="max-h-[800px]">
+                         <ScrollArea className="max-h-200">
                               <div className="space-y-3 px-3 text-lg">
                                    <h2 className="text-2xl md:text-3xl font-medium border-b pb-2 w-fit">{logTxt("log.title")}</h2>
                                    <LogText logs={logs}/>

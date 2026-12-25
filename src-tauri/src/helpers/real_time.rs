@@ -20,21 +20,13 @@ static BEHAVIOR: Lazy<Arc<Mutex<BehaviorConfig>>> =
     Lazy::new(|| Arc::new(Mutex::new(behavior_config(BehaviorMode::Balanced))));
 
 use crate::{
-    antivirus::{quarantine::quarantine_file},
-    helpers::{
-        settings::get_settings_as_array,
-        matcher::{EXCLUSIONS, ExclusionMatcher},
-        path::{get_clamav_path, path_to_regex},
-        silent_command,
-    },
-    types::{
+    antivirus::quarantine::quarantine_file, helpers::{
+        matcher::{EXCLUSIONS, ExclusionMatcher}, path::{get_clamav_path, path_to_regex}, settings::{get_settings_as_array, get_settings_as_string}, silent_command,
+    }, system::backend_errors::{self}, types::{
         enums::{
-            antivirus::BehaviorMode,
-            settings::SettingKeyArray
-        },
-        structs::BehaviorConfig
-    },
-    system::backend_errors::{self}
+            antivirus::BehaviorMode, settings::{SettingKeyArray, SettingKeyString}
+        }, structs::BehaviorConfig
+    }
 };
 
 fn behavior_config(mode: BehaviorMode) -> BehaviorConfig {
@@ -123,7 +115,10 @@ fn start_watcher(paths: Vec<String>) -> Result<(), String> {
 fn start_scan_worker(app: tauri::AppHandle, log_id: String) {
     let queue = SCAN_QUEUE.clone();
     let behavior = BEHAVIOR.clone();
-
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    ).unwrap_or(None);
     thread::spawn(move || {
         while REALTIME_ENABLED.load(Ordering::Relaxed) {
             thread::sleep(Duration::from_secs(3));
@@ -137,7 +132,7 @@ fn start_scan_worker(app: tauri::AppHandle, log_id: String) {
             let behavior = behavior.lock().unwrap();
 
             for path in batch {
-                match scan_file(&path) {
+                match scan_file(&path, custom_path.clone()) {
                     Ok(Some(threat_name)) => {
                         let mut notified = NOTIFIED.lock().unwrap();
                         if notified.contains(&path) {
@@ -204,7 +199,7 @@ fn should_scan(path: &Path, behavior: &BehaviorConfig) -> bool {
     }
 }
 
-fn scan_file(path: &Path) -> Result<Option<String>, String> {
+fn scan_file(path: &Path, custom_path: Option<String>) -> Result<Option<String>, String> {
     let exclusions = EXCLUSIONS.lock().unwrap();
     if let Some(ref matcher) = *exclusions {
         if matcher.is_excluded(path) {
@@ -214,7 +209,7 @@ fn scan_file(path: &Path) -> Result<Option<String>, String> {
     if !path.exists() {
         return Err(backend_errors::NO_FILE.into());
     }
-    let scanner = get_clamav_path()?;
+    let scanner = get_clamav_path(custom_path)?;
     let output = silent_command(&scanner)
         .arg("--no-summary")
         .arg(path)

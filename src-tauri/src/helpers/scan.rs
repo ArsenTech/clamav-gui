@@ -218,12 +218,12 @@ pub fn get_main_paths(resolver: &PathResolver<Wry>) -> Vec<PathBuf> {
     paths
 }
 
-pub fn run_headless_scan(startup: StartupScan) -> Result<(), String> {
+pub fn run_headless_scan(startup: StartupScan, custom_path: Option<String>) -> Result<(), String> {
     let scan_type = match startup.scan_type {
         Some(s) => s,
         None => return Ok(()),
     };
-    let scanner = get_clamav_path()?;
+    let scanner = get_clamav_path(custom_path)?;
     let mut cmd = silent_command(&scanner);
     let mut paths = Vec::new();
     if let Some(home) = std::env::var_os(if cfg!(windows) { "USERPROFILE" } else { "HOME" }) {

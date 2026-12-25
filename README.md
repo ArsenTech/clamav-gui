@@ -77,7 +77,7 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 
 ### Planned Improvements
 #### v1.0.8 (Next, Platform Expansion)
-- [ ] ClamAV Path Settings
+- [X] ClamAV Path Settings
 - [ ] Scheduler support for Linux and MacOS
 - [ ] Limit `helpers::scheduler::windows::get_last_run_time` only for Windows Users
 - [ ] Silent Scheduled Scans Settings (Another Attempt)

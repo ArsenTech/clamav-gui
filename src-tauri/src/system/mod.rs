@@ -11,7 +11,9 @@ use tauri::Manager;
 
 use crate::helpers::i18n::t;
 use crate::helpers::real_time::REALTIME_ENABLED;
+use crate::helpers::settings::get_settings_as_string;
 use crate::helpers::sys_tray::build_tray_menu;
+use crate::types::enums::settings::SettingKeyString;
 use crate::{
     helpers::{
         history::append_history, i18n::{TRANSLATIONS, load_translations}, log::{initialize_log_with_id, log_err, log_info}, new_id, path::get_clamav_path
@@ -90,8 +92,12 @@ pub fn remove_file(
 
 #[command]
 #[specta]
-pub fn check_availability() -> bool {
-    get_clamav_path().is_ok()
+pub fn check_availability(app: tauri::AppHandle) -> bool {
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    ).unwrap_or(None);
+    get_clamav_path(custom_path).is_ok()
 }
 
 #[command]

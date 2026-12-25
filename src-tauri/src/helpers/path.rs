@@ -40,31 +40,45 @@ const MACOS_CLAMSCAN_PATHS: &[&str] = &[
     "/opt/homebrew/bin/clamscan",
     "/usr/local/bin/clamscan",
 ];
-pub fn get_clamav_path() -> Result<PathBuf,String>{
-    #[cfg(debug_assertions)]
-    println!("PATH={:?}", std::env::var("PATH"));
-    
-    if let Ok(path) = resolve_command("clamscan") {
-        #[cfg(debug_assertions)]
-        println!("clamscan={:?}", path);
-        return Ok(path);
-    }
-    if let Err(err) = resolve_command("clamscan") {
-        #[cfg(debug_assertions)]
-        println!("clamscan lookup failed: {}", err);
-    }
-    #[cfg(target_os = "macos")]
-    {
-        for path in MACOS_CLAMSCAN_PATHS {
-            let candidate = PathBuf::from(path);
+pub fn get_clamav_path(custom_dir: Option<String>) -> Result<PathBuf, String> {
+    if let Some(dir) = custom_dir.filter(|p| !p.trim().is_empty()) {
+        let executable = if cfg!(windows) {
+            "clamscan.exe"
+        } else {
+            "clamscan"
+        };
 
-            if candidate.is_file() {
-                #[cfg(debug_assertions)]
-                println!("Found macOS fallback path: {:?}", candidate);
+        let path = PathBuf::from(dir).join(executable);
 
-                return Ok(candidate);
-            }
+        if path.is_file() {
+            #[cfg(debug_assertions)]
+            println!("clamscan={:?}", path);
+            return Ok(path);
+        }
+
+        return Err(backend_errors::NO_CLAMAV.into());
+    }
+
+    match resolve_command("clamscan") {
+        Ok(path) => {
+            #[cfg(debug_assertions)]
+            println!("clamscan={:?}", path);
+            return Ok(path);
+        }
+        Err(err) => {
+            #[cfg(debug_assertions)]
+            println!("clamscan lookup failed: {}", err);
         }
     }
+
+    #[cfg(target_os = "macos")]
+    for path in MACOS_CLAMSCAN_PATHS {
+        let candidate = PathBuf::from(path);
+
+        if candidate.is_file() {
+            return Ok(candidate);
+        }
+    }
+
     Err(backend_errors::NO_CLAMAV.into())
 }

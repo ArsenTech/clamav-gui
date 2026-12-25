@@ -65,6 +65,11 @@ export function AppLayout({children, className}: Props){
           if (startupScan.isStartup && startupScan.scanType)
                navigate(`/scan/${startupScan.scanType}`, { replace: true });
      }, [startupScan]);
+     const mainContent = (
+          <div className={cn("w-full",className)}>
+               {children}
+          </div>
+     )
      return (
           <main className={cn(settings.reduceMotion && "reduce-motion")}>
                {status==="checking" ? (
@@ -78,18 +83,14 @@ export function AppLayout({children, className}: Props){
                     </Suspense>
                ) : startupScan?.isStartup ? (
                     <main className="py-2 w-full">
-                         <div className={cn("w-full",className)}>
-                              {children}
-                         </div>
+                         {mainContent}
                     </main>
                ) : (
                     <SidebarProvider>
                          <MainSidebar/>
                          <main className="py-2 w-full">
                               <SidebarTrigger className="mx-2"/>
-                              <div className={cn("w-full",className)}>
-                                   {children}
-                              </div>
+                              {mainContent}
                          </main>
                     </SidebarProvider>
                )}

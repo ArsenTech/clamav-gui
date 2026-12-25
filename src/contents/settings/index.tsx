@@ -1,6 +1,5 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { lazy, Suspense, useMemo, useState } from "react";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import { SETTINGS_TABS } from "@/lib/constants/settings/tabs";
 import { useSearchParams } from "react-router";
 import { Label } from "@/components/ui/label";
@@ -33,66 +32,68 @@ export default function SettingsContent(){
      }))
      const {scrollRef, handleSearch} = useSettingsSearch({changeTab, tab})
      return (
-          <>
-          <div className="flex justify-between items-center gap-2 w-full">
-               <h1 className="text-2xl md:text-3xl lg:text-4xl font-medium border-b pb-2 w-fit inline-block">{t("title")}</h1>
-               <div className="flex items-center gap-2">
-                    <div className="flex items-center gap-3">
-                         <Label>{t("scan-profile.title")}</Label>
-                         <Select
-                              value={settings.currScanProfile}
-                              onValueChange={value =>
-                                   setSettings({ currScanProfile: value as ScanProfile })
-                              }
-                         >
-                              <SelectTrigger className="w-48">
-                                   <SelectValue />
-                              </SelectTrigger>
-                              <SelectContent>
-                                   <SelectItem value="main">
-                                        <Search/>
-                                        {t("scan-profile.main")}
-                                   </SelectItem>
-                                   <SelectItem value="custom">
-                                        <FolderSearch/>
-                                        {t("scan-profile.custom")}
-                                   </SelectItem>
-                                   <SelectItem value="file">
-                                        <FileSearch/>
-                                        {t("scan-profile.file")}
-                                   </SelectItem>
-                              </SelectContent>
-                         </Select>
-                    </div>
-                    <Suspense fallback={<Skeleton className="h-9 w-18"/>}>
-                         <ImportExportSettings/>
-                    </Suspense>
-               </div>
-          </div>
-          <SettingsSearch onSearch={handleSearch}/>
-          <Tabs
-               onValueChange={tab=>changeTab(tab as SettingsTab)}
-               value={tab}
-               className="w-full"
-          >
-               <TabsList className="w-full">
-                    {SETTINGS_TABS.map(({page,Icon})=>(
-                         <TabsTrigger key={page} value={page}>
-                              <Icon/>
-                              {!isMobile && t(`tabs.${page}`)}
-                         </TabsTrigger>
-                    ))}
-               </TabsList>
-               <ScrollArea className="h-[82dvh]" ref={scrollRef}>
-                    {activeTab && (
-                         <TabsContent value={activeTab.page}>
-                              <Suspense fallback={<activeTab.Loader/>}>
-                                   <activeTab.LazyComponent scanProfile={settings.currScanProfile}/>
+          <div className="flex min-h-0 w-full flex-1 flex-col gap-2.5">
+               <div className="sticky top-0 z-10 w-full space-y-2 bg-background py-3">
+                    <div className="flex justify-between items-center gap-2 w-full">
+                         <h1 className="text-2xl md:text-3xl lg:text-4xl font-medium border-b pb-2 w-fit inline-block">{t("title")}</h1>
+                         <div className="flex items-center gap-2">
+                              <div className="flex items-center gap-3">
+                                   <Label>{t("scan-profile.title")}</Label>
+                                   <Select
+                                        value={settings.currScanProfile}
+                                        onValueChange={value =>
+                                             setSettings({ currScanProfile: value as ScanProfile })
+                                        }
+                                   >
+                                        <SelectTrigger className="w-48">
+                                             <SelectValue />
+                                        </SelectTrigger>
+                                        <SelectContent>
+                                             <SelectItem value="main">
+                                                  <Search/>
+                                                  {t("scan-profile.main")}
+                                             </SelectItem>
+                                             <SelectItem value="custom">
+                                                  <FolderSearch/>
+                                                  {t("scan-profile.custom")}
+                                             </SelectItem>
+                                             <SelectItem value="file">
+                                                  <FileSearch/>
+                                                  {t("scan-profile.file")}
+                                             </SelectItem>
+                                        </SelectContent>
+                                   </Select>
+                              </div>
+                              <Suspense fallback={<Skeleton className="h-9 w-18"/>}>
+                                   <ImportExportSettings/>
                               </Suspense>
-                         </TabsContent>
-                    )}
-               </ScrollArea>
-          </Tabs>
-          </>
+                         </div>
+                    </div>
+                    <SettingsSearch onSearch={handleSearch}/>
+               </div>
+               <Tabs
+                    onValueChange={tab=>changeTab(tab as SettingsTab)}
+                    value={tab}
+                    className="flex min-h-0 w-full flex-1 flex-col"
+               >
+                    <TabsList className="w-full">
+                         {SETTINGS_TABS.map(({page,Icon})=>(
+                              <TabsTrigger key={page} value={page}>
+                                   <Icon/>
+                                   {!isMobile && t(`tabs.${page}`)}
+                              </TabsTrigger>
+                         ))}
+                    </TabsList>
+                    <div className="min-h-0 flex-1" ref={scrollRef}>
+                         {activeTab && (
+                              <TabsContent value={activeTab.page} className="w-full h-full">
+                                   <Suspense fallback={<activeTab.Loader/>}>
+                                        <activeTab.LazyComponent scanProfile={settings.currScanProfile}/>
+                                   </Suspense>
+                              </TabsContent>
+                         )}
+                    </div>
+               </Tabs>
+          </div>
      )
 }

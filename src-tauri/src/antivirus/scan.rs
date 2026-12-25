@@ -6,16 +6,12 @@ use crate::{
     helpers::{
         history::append_scan_history, log::{initialize_log_with_id, log_err}, matcher::apply_exclusions, new_id, path::get_clamav_path, resolve_command, scan::{
             SCAN_PROCESS, estimate_total_files, fetch_custom_scan_args, get_main_paths, get_root_path, run_scan
-        }, silent_command
-    },
-    types::{
+        }, settings::get_settings_as_string, silent_command
+    }, system::backend_errors::{self}, types::{
         enums::{
-            history::{HistoryDetails, HistoryStatus, HistoryType, LogCategory},
-            antivirus::ScanType
-        },
-        structs::{history::HistoryItem, StartupScan},
-    },
-    system::backend_errors::{self}
+            antivirus::ScanType, history::{HistoryDetails, HistoryStatus, HistoryType, LogCategory}, settings::SettingKeyString
+        }, structs::{StartupScan, history::HistoryItem},
+    }
 };
 
 #[command]
@@ -70,8 +66,12 @@ pub fn start_main_scan(app: tauri::AppHandle, args: Option<Vec<String>>) -> Resu
     for arg in scan_args.clone() {
         println!("Main scan argument: {}", arg);
     }
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    )?;
     std::thread::spawn(move || {
-        let scanner = match get_clamav_path() {
+        let scanner = match get_clamav_path(custom_path) {
             Ok(cmd) => cmd,
             Err(e) => {
                 let _ = app.emit("clamscan:error", &e);
@@ -132,9 +132,13 @@ pub fn start_full_scan(app: tauri::AppHandle) -> Result<(), String> {
         "--no-summary".to_string(),
     ];
     apply_exclusions(&app, &mut args)?;
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    )?;
     std::thread::spawn(move || {
         let root = get_root_path();
-        let scanner = match get_clamav_path() {
+        let scanner = match get_clamav_path(custom_path) {
             Ok(cmd) => cmd,
             Err(e) => {
                 let _ = app.emit("clamscan:error", &e);
@@ -220,8 +224,12 @@ pub fn start_custom_scan(
         },
         &log_file,
     );
+    let custom_path = get_settings_as_string(
+        &app,
+        SettingKeyString::ClamAvPath,
+    )?;
     std::thread::spawn(move || {
-        let scanner = match get_clamav_path() {
+        let scanner = match get_clamav_path(custom_path) {
             Ok(cmd) => cmd,
             Err(e) => {
                 let _ = app.emit("clamscan:error", &e);

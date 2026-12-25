@@ -7,7 +7,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [1.0.8] - Unreleased
 ### Added
-- Search bar on settings
+- Added settings search with cross-tab navigation and automatic scrolling to matching settings.
+- Added configurable ClamAV installation path with automatic detection as the default.
 ### Languages
 - Added **🇹🇷 Turkish** - Fixes [#29](https://github.com/ArsenTech/clamav-gui/issues/29), Thanks [@Voyagerroc](https://github.com/Voyagerroc)
 - Expanded **🇫🇷 French** - Thanks [@mountaa](https://github.com/mountaa)
@@ -17,6 +18,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
   - Verified `.DirIcon` presence and PNG icon validity
   - Added the `Utility` desktop application category
   - Validated desktop entry and icon metadata
+- Simplified settings page scrolling with a sticky header.
 
 [1.0.8]: https://github.com/ArsenTech/clamav-gui/releases/tag/v1.0.8
 

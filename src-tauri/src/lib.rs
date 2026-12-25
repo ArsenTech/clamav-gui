@@ -50,7 +50,7 @@ use crate::{
 pub fn run() {
     let scan_flag = parse_startup_flags();
     if scan_flag.is_scheduled {
-        if let Err(e) = run_headless_scan(scan_flag) {
+        if let Err(e) = run_headless_scan(scan_flag,None) {
             eprintln!("Failed to run a headless scan: {}", e.to_string());
         }
         std::process::exit(0);

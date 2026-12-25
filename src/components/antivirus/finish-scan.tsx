@@ -9,9 +9,9 @@ const ScanFinishedContent = lazy(()=>import("@/contents/scan-finish/no-threats")
 const ScanFinishedTable = lazy(()=>import("@/contents/scan-finish/with-threats"))
 
 interface Props{
-     isStartup: boolean,
+     isStartup?: boolean,
 }
-export default function ScanFinishResult({isStartup}: Props){
+export default function ScanFinishResult({isStartup=false}: Props){
      const {scanState} = useScan()
      const navigate = useNavigate();
      const handlePrimaryAction = async () => {

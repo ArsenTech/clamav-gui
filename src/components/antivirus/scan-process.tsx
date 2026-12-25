@@ -19,9 +19,9 @@ import { useScan } from "@/context/antivirus/scan";
 
 interface Props{
      handleReset: () => void,
-     isStartup: boolean
+     isStartup?: boolean
 }
-export default function ScanProcess({handleReset, isStartup}: Props){
+export default function ScanProcess({handleReset, isStartup=false}: Props){
      const navigate = useNavigate();
      const {settings} = useSettings();
      const {scanState} = useScan()

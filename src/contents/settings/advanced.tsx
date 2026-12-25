@@ -40,15 +40,18 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
      const [closeBehavior, setCloseBehavior] = useState<IBackendSettings["closeButtonBehavior"]>(DEFAULT_BACKEND_SETTINGS.closeButtonBehavior)
      const {t: messageTxt} = useTranslation("messages");
      const {t: backendTxt} = useTranslation("backend-errors");
+     const [clamAvPath, setClamAvPath] = useState("")
      useEffect(()=>{
           startFetching(async()=>{
                try {
-                    const [storedPaths, storedCloseBahvior] = await Promise.all([
+                    const [storedPaths, storedCloseBahvior, storedClamAvPath] = await Promise.all([
                          getSettingsByKey("monitoringPaths"),
-                         getSettingsByKey("closeButtonBehavior")
+                         getSettingsByKey("closeButtonBehavior"),
+                         getSettingsByKey("clamAvPath")
                     ])
                     setPaths(val=>!storedPaths ? val : storedPaths)
                     setCloseBehavior(val=>!storedCloseBahvior ? val : storedCloseBahvior)
+                    setClamAvPath(val=>!storedClamAvPath ? val : storedClamAvPath)
                } catch (err){
                     toast.error(messageTxt("fetch-error.realtime-paths"),{
                          description: getErrorMessage(err, backendTxt)
@@ -162,6 +165,19 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                                    </SelectItem>
                               </SelectContent>
                          </Select>
+                    </SettingsOption>
+                    <SettingsOption
+                         title="ClamAV Path"
+                         description="Default engine path"
+                         id="clamav-path"
+                    >
+                         <Input
+                              value={clamAvPath}
+                              onChange={e => setClamAvPath(e.target.value)}
+                              onBlur={() => setSettingsbyKey("clamAvPath", clamAvPath.trim())}
+                              placeholder="Automatic detection"
+                              className="max-w-1/3"
+                         />
                     </SettingsOption>
                </SettingsItem>
                <SettingsItem

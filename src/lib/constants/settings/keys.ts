@@ -33,6 +33,7 @@ export const GET_SETTINGS_KEYS = (t: TFunction<"settings">, updateTxt: TFunction
           {key: "real-time-scan", name: t("advanced.real-time-scan.title")},
           {key: "behavior", name: t("advanced.behavior.title")},
           {key: "close-behavior", name: t("advanced.tray-startup.close-behavior.title")},
+          {key: "clamav-path", name: "ClamAV Path"},
           {key: "log-autoscroll", name: t("advanced.logs.auto-scroll.title")},
           {key: "log-max-lines", name: t("advanced.logs.max-lines.title")},
           ...advancedScanOptions.map(key=>({

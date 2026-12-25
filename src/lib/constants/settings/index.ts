@@ -40,6 +40,7 @@ export const DEFAULT_BACKEND_SETTINGS: IBackendSettings = {
      monitoringPaths: [],
      includeMacSystemExclusions: false,
      closeButtonBehavior: "minimize-to-tray",
+     clamAvPath: ""
 }
 export const FILE_SCAN_WHITELIST: AllScanOptionKeys[] = [
      "algorithmicDetection",

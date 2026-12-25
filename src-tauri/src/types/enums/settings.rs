@@ -36,12 +36,14 @@ impl SettingKeyBool {
 #[serde(rename_all = "camelCase")]
 pub enum SettingKeyString {
     CloseButtonBehavior,
+    ClamAvPath
 }
 
 impl SettingKeyString {
     pub fn as_str(&self) -> &'static str {
         match self {
             SettingKeyString::CloseButtonBehavior => "closeButtonBehavior",
+            SettingKeyString::ClamAvPath => "clamAvPath"
         }
     }
 }

@@ -24,6 +24,7 @@ export default function SettingsSearch({
      })
      const onSubmit = (values: SearchValues) => {
           onSearch(values.query);
+          form.reset()
      };
      return (
           <form onSubmit={form.handleSubmit(onSubmit)} className="w-full">
