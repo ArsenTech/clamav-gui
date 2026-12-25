@@ -167,15 +167,15 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                          </Select>
                     </SettingsOption>
                     <SettingsOption
-                         title="ClamAV Path"
-                         description="Default engine path"
+                         title={t("clamav-path.title")}
+                         description={t("clamav-path.desc")}
                          id="clamav-path"
                     >
                          <Input
                               value={clamAvPath}
                               onChange={e => setClamAvPath(e.target.value)}
                               onBlur={() => setSettingsbyKey("clamAvPath", clamAvPath.trim())}
-                              placeholder="Automatic detection"
+                              placeholder={t("clamav-path.placeholder")}
                               className="max-w-1/3"
                          />
                     </SettingsOption>

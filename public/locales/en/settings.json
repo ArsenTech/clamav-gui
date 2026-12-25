@@ -1,6 +1,10 @@
 {
      "title": "Settings",
      "json-settings": "JSON Settings",
+     "search": {
+          "title": "Search Setting",
+          "placeholder": "Search for a setting..."
+     },
      "window-titles": {
           "general": "General Settings",
           "advanced": "Advanced Settings",
@@ -204,6 +208,11 @@
                     "minimize-to-tray": "Minimize to tray",
                     "exit": "Quit the application"
                }
+          },
+          "clamav-path": {
+               "title": "ClamAV Path",
+               "desc": "Directory containing ClamAV executables",
+               "placeholder": "Automatic detection"
           }
      }
 }

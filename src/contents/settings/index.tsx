@@ -32,7 +32,7 @@ export default function SettingsContent(){
      }))
      const {scrollRef, handleSearch} = useSettingsSearch({changeTab, tab})
      return (
-          <div className="flex min-h-0 w-full flex-1 flex-col gap-2.5">
+          <div className="flex min-h-0 w-full flex-1 flex-col">
                <div className="sticky top-0 z-10 w-full space-y-2 bg-background py-3">
                     <div className="flex justify-between items-center gap-2 w-full">
                          <h1 className="text-2xl md:text-3xl lg:text-4xl font-medium border-b pb-2 w-fit inline-block">{t("title")}</h1>

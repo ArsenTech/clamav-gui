@@ -5,15 +5,24 @@ import path from "node:path";
 
 const isObject = (val: any) => typeof val === "object" && val !== null && !Array.isArray(val);
 
+function countStrings(value: any): number {
+     if (typeof value === "string") return 1;
+     if (!isObject(value)) return 0;
+
+     return Object.values(value).reduce<number>(
+          (total, child) => total + countStrings(child), 0
+     );
+}
+
 function compareKeys(base: any, target: any, path = ""): {
      untranslated: number,
      translated: number
 } {
      let untranslated = 0, translated = 0;
 
-     if (typeof target !== "object" || target === null) {
+     if (!isObject(target)) {
           console.error(`❌ Invalid structure at: ${path}`);
-          return { untranslated: 0, translated: 0 };
+          return { untranslated: countStrings(base), translated: 0 };
      }
 
      for (const key in base) {
@@ -22,7 +31,7 @@ function compareKeys(base: any, target: any, path = ""): {
 
           if (!(key in target)) {
                console.error(`❌ Missing key: ${fullPath}`);
-               if (!isObject(baseVal)) untranslated++;
+               untranslated += countStrings(baseVal);
                continue;
           } else if (!isObject(baseVal)) {
                translated++;
@@ -64,7 +73,9 @@ function checkKeys({
 }: CheckKeysOptions){
      if (!fs.existsSync(targetPath)) {
           console.error(`❌ Missing file: ${targetLang}/${file}`);
-          return { untranslated: 0, translated: 0 };
+
+          const baseJSON = JSON.parse(fs.readFileSync(basePath, "utf-8"));
+          return { untranslated: countStrings(baseJSON), translated: 0 };
      }
 
      // Public translations

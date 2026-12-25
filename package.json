@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "tauri": "tauri",
     "i18n:missing-keys": "tsx scripts/missing-keys.ts",
+    "i18n:sync-keys-with-base": "tsx scripts/sync-keys-with-base.ts",
     "sponsors": "sponsorkit",
     "cargo-check": "cd src-tauri && cargo check && cd .."
   },

@@ -5,6 +5,7 @@ import { Controller, useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { ButtonGroup } from "../ui/button-group";
 import { Button } from "../ui/button";
+import { useTranslation } from "react-i18next";
 
 const SearchSchema = z.object({
      query: z.string().trim().min(1).max(300)
@@ -16,6 +17,9 @@ export default function SettingsSearch({
 }: {
      onSearch: (query: string) => void
 }){
+     const {t} = useTranslation("settings",{
+          keyPrefix: "search"
+     })
      const form = useForm<SearchValues>({
           resolver: zodResolver(SearchSchema),
           values: {
@@ -39,7 +43,7 @@ export default function SettingsSearch({
                                    <InputGroupInput
                                         {...field}
                                         aria-invalid={fieldState.invalid}
-                                        placeholder="Search for a setting..."
+                                        placeholder={t("placeholder")}
                                    />
                                    <InputGroupAddon>
                                         <Search/>
@@ -47,7 +51,7 @@ export default function SettingsSearch({
                               </InputGroup>
                          )}
                     />
-                    <Button type="submit" size="icon" title="Search Setting" aria-label="Search Setting">
+                    <Button type="submit" size="icon" title={t("title")} aria-label={t("title")}>
                          <Search/>
                     </Button>
                </ButtonGroup>

@@ -84,9 +84,9 @@
           }
      },
      "interval": {
-          "daily" : "Օրական",
-          "weekly" : "Շաբաթական",
-          "monthly" : "Ամսական"
+          "daily": "Օրական",
+          "weekly": "Շաբաթական",
+          "monthly": "Ամսական"
      },
      "mark-as-acknowledged": "Նշել որպես հաստատված"
 }
