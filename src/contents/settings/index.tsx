@@ -13,6 +13,7 @@ import { useIsMobile } from "@/hooks/use-mobile";
 import { DEFAULT_SETTINGS } from "@/lib/constants/settings";
 import useWindowTitle from "@/hooks/use-window-title";
 import { Skeleton } from "@/components/ui/skeleton";
+import { InputGroup, InputGroupAddon, InputGroupInput } from "@/components/ui/input-group";
 
 const ImportExportSettings = lazy(()=>import("@/components/settings-item/import-export"));
 
@@ -35,10 +36,8 @@ export default function SettingsContent(){
      }))
      return (
           <>
-          <h1 className="inline-flex justify-between items-center gap-2 w-full">
-               <span className="text-2xl md:text-3xl lg:text-4xl font-medium border-b pb-2 w-fit inline-block">
-                    {t("title")}
-               </span>
+          <div className="flex justify-between items-center gap-2 w-full">
+               <h1 className="text-2xl md:text-3xl lg:text-4xl font-medium border-b pb-2 w-fit inline-block">{t("title")}</h1>
                <div className="flex items-center gap-2">
                     <div className="flex items-center gap-3">
                          <Label>{t("scan-profile.title")}</Label>
@@ -73,8 +72,20 @@ export default function SettingsContent(){
                          <ImportExportSettings/>
                     </Suspense>
                </div>
-          </h1>
-          <Tabs onValueChange={tab=>changeTab(tab as SettingsTab)} defaultValue={tab} className="w-full">
+          </div>
+          <InputGroup>
+               <InputGroupInput
+                    placeholder="Search for a setting..."
+               />
+               <InputGroupAddon>
+                    <Search/>
+               </InputGroupAddon>
+          </InputGroup>
+          <Tabs
+               onValueChange={tab=>changeTab(tab as SettingsTab)}
+               defaultValue={tab}
+               className="w-full"
+          >
                <TabsList className="w-full">
                     {SETTINGS_TABS.map(({page,Icon})=>(
                          <TabsTrigger key={page} value={page}>
@@ -83,7 +94,7 @@ export default function SettingsContent(){
                          </TabsTrigger>
                     ))}
                </TabsList>
-               <ScrollArea className="h-[calc(100vh-185px)]">
+               <ScrollArea className="h-[calc(100dvh-220px)]">
                     {activeTab && (
                          <TabsContent value={activeTab.page}>
                               <Suspense fallback={<activeTab.Loader/>}>
