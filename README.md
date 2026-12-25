@@ -96,7 +96,7 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
   - Prefer `.deb` on Debian/Ubuntu-based systems when AppImage fails
 - [ ] Investigate Linux AppImage packaging compliance
   - [X] Add/fix missing `.DirIcon`
-  - [ ] Review AppImage desktop/icon metadata
+  - [X] Review AppImage desktop/icon metadata
   - [ ] Retest AppImage catalog submission
 - [ ] Ability to search settings
 

@@ -22,6 +22,7 @@
     }
   },
   "bundle": {
+    "category": "Utility",
     "publisher": "ArsenTech",
     "active": true,
     "targets": "all",
