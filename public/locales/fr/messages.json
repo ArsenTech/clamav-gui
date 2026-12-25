@@ -23,8 +23,8 @@
           "error": "Échec de l'exécution de la tâche planifiée"
      },
      "quarantine": {
-         "success": "Menace mise en quarantaine !",
-         "error": "Échec de la mise en quarantaine de la menace"
+          "success": "Menace mise en quarantaine !",
+          "error": "Échec de la mise en quarantaine de la menace"
      },
      "history-clear-errror": "Échec de l'effacement de l'historique",
      "export": {

@@ -39,7 +39,8 @@
                     "title": "Kolor",
                     "blue": "Niebieski",
                     "green": "Zielony",
-                    "rose": "Różowy"
+                    "rose": "Różowy",
+                    "amber": ""
                }
           },
           "date-format": {
@@ -76,6 +77,19 @@
                          "icon-text": "Ikona i tekst",
                          "text": "Tylko tekst"
                     }
+               },
+               "sidebar": {
+                    "title": "",
+                    "desc": "",
+                    "placeholder": "",
+                    "options": {
+                         "off-canvas": "",
+                         "icon": ""
+                    }
+               },
+               "reduce-motion": {
+                    "title": "",
+                    "desc": ""
                }
           },
           "notifs": {
@@ -103,6 +117,10 @@
                "no-exclusions": "Brak wykluczeń folderów",
                "form-title": "Dodaj katalog do wykluczeń",
                "modal-title": "To spowoduje usunięcie ścieżki katalogu z wykluczeń"
+          },
+          "mac-os-exclusion": {
+               "title": "",
+               "desc": ""
           }
      },
      "folder-path-form": {
@@ -170,6 +188,31 @@
                "no-paths": "Brak aktualnych ścieżek do monitorowania",
                "form-title": "Dodaj ścieżkę do monitorowania",
                "modal-title": "To spowoduje usunięcie folderu z monitorowanych ścieżek, co może narazić folder na zagrożenia."
+          },
+          "tray-startup": {
+               "title": "",
+               "desc": "",
+               "close-behavior": {
+                    "title": "",
+                    "desc": "",
+                    "minimize-to-tray": "",
+                    "exit": ""
+               }
+          },
+          "clamav-path": {
+               "title": "",
+               "desc": "",
+               "placeholder": ""
           }
+     },
+     "search": {
+          "title": "",
+          "placeholder": ""
+     },
+     "window-titles": {
+          "general": "",
+          "advanced": "",
+          "scan": "",
+          "update": ""
      }
 }

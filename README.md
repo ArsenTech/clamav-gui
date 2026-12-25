@@ -131,19 +131,13 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
   - Not blocking final v1.0.7 unless confirmed data is available
 
 #### Nice to have
-- [X] Write the documentation in the `docs/` folder.
-  - [X] Usage Guide
-  - [X] Installation Guide
-    - [X] Extend the Installation guide to Mac and Linux Users
-  - [X] Troubleshooting
-  - [X] FAQs
-  - [X] Translation Guide
 - [ ] Continue writing the Troubleshooting Guide once it has new or missing info
 - [ ] Continue writing the FAQ section once it has new or missing info
-- [ ] Translate new parts after running `npm run i18n:missing-keys [lang-codes]` and typing
-  - 🇫🇷 French - `fr`
-  - 🇵🇱 Polish - `pl`
-  - Other languages possible
+- [ ] Translate new parts after running `npm run i18n:missing-keys [lang-codes]`
+  - **🇫🇷 French** (`fr`) - 99% translated
+  - **🇵🇱 Polish** (`pl`) - 83% translated
+  - **🇹🇷 Turkish** (`tr`) - 99% translated
+  - **🇨🇳 Mandarin Chinese**  (`zh-CN`) - 91% translated
 
 ### Built With
 - [![Tauri][tauri-shield]][tauri-url]

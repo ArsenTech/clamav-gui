@@ -45,7 +45,8 @@
                     "title": "颜色",
                     "blue": "蓝色",
                     "green": "绿色",
-                    "rose": "玫瑰色"
+                    "rose": "玫瑰色",
+                    "amber": ""
                }
           },
           "date-format": {
@@ -122,6 +123,10 @@
                "no-exclusions": "尚无文件夹排除项",
                "form-title": "添加目录到排除项",
                "modal-title": "这将从排除项中移除该目录路径"
+          },
+          "mac-os-exclusion": {
+               "title": "",
+               "desc": ""
           }
      },
      "folder-path-form": {
@@ -189,6 +194,25 @@
                "no-paths": "当前没有要跟踪的路径",
                "form-title": "添加要跟踪的路径",
                "modal-title": "这将从监控路径中移除此文件夹，可能会使该文件夹暴露于威胁之中。"
+          },
+          "tray-startup": {
+               "title": "",
+               "desc": "",
+               "close-behavior": {
+                    "title": "",
+                    "desc": "",
+                    "minimize-to-tray": "",
+                    "exit": ""
+               }
+          },
+          "clamav-path": {
+               "title": "",
+               "desc": "",
+               "placeholder": ""
           }
+     },
+     "search": {
+          "title": "",
+          "placeholder": ""
      }
 }

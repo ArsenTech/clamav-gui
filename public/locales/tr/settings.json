@@ -204,6 +204,15 @@
                     "minimize-to-tray": "Sistem tepsisine küçült",
                     "exit": "Uygulamadan çık"
                }
+          },
+          "clamav-path": {
+               "title": "",
+               "desc": "",
+               "placeholder": ""
           }
+     },
+     "search": {
+          "title": "",
+          "placeholder": ""
      }
 }

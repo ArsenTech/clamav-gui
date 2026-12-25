@@ -1,0 +1,84 @@
+{
+     "no-files": {
+          "quarantine": "",
+          "deletion": ""
+     },
+     "no-ids": {
+          "restoration": "",
+          "clear-quarantine": ""
+     },
+     "days": {
+          "gt-zero": "",
+          "exceed-365": ""
+     },
+     "id-empty": "",
+     "date-empty": "",
+     "history": {
+          "date-not-found": "",
+          "item-not-found": ""
+     },
+     "antivirus": {
+          "no-monitoring-paths": "",
+          "threat-empty": "",
+          "restore-dest-exists": "",
+          "no-scan-targets": "",
+          "no-curr-scan": "",
+          "no-realtime-paths": "",
+          "scan-already-running": "",
+          "scan-failed": "",
+          "invalid-scan-target": ""
+     },
+     "log": {
+          "id-empty": "",
+          "no-file": ""
+     },
+     "file": {
+          "path-empty": "",
+          "no-longer-exists": "",
+          "quarantined": "",
+          "path-not-found": "",
+          "parent-dir-create-error": "",
+          "invalid-paths": ""
+     },
+     "clamav": {
+          "not-found": "",
+          "scan-error": "",
+          "cmd-not-found": ""
+     },
+     "scheduler": {
+          "job": {
+               "exists": "",
+               "not-found": ""
+          },
+          "task": {
+               "name-empty": "",
+               "command-empty": ""
+          },
+          "time-empty": "",
+          "error": {
+               "create": "",
+               "delete": "",
+               "run": ""
+          },
+          "invalid": {
+               "hours": "",
+               "minutes": ""
+          },
+          "unsupported": {
+               "custom-scan": "",
+               "scan-type": "",
+               "platform": ""
+          },
+          "schtasks-failed": ""
+     },
+     "bulk-actions": {
+          "quarantine-failed_one": "",
+          "quarantine-failed_other": "",
+          "delete-failed_one": "",
+          "delete-failed_other": "",
+          "restore-failed_one": "",
+          "restore-failed_other": "",
+          "clear-failed_one": "",
+          "clear-failed_other": ""
+     }
+}

@@ -23,8 +23,8 @@
           "error": "运行计划任务失败"
      },
      "quarantine": {
-         "success": "威胁已隔离！",
-         "error": "隔离威胁失败"
+          "success": "威胁已隔离！",
+          "error": "隔离威胁失败"
      },
      "history-clear-errror": "清除历史记录失败",
      "export": {

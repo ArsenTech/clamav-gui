@@ -27,7 +27,12 @@
                "kbd-shortcut": "Naciśnij <save/>, następnie <exit/>, a potem przeładuj terminal, używając:",
                "verification": "Sprawdź, wpisując:"
           },
-          "check-step": "Po zainstalowaniu ClamAV i dodaniu jego ścieżki do zmiennej środowiskowej <code>PATH</code>, kliknij poniższy przycisk <bold>Sprawdź dostępność</bold>, aby aktywować GUI ClamAV za darmo"
+          "check-step": "Po zainstalowaniu ClamAV i dodaniu jego ścieżki do zmiennej środowiskowej <code>PATH</code>, kliknij poniższy przycisk <bold>Sprawdź dostępność</bold>, aby aktywować GUI ClamAV za darmo",
+          "macos": {
+               "info": "",
+               "symlink-info": "",
+               "min-requirement": ""
+          }
      },
      "buttons": {
           "prev": "Wstecz",

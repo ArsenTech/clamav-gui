@@ -84,9 +84,9 @@
           }
      },
      "interval": {
-          "daily" : "Quotidien",
-          "weekly" : "Hebdomadaire",
-          "monthly" : "Mensuel"
+          "daily": "Quotidien",
+          "weekly": "Hebdomadaire",
+          "monthly": "Mensuel"
      },
      "mark-as-acknowledged": "Marquer comme accusé de réception"
 }

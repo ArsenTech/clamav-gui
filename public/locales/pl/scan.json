@@ -52,7 +52,8 @@
           "with-threats_two": "Dwa zagrożenia wymagają uwagi",
           "with-threats_few": "{{count}} zagrożenia wymagają uwagi",
           "with-threats_many": "{{count}} zagrożeń wymaga uwagi",
-          "with-threats_other": "{{count}} zagrożeń wymaga uwagi"
+          "with-threats_other": "{{count}} zagrożeń wymaga uwagi",
+          "partial": ""
      },
      "close": "Zamknij",
      "back-to-overview": "Powrót do przeglądu",
@@ -85,5 +86,7 @@
                "title": "Rozpoczęto skanowanie!",
                "desc": "Rozpoczęto skanowanie: {{scanName}}"
           }
-     }
+     },
+     "choose-scan-type": "",
+     "progress": ""
 }

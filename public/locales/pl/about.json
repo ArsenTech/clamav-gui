@@ -16,5 +16,7 @@
           "feature-request": "Poproś o funkcje",
           "contribute": "Contribute",
           "translate": "Dodaj swój język"
-     }
+     },
+     "identifier": "",
+     "tauri-version": ""
 }

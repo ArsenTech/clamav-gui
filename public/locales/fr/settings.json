@@ -204,6 +204,15 @@
                     "minimize-to-tray": "Réduire dans la zone de notification",
                     "exit": "Quitter l'application"
                }
+          },
+          "clamav-path": {
+               "title": "",
+               "desc": "",
+               "placeholder": ""
           }
+     },
+     "search": {
+          "title": "",
+          "placeholder": ""
      }
 }

@@ -76,5 +76,17 @@
      "real-time-scan": {
           "title": "Czy na pewno chcesz wyłączyć ochronę w czasie rzeczywistym?",
           "desc": "Wyłączenie ochrony w czasie rzeczywistym narazi urządzenie na wirusy."
+     },
+     "clear-last-24h": {
+          "title": "",
+          "desc": ""
+     },
+     "clear-last-7d": {
+          "title": "",
+          "desc": ""
+     },
+     "clear-last-30d": {
+          "title": "",
+          "desc": ""
      }
 }

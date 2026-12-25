@@ -30,5 +30,6 @@
           "please-wait": "Proszę czekać..."
      },
      "splash-screen-text": "Ładowanie...",
-     "copy-command": "Skopiuj polecenie"
+     "copy-command": "Skopiuj polecenie",
+     "date-picker-label": ""
 }

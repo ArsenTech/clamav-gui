@@ -34,16 +34,19 @@
           "threats": {
                "threat": "Zagrożenie",
                "path": "Ścieżka",
-               "detected-at": "Wykryto"
+               "detected-at": "Wykryto",
+               "id": ""
           },
           "quarantine": {
                "quarantined-at": "W kwarantannie od",
-               "size": "Rozmiar"
+               "size": "Rozmiar",
+               "id": ""
           },
           "history": {
                "timestamp": "Znacznik czasu",
                "event": "Zdarzenie",
-               "details": "Szczegóły"
+               "details": "Szczegóły",
+               "id": ""
           },
           "scheduler": {
                "job-name": "Nazwa zadania",
