@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "rspress-best-practices": {
+      "commit": "02d4f78ac7c4e435e2d1ada2978002f8fed6ceaa",
+      "computedHash": "36fd5ee1a92d29bbaa3a3388ece5a3357afcfd4cf7844c4a806cab057876dde0",
+      "installMode": "copy",
+      "skillPath": "skills/rspress-best-practices/SKILL.md",
+      "source": "rstackjs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
