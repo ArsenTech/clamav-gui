@@ -65,7 +65,7 @@ export default function ImportExportSettings(){
                     return;
                }
                console.log(rawData)
-               const parsed = SettingsMetadataSchema.safeParse(JSON.parse(rawData));
+               const parsed = await SettingsMetadataSchema.safeParseAsync(JSON.parse(rawData));
                if(!parsed.success){
                     toast.error(t("import.error"),{
                          description: parsed.error.message

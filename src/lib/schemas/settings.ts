@@ -2,9 +2,11 @@ import * as z from "zod"
 import { COLORS } from "../constants/colors"
 import { ScanProfileSchema } from "./scan-profile"
 import { THEMES } from "../constants/settings"
+import { isAbsolute } from "@tauri-apps/api/path";
 
 const ScanProfileKeySchema = z.enum(["main", "custom", "file"]);
 const colorKeys = Object.keys(COLORS) as (keyof typeof COLORS)[]
+const pathSchema = z.string().trim().refine((val) => !val.includes("\0"), "Path cannot contain null bytes").refine(async (val) => !val || (await isAbsolute(val)),"Path must be absolute")
 
 const FrontendSchema = z.object({
      theme: z.enum([...THEMES]),
@@ -38,11 +40,13 @@ const BackendSchema = z.object({
      exclusions: z.array(z.string().min(2).trim()).default([]),
      monitoringPaths: z.array(z.string().min(2).trim()).default([]),
      includeMacSystemExclusions: z.boolean().default(false),
-     closeButtonBehavior: z.enum(["exit", "minimize-to-tray"]).default("minimize-to-tray")
+     closeButtonBehavior: z.enum(["exit", "minimize-to-tray"]).default("minimize-to-tray"),
+     clamAvPath: pathSchema,
+     freshclamPath: pathSchema
 })
 
 export const SettingsMetadataSchema = z.object({
-     schemaVersion: z.literal(1),
+     schemaVersion: z.literal(2),
      name: z.string().min(2).trim(),
      version: z.string().min(2).trim(),
      identifier: z.string().min(2).trim(),
