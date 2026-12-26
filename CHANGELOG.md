@@ -4,20 +4,24 @@ All notable changes of ArsenTech's ClamAV GUI will be documented here.
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
-
 ## [1.0.8] - Unreleased
 ### Added
 - Added settings search with cross-tab navigation and automatic scrolling to matching settings.
 - Added configurable ClamAV installation path with automatic detection as the default.
+- Added Freshclam Settings with:
+  - Custom configuration file path.
+  - Configuration status detection: **Ready**, **Missing**, **Invalid**, and **Permission Denied**.
+  - Ability to open the configuration file using the system's default application.
+- Expanded the initial setup with Freshclam configuration and virus definition updates. Partially addresses [#20](https://github.com/ArsenTech/clamav-gui/issues/20).
 ### Languages
-- Added **🇹🇷 Turkish** - Fixes [#29](https://github.com/ArsenTech/clamav-gui/issues/29), Thanks [@Voyagerroc](https://github.com/Voyagerroc)
-- Expanded **🇫🇷 French** - Thanks [@mountaa](https://github.com/mountaa)
+- Added **🇹🇷 Turkish** - Fixes [#29](https://github.com/ArsenTech/clamav-gui/issues/29), Thanks [@Voyagerroc](https://github.com/Voyagerroc).
+- Expanded **🇫🇷 French** - Thanks [@mountaa](https://github.com/mountaa).
 ### Improved
 - Cleaned up unused Rust definitions and platform-specific code to eliminate compiler warnings.
-- Improved Linux AppImage packaging compliance
-  - Verified `.DirIcon` presence and PNG icon validity
-  - Added the `Utility` desktop application category
-  - Validated desktop entry and icon metadata
+- Improved Linux AppImage packaging compliance:
+  - Verified `.DirIcon` presence and PNG icon validity.
+  - Added the `Utility` desktop application category.
+  - Validated desktop entry and icon metadata.
 - Simplified settings page scrolling with a sticky header.
 - Improved translation fallback behavior to display fallback text instead of empty strings (`""`).
 
