@@ -41,5 +41,9 @@
                "pending": "Denetleniyor...",
                "original": "Kullanılabilirliği Denetle"
           }
+     },
+     "configure-freshclam": {
+          "title": "",
+          "info": ""
      }
 }

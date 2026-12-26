@@ -41,5 +41,9 @@
                "pending": "Vérification en cours...",
                "original": "Vérifier la disponibilité"
           }
+     },
+     "configure-freshclam": {
+          "title": "",
+          "info": ""
      }
 }

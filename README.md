@@ -121,11 +121,11 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
   - [ ] Enable `clamdscan` backend
   - [ ] Advanced clamd configuration
 - [ ] Expanded approach of the Bug fix for the issue [#11](https://github.com/ArsenTech/clamav-gui/issues/11)
-   - [ ] True scan restoration (no reset of progress)
-   - [ ] Better scan continuity (UI feedback)
-   - [ ] Smarter scan awareness (optional `scanType` in status)
-   - [ ] Return to active scan after navigation
-   - [ ] Automatic History refresh after scan completion
+  - [ ] True scan restoration (no reset of progress)
+  - [ ] Better scan continuity (UI feedback)
+  - [ ] Smarter scan awareness (optional `scanType` in status)
+  - [ ] Return to active scan after navigation
+  - [ ] Automatic History refresh after scan completion
 
 #### Investigation / non-blocking
 - [ ] Verify detection name and affected ClamAV versions
@@ -138,7 +138,7 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [ ] Continue writing the FAQ section once it has new or missing info
 - [ ] Translate new parts after running `npm run i18n:missing-keys [lang-codes]`
   - [ ] **🇫🇷 French** (`fr`) — 97%
-  - [ ] **🇵🇱 Polish** (`pl`) — 82%
+  - [ ] **🇵🇱 Polish** (`pl`) — 81%
   - [ ] **🇹🇷 Turkish** (`tr`) — 97%
   - [ ] **🇨🇳 Mandarin Chinese** (`zh-CN`) — 89%
 

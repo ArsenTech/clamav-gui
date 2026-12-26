@@ -41,5 +41,9 @@
                "pending": "Sprawdzanie...",
                "original": "Sprawdź dostępność"
           }
+     },
+     "configure-freshclam": {
+          "title": "",
+          "info": ""
      }
 }

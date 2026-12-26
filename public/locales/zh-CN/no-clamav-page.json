@@ -41,5 +41,9 @@
                "pending": "正在检查...",
                "original": "检查可用性"
           }
+     },
+     "configure-freshclam": {
+          "title": "",
+          "info": ""
      }
 }
