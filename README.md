@@ -78,9 +78,7 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 ### Planned Improvements
 #### v1.0.8 (Next, Platform Expansion)
 - [X] ClamAV Path Settings
-- [ ] Scheduler support for other platforms
-  - [ ] Linux Distros
-  - [ ] macOS
+- [ ] Scheduler support for Linux
 - [ ] Limit `helpers::scheduler::windows::get_last_run_time` only for Windows Users
 - [X] ClamAV Initial Setup
   - [X] Detect missing/unconfigured `freshclam.conf`
@@ -103,6 +101,7 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [ ] Silent Scheduled Scans Settings (Another Attempt)
 - [ ] Tray & Startup Settings
   - [ ] Minimized Auto Start setting ([#12](https://github.com/ArsenTech/clamav-gui/issues/12))
+- [ ] Scheduler support for macOS
 
 #### v1.1.x (Planned, Major)
 - [ ] ClamAV Engine Updater
