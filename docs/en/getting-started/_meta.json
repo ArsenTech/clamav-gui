@@ -1,0 +1,12 @@
+[
+  {
+    "type": "file",
+    "name": "installation",
+    "label": "Installation"
+  },
+  {
+    "type": "file",
+    "name": "usage",
+    "label": "Usage Guide"
+  }
+]

@@ -1,16 +1,10 @@
 [
   {
-    "text": "Guide",
-    "link": "/guide/start/introduction",
-    "activeMatch": "/guide/"
+    "text": "Home",
+    "link": "/"
   },
   {
-    "text": "API",
-    "link": "/api/",
-    "activeMatch": "/api/"
-  },
-  {
-    "text": "Document",
-    "link": "https://rspress.rs/"
+    "text": "Documentation",
+    "link": "/getting-started/installation"
   }
 ]

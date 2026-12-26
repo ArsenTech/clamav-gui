@@ -1,5 +1,5 @@
 {
-  "name": "rspress-doc-template",
+  "name": "clamav-gui-docs",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -11,7 +11,8 @@
     "preview": "rspress preview"
   },
   "dependencies": {
-    "@rspress/core": "^2.2.0"
+    "@rspress/core": "^2.2.0",
+    "@shikijs/langs": "^4.8.2"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",

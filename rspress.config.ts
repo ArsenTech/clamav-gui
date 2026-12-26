@@ -5,19 +5,19 @@ export default defineConfig({
   root: path.join(__dirname, 'docs'),
   base: "/clamav-gui/",
   title: 'ClamAV GUI',
-  description: 'A multilingual Rspress documentation site.',
+  description: 'A documentation site of ArsenTech\'s ClamAV GUI',
   lang: 'en',
-  icon: '/rspress-icon.png',
+  icon: '/logo-icon.webp',
   logo: {
-    light: '/rspress-light-logo.png',
-    dark: '/rspress-dark-logo.png',
+    light: '/logo-light.webp',
+    dark: '/logo-dark-logo.webp',
   },
   locales: [
     {
       lang: 'en',
       label: 'English',
       title: 'ClamAV GUI',
-      description: 'A multilingual Rspress documentation site.',
+      description: 'A documentation site of ArsenTech\'s ClamAV GUI',
     },
   ],
   themeConfig: {
@@ -27,6 +27,11 @@ export default defineConfig({
         mode: 'link',
         content: 'https://github.com/ArsenTech/clamav-gui',
       },
+      {
+        icon: "youtube",
+        mode: "link",
+        content: "https://www.youtube.com/@ArsenTech"
+      }
     ],
   },
 });

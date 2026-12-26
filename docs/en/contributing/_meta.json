@@ -1,0 +1,17 @@
+[
+  {
+    "type": "file",
+    "name": "translation",
+    "label": "Translation Guide"
+  },
+  {
+    "type": "custom-link",
+    "label": "Contribution Guide",
+    "link": "https://github.com/ArsenTech/clamav-gui/blob/main/docs/CONTRIBUTING.md"
+  },
+  {
+    "type": "custom-link",
+    "label": "Code of Conduct",
+    "link": "https://github.com/ArsenTech/clamav-gui/blob/main/docs/CODE_OF_CONDUCT.md"
+  }
+]

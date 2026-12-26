@@ -1,44 +1,50 @@
 ---
-description: Rspress starter homepage with guide, MDX, search, AI, SSG, and theme customization links.
+description: Official documentation for ArsenTech's ClamAV GUI, covering installation, antivirus scanning, configuration, troubleshooting, and more.
 pageType: home
 
 hero:
-  name: My Site
-  text: A cool website!
-  tagline: This is the tagline
+  name: ArsenTech's ClamAV GUI
+  text: Documentation
+  tagline: Learn how to install, configure, and use ArsenTech's ClamAV GUI.
   actions:
     - theme: brand
-      text: Quick Start
-      link: /guide/start/introduction
+      text: Get Started
+      link: /getting-started/installation
     - theme: alt
       text: GitHub
-      link: https://github.com/web-infra-dev/rspress
+      link: https://github.com/ArsenTech/clamav-gui
   image:
-    src: /rspress-icon.png
+    src: /logo-icon.webp
     alt: Logo
+
 features:
-  - title: Blazing fast build speed
-    details: The core compilation module is based on the Rust front-end toolchain, providing a more ultimate development experience.
-    icon: 🏃🏻‍♀️
-    link: /guide/start/introduction
-  - title: Support for MDX content writing
-    details: MDX is a powerful way to write content, allowing you to use React components in Markdown.
-    icon: 📦
-    link: /guide/use-mdx/components
-  - title: Built-in full-text search
-    details: Automatically generates a full-text search index for you during construction, providing out-of-the-box full-text search capabilities.
+  - title: Antivirus Scanning
+    details: Scan files, folders, and entire drives using ClamAV's antivirus engine.
+    icon: 🛡️
+    link: /features
+
+  - title: Threat Management
+    details: Quarantine, restore, and manage detected threats through a simple interface.
+    icon: 🔒
+    link: /features
+
+  - title: Virus Definition Updates
+    details: Keep your antivirus definitions updated with Freshclam and manage its configuration.
+    icon: 🔄
+    link: /getting-started/usage
+
+  - title: Scheduled Scanning
+    details: Automate antivirus scans with configurable schedules and scan types.
+    icon: 📅
+    link: /features
+
+  - title: Customizable Experience
+    details: Personalize themes, accent colors, scanning preferences, and application settings.
     icon: 🎨
-    link: https://rspress.rs/guide/advanced/custom-search
-  - title: AI-friendly
-    details: Generate llms.txt and Markdown files compliant with the llms.txt specification through SSG-MD, making it easier for large language models to understand and use your documentation.
-    icon: 🤖
-    link: https://rspress.rs/guide/basic/ssg-md
-  - title: Static site generation
-    details: In production, it automatically builds into static HTML files, which can be easily deployed anywhere.
-    icon: 🌈
-    link: https://rspress.rs/guide/basic/ssg
-  - title: Providing multiple custom capabilities
-    details: Through its extension mechanism, you can easily extend theme UI and build process.
-    icon: 🔥
-    link: https://rspress.rs/guide/basic/custom-theme
+    link: /features
+
+  - title: Cross-platform and Open Source
+    details: A free, open-source ClamAV interface for Windows, Linux, and macOS.
+    icon: 💻
+    link: https://github.com/ArsenTech/clamav-gui
 ---
