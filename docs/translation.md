@@ -48,7 +48,7 @@ Do not translate, remove, or rename placeholder values.
 
 Escape characters correctly in JSON:
 
-- Forward slash: `\\`
+- Backslash: `\\`
 - Double quote: `\"`
 
 ---
@@ -214,6 +214,20 @@ git checkout -b i18n/fr-french
 7. Open a pull request for review.
 
 Once the translation is reviewed and merged, your language contribution will be included in ClamAV GUI.
+
+---
+
+## Synchronizing translation keys
+
+Run the following command to add missing keys from English:
+```
+npm run i18n:sync-keys-with-base fr
+```
+Missing translations are inserted as empty strings.
+Existing translations are preserved.
+
+When an empty translation is encountered, the application
+displays the fallback translation.
 
 ---
 ### Navigation

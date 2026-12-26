@@ -151,11 +151,24 @@ sudo zypper install ./clamav-gui*.rpm
 > [!NOTE]
 > Linux tray behavior may depend on the desktop environment and system tray support.
 
+---
+
 ## Launching the GUI
 
 ![shortcut](https://raw.githubusercontent.com/ArsenTech/clamav-gui/refs/heads/main/.github/docs-images/installation/shortcut.png)
 
 You'll find shortcuts placed on both the Desktop and Start Menu, so launch the GUI by double clicking on the Blue Shield icon.
+
+## First-time ClamAV configuration
+
+If ClamAV is not detected, the GUI provides three setup steps:
+
+1. Install the ClamAV engine.
+2. Configure the ClamAV executable path.
+3. Configure Freshclam and update virus definitions.
+
+The third step allows you to specify a `freshclam.conf` file,
+check its configuration status, and run the initial definitions update.
 
 ---
 ### Navigation

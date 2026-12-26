@@ -14,7 +14,9 @@ When you open **ClamAV GUI**, the app checks whether ClamAV is available on your
 
 If ClamAV is detected, the main interface opens normally.
 
-If ClamAV is missing or cannot be detected, install ClamAV first and make sure `clamscan` is available from your system path.
+If ClamAV is missing or cannot be detected, follow the initial setup instructions.
+
+ClamAV GUI supports automatic executable detection and custom installation directories.
 
 ---
 
@@ -28,6 +30,31 @@ Before scanning, update the ClamAV virus database.
 4. Check the result in the update output or History page.
 
 Keeping definitions updated helps ClamAV detect newer threats.
+
+---
+
+## Configuring ClamAV installation path
+
+Open **Settings → Advanced → ClamAV Path** to configure the ClamAV installation directory.
+
+- Leave the field empty to use automatic detection.
+- Enter a custom directory containing `clamscan.exe` (Windows) or `clamscan` (Linux/macOS).
+
+An invalid custom directory may cause the ClamAV availability screen to appear.
+
+---
+
+## Configuring Freshclam
+
+Open **Settings → Updates → Freshclam Settings**.
+
+You can:
+
+- Specify a custom `freshclam.conf` file.
+- View its configuration status: Ready, Missing, Invalid, or Permission Denied.
+- Open the configuration file using **Configure Freshclam**.
+
+Virus definitions can be updated from the **Definitions** section.
 
 ---
 
@@ -183,6 +210,16 @@ Some options depend on the selected scan profile.
 
 ---
 
+## Searching settings
+
+Use the search bar at the top of Settings to quickly find an option.
+
+1. Enter the setting's name in your selected language.
+2. Press **Enter** or click Search.
+3. ClamAV GUI switches to the corresponding tab and scrolls to the matching setting.
+
+---
+
 ## Managing exclusions
 
 Exclusions prevent selected paths from being scanned.
@@ -197,7 +234,7 @@ On macOS, an optional system exclusion setting may be available for known system
 
 ## Changing appearance
 
-Open **Settings → Appearance** to customize the interface.
+Open **Settings → General** to customize the interface.
 
 Available options may include:
 

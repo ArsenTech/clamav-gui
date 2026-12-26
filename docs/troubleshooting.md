@@ -13,45 +13,44 @@ Make sure to install ClamAV by following the installation guide here:
 https://docs.clamav.net/manual/Installing.html
 
 ### Windows
-1. Open the Command Prompt, and type:
+1. Open Command Prompt and run:
    ```cmd
    where clamscan
    ```
-2. Once it returns the path, open the Start Menu, Type `env`.
-3. Click on `Edit the system environment variables`
-4. Click on `Environment Variables` in the **System Properties** Window
-5. Find the `Path` variable, Click `Edit`, then add the output path of the `where clamscan` command
-6. Click **OK**, then **OK**, **Apply**, and **OK**
-7. Verify by opening the command prompt and typing:
+2. If found, identify the directory containing `clamscan.exe`.
+3. Open **Edit the system environment variables → Environment Variables**.
+4. Edit the `Path` variable and add the directory, not the executable itself.
+5. Save your changes and restart ClamAV GUI.
+6. Verify using:
    ```cmd
    clamscan --version
    ```
 
-### Linux
-1. Open the preferred terminal, then type:
+### **Linux**
+1. Open a terminal and run:
    ```bash
-   which clamscan
-   ```
-2. Once it returns the path, open the `~/.bashrc` file with nano:
-   ```bash
-   sudo nano ~/.bashrc
-   ```
-3. Add the following snippet at the end of the `~/.bashrc` file:
-   ```bash
-   export PATH="$PATH:/path/to/clamav/bin"
-   ```
-4. Press **Ctrl + S**, then **Ctrl + X**, reload the terminal by using:
-   ```bash
-   source ~/.bashrc
-   ```
-5. Verify by typing:
-   ```bash
+   command -v clamscan
    clamscan --version
    ```
+2. If ClamAV is missing, install it using your distribution's package manager.
+3. If ClamAV works in the terminal but isn't detected by the GUI, check the installation path and follow the GUI's setup instructions.
 
-Once you have installed ClamAV and added the ClamAV path to the `PATH` environment variable, click on the **Check Availability** button below to activate the ClamAV GUI for free
+> [!NOTE]
+> Desktop applications may not inherit environment changes from `~/.bashrc`. Avoid editing shell startup files solely to configure ClamAV GUI.
+
+### **Incorrect custom ClamAV path**
+A custom installation directory takes precedence over automatic detection.
+
+If the configured directory is incorrect or doesn't contain the ClamAV executable, the GUI may display:
+
+**"Oops, ClamAV has not been installed."**
+
+Correct the configured directory or clear the custom path to restore automatic detection.
+
+Once ClamAV is installed and its executable can be detected automatically or through a custom installation path, click Check Availability.
 
 ---
+
 ## I got a strange error page after launching the GUI, and it happens when I go to the specific page...
 That error might happen because of leftover LocalStorage configurations
 

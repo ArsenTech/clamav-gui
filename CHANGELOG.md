@@ -24,6 +24,11 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
   - Validated desktop entry and icon metadata.
 - Simplified settings page scrolling with a sticky header.
 - Improved translation fallback behavior to display fallback text instead of empty strings (`""`).
+### Documentation
+- Updated the Usage Guide with ClamAV Path Settings, Freshclam configuration, and Settings Search.
+- Updated the Installation Guide with the three-step initial ClamAV setup process.
+- Improved troubleshooting instructions for ClamAV path detection on Windows and Linux.
+- Updated the Translation Guide with the new `i18n:sync-keys-with-base` command and fallback translation behavior.
 
 [1.0.8]: https://github.com/ArsenTech/clamav-gui/releases/tag/v1.0.8
 
