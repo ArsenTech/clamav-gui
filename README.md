@@ -151,6 +151,24 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [![Vite][vite-shield]][vite-url]
 - [![Rust][rust-shield]][rust-url]
 - [![React Router][react-router-shield]][react-router-url]
+
+[tauri-shield]: https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=Tauri&logoColor=white
+[tauri-url]: https://tauri.app/
+[react-shield]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
+[react-url]: https://react.dev/
+[shadcn-shield]: https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white
+[shadcn-url]: https://ui.shadcn.com/
+[tailwind-shield]: https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white
+[tailwind-url]: https://tailwindcss.com/
+[typescript-shield]: https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white
+[typescript-url]: https://www.typescriptlang.org/
+[vite-shield]: https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E
+[vite-url]: https://vite.dev/
+[rust-shield]: https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white
+[rust-url]: https://rust-lang.org/
+[react-router-shield]: https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white
+[react-router-url]: https://reactrouter.com
+
 ### Download
 You can find the latest stable version of the ClamAV GUI right here
 
@@ -209,29 +227,32 @@ ClamAV is a trademark of Cisco Systems, Inc. This project is an independent, ope
 > Patreon [ArsenTech][patreon-url] &nbsp;&middot;&nbsp;
 > [ArsenTech's Website][website-url]
 
-<!-- Markdown Links -->
-[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
-[star-history-url]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
-[contributors-shield]: https://img.shields.io/github/contributors/ArsenTech/clamav-gui.svg?style=for-the-badge&color=%2322b455
-[contributors-url]: https://github.com/ArsenTech/clamav-gui/graphs/contributors
-[top-contributors]: https://contrib.rocks/image?repo=ArsenTech/clamav-gui
-[forks-shield]: https://img.shields.io/github/forks/ArsenTech/clamav-gui.svg?style=for-the-badge&color=%2322b455
-[forks-url]: https://github.com/ArsenTech/clamav-gui/network/members
-[stars-shield]: https://img.shields.io/github/stars/ArsenTech/clamav-gui.svg?style=for-the-badge&color=%2322b455
-[stars-url]: https://github.com/ArsenTech/clamav-gui/stargazers
-[issues-shield]: https://img.shields.io/github/issues/ArsenTech/clamav-gui.svg?style=for-the-badge
-[issues-url]: https://github.com/ArsenTech/clamav-gui/issues
-[license-shield]: https://img.shields.io/github/license/ArsenTech/clamav-gui?color=%2322b455&style=for-the-badge
-[license-url]: https://github.com/ArsenTech/clamav-gui/blob/main/LICENSE.md
+<!-- Markdown Badges -->
 [version-shield]: https://img.shields.io/github/package-json/v/ArsenTech/clamav-gui?style=for-the-badge
+[contributors-shield]: https://img.shields.io/github/contributors/ArsenTech/clamav-gui.svg?style=for-the-badge&color=%2322b455
+[forks-shield]: https://img.shields.io/github/forks/ArsenTech/clamav-gui.svg?style=for-the-badge&color=%2322b455
+[stars-shield]: https://img.shields.io/github/stars/ArsenTech/clamav-gui.svg?style=for-the-badge&color=%2322b455
+[issues-shield]: https://img.shields.io/github/issues/ArsenTech/clamav-gui.svg?style=for-the-badge
+[license-shield]: https://img.shields.io/github/license/ArsenTech/clamav-gui?color=%2322b455&style=for-the-badge
 [downloads-shield]: https://img.shields.io/github/downloads/ArsenTech/clamav-gui/total?style=for-the-badge&label=Total%20Downloads&color=%2322b455
-[downloads-url]:https://github.com/ArsenTech/clamav-gui/releases
 [status-shield]: https://img.shields.io/github/actions/workflow/status/ArsenTech/clamav-gui/build.yml?style=for-the-badge
-[status-url]: https://github.com/ArsenTech/clamav-gui/actions/workflows/build.yml
 [commits-since-shield]: https://img.shields.io/github/commits-since/ArsenTech/clamav-gui/latest?style=for-the-badge&color=%2322b455&label=Commits%20since%20latest%20version
 [created-at-shield]: https://img.shields.io/github/created-at/ArsenTech/clamav-gui?style=for-the-badge
 [repo-size-shield]: https://img.shields.io/github/repo-size/ArsenTech/clamav-gui?style=for-the-badge
 [download-shield]: https://img.shields.io/github/downloads/ArsenTech/clamav-gui/latest/total?style=for-the-badge&label=Download&color=%2322b455
+[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge
+
+<!-- Markdown Links -->
+[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
+[star-history-url]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
+[contributors-url]: https://github.com/ArsenTech/clamav-gui/graphs/contributors
+[top-contributors]: https://contrib.rocks/image?repo=ArsenTech/clamav-gui
+[forks-url]: https://github.com/ArsenTech/clamav-gui/network/members
+[stars-url]: https://github.com/ArsenTech/clamav-gui/stargazers
+[issues-url]: https://github.com/ArsenTech/clamav-gui/issues
+[license-url]: https://github.com/ArsenTech/clamav-gui/blob/main/LICENSE.md
+[downloads-url]:https://github.com/ArsenTech/clamav-gui/releases
+[status-url]: https://github.com/ArsenTech/clamav-gui/actions/workflows/build.yml
 [download-url]: https://github.com/ArsenTech/clamav-gui/releases/latest
 [code-of-conduct-url]: https://github.com/ArsenTech/clamav-gui/blob/main/docs/CODE_OF_CONDUCT.md
 [contributing-url]: https://github.com/ArsenTech/clamav-gui/blob/main/docs/CONTRIBUTING.md
@@ -239,25 +260,6 @@ ClamAV is a trademark of Cisco Systems, Inc. This project is an independent, ope
 [website-url]: https://arsentech-yt.vercel.app
 [sponsors-list]: https://raw.githubusercontent.com/ArsenTech/clamav-gui/main/public/sponsors/sponsors.svg
 [sponsors-link]: https://github.com/sponsors/ArsenTech
-[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge
-
-<!-- Languages -->
-[tauri-shield]: https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=Tauri&logoColor=white
-[tauri-url]: https://tauri.app/
-[react-shield]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-[react-url]: https://react.dev/
-[shadcn-shield]: https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white
-[shadcn-url]: https://ui.shadcn.com/
-[tailwind-shield]: https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white
-[tailwind-url]: https://tailwindcss.com/
-[typescript-shield]: https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white
-[typescript-url]: https://www.typescriptlang.org/
-[vite-shield]: https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E
-[vite-url]: https://vite.dev/
-[rust-shield]: https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white
-[rust-url]: https://rust-lang.org/
-[react-router-shield]: https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white
-[react-router-url]: https://reactrouter.com
 
 <!-- External Links -->
 [yt-shield]: https://img.shields.io/badge/ArsenTech%20-222222.svg?&style=for-the-badge&logo=YouTube&logoColor=%23FF0000
