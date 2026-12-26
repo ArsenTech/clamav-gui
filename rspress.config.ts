@@ -10,7 +10,7 @@ export default defineConfig({
   icon: '/logo-icon.png',
   logo: {
     light: '/logo-light.png',
-    dark: '/logo-dark-logo.png',
+    dark: '/logo-dark.png',
   },
   locales: [
     {
