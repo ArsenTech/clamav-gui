@@ -7,10 +7,10 @@ export default defineConfig({
   title: 'ClamAV GUI',
   description: 'A documentation site of ArsenTech\'s ClamAV GUI',
   lang: 'en',
-  icon: '/logo-icon.webp',
+  icon: '/logo-icon.png',
   logo: {
-    light: '/logo-light.webp',
-    dark: '/logo-dark-logo.webp',
+    light: '/logo-light.png',
+    dark: '/logo-dark-logo.png',
   },
   locales: [
     {
