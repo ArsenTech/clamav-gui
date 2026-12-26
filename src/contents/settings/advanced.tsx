@@ -49,9 +49,9 @@ export default function AdvancedSettings({scanProfile}: SettingsProps){
                          getSettingsByKey("closeButtonBehavior"),
                          getSettingsByKey("clamAvPath")
                     ])
-                    setPaths(val=>!storedPaths ? val : storedPaths)
-                    setCloseBehavior(val=>!storedCloseBahvior ? val : storedCloseBahvior)
-                    setClamAvPath(val=>!storedClamAvPath ? val : storedClamAvPath)
+                    setPaths(val=>storedPaths ?? val)
+                    setCloseBehavior(val=>storedCloseBahvior ?? val)
+                    setClamAvPath(val=>storedClamAvPath ?? val)
                } catch (err){
                     toast.error(messageTxt("fetch-error.realtime-paths"),{
                          description: getErrorMessage(err, backendTxt)

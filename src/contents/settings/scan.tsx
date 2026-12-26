@@ -40,7 +40,7 @@ export default function ScanSettings({scanProfile}: SettingsProps){
                          getSettingsByKey("exclusions"),
                          getSettingsByKey("includeMacSystemExclusions")
                     ])
-                    setExclusions(val=>!storedExclusions ? val : storedExclusions)
+                    setExclusions(val=>storedExclusions ?? val)
                     setIncludeMacSystemExclusions(storedIncludeMacExclusions ?? DEFAULT_BACKEND_SETTINGS.includeMacSystemExclusions)
                } catch (err){
                     toast.error(messageTxt("exclusions"),{
