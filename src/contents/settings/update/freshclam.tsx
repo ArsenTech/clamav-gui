@@ -12,7 +12,10 @@ import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
 import { openPath } from "@tauri-apps/plugin-opener";
 
-export default function FreshclamSettings(){
+interface FreshclamSettingsProps{
+     className?: string
+}
+export default function FreshclamSettings({className}: FreshclamSettingsProps){
      const { getSettingsByKey, setSettingsbyKey } = useBackendSettings();
      const [configPath, setConfigPath] = useState("");
      const [status, setStatus] = useState<FreshclamStatus | null>(null);
@@ -46,13 +49,13 @@ export default function FreshclamSettings(){
                });
           }
      };
-     // TODO: Translate the entries and add them into settings/keys.ts
      return (
           <SettingsItem
                Icon={Cog}
                title={t("title")}
                className="space-y-4"
                id="freshclam-settings"
+               containerClassName={className}
           >
                <div className="flex justify-between items-center gap-2">
                     <div className="flex items-center gap-2">

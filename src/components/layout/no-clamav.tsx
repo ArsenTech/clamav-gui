@@ -9,10 +9,12 @@ import { Trans, useTranslation } from "react-i18next";
 import LanguageSelector from "@/i18n/languages";
 import LoadingButton from "../loading-button";
 import { getRandomEmoji } from "@/lib/helpers";
+import ConfigureFreshclam from "./steps/freshclam";
 
 const steps = [
      { alias: "installation", element: <Installation/> },
-     { alias: "add-to-path", element: <AddPath/> }
+     { alias: "add-to-path", element: <AddPath/> },
+     { alias: "configure-freshclam", element: <ConfigureFreshclam/> }
 ] as const
 
 interface Props{

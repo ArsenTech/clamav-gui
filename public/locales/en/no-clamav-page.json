@@ -34,6 +34,10 @@
           },
           "check-step": "Once ClamAV is installed and detectable, click on the <bold>Check Availability</bold> button below to activate the ClamAV GUI for free"
      },
+     "configure-freshclam": {
+          "title": "Configure freshclam",
+          "info": "Configure Freshclam and update virus definitions before running your first scan."
+     },
      "buttons": {
           "prev": "Previous",
           "next": "Next",

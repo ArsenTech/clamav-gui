@@ -12,12 +12,13 @@ interface Props{
      description?: string,
      button?: React.JSX.Element,
      type?: DesignType,
-     id?: string
+     id?: string,
+     containerClassName?: string
 }
-export default function SettingsItem({children, Icon, title, className, description, button, type="default", id}: Props){
+export default function SettingsItem({children, Icon, title, className, description, button, type="default", id, containerClassName}: Props){
      const borderColor = cn(type==="default" ? "border-border" : "border-destructive")
      return (
-          <Card className={borderColor} id={id}>
+          <Card className={cn(borderColor,containerClassName)} id={id}>
                <CardHeader>
                     <div className="flex items-between justify-center gap-2 w-full">
                          <div className="space-y-2 w-full">

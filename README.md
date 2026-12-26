@@ -83,19 +83,17 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [ ] Silent Scheduled Scans Settings (Another Attempt)
 - [ ] Tray & Startup Settings
   - [ ] Minimized Auto Start setting ([#12](https://github.com/ArsenTech/clamav-gui/issues/12))
-- [ ] ClamAV Initial Setup
+- [X] ClamAV Initial Setup
   - [X] Detect missing/unconfigured `freshclam.conf`
-  - [ ] Provide platform-appropriate configuration defaults
   - [X] Configure virus definition updates
-  - [ ] Run initial `freshclam` update during setup
-    - [ ] Add Freshclam configuration as Step 4
-    - [ ] Reuse the existing definitions updater
+  - [X] Run initial `freshclam` update during setup
+    - [X] Add Freshclam configuration as Step 3
+    - [X] Reuse the existing definitions updater
   - [X] Provide actionable permission/configuration errors
   - [X] Investigate and possibly fix ClamAV availability detection
-- [ ] Investigate Linux AppImage packaging compliance
+- [X] Investigate Linux AppImage packaging compliance
   - [X] Add/fix missing `.DirIcon`
   - [X] Review AppImage desktop/icon metadata
-  - [ ] Retest AppImage catalog submission
 - [X] Ability to search settings
 
 #### v1.0.9
@@ -131,6 +129,8 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 #### Investigation / non-blocking
 - [ ] Verify detection name and affected ClamAV versions
   - Not blocking final v1.0.7 unless confirmed data is available
+- [ ] Provide platform-appropriate freshclam configuration defaults
+- [ ] Retest AppImage catalog submission after publishing v1.0.8
 
 #### Nice to have
 - [ ] Continue writing the Troubleshooting Guide once it has new or missing info
