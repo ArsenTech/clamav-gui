@@ -34,7 +34,7 @@ When submitting a PR:
    ```
 2. Keep commits small and meaningful.
 3. Ensure the app builds and passes linting/tests.
-4. Update docs (README, CHANGELOG) if you changed behavior or added features.
+4. Update docs (README, CHANGELOG) on the `docs-site` branch if you changed behavior or added features.
 5. Open the PR and describe what you changed and why.
 
 If your PR affects:
@@ -55,7 +55,7 @@ Please mention whether it should be included in the next release. Small improvem
 We recommend following the [Conventional Commits](https://www.conventionalcommits.org/) format:
 - `feat:` for new features
 - `fix:` for bug fixes
-- `docs:` for documentation
+- `docs:` for documentation on the `docs-site` branch
 - `refactor:` for code improvements
 - `chore:` for maintenance
 
