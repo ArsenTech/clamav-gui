@@ -113,7 +113,7 @@ export default function AboutContent(){
                               <Code/>
                               {t("buttons.contribute")}
                          </Button>
-                         <Button variant="outline" className="flex-1" onClick={async()=>await openUrl("https://github.com/ArsenTech/clamav-gui/tree/main/public/locales")}>
+                         <Button variant="outline" className="flex-1" onClick={async()=>await openUrl("https://arsentech.github.io/clamav-gui/contributing/translation")}>
                               <Languages/>
                               {t("buttons.translate")}
                          </Button>

@@ -158,12 +158,23 @@ You can find the latest stable version of the ClamAV GUI right here
 
 ## Usage Manual
 Full documentation is available here:
-➡️ [Documentation][docs-url]
-  - [Usage Guide](./docs/usage.md)
-  - [Installation Guide](./docs/installation.md)
-  - [Troubleshooting](./docs/troubleshooting.md)
-  - [FAQs](./docs/faq.md)
-  - [Translation Guide](./docs/translation.md)
+
+➡️ [ClamAV GUI Documentation][docs-url]
+
+- [Installation Guide][installation-url]
+- [Usage Guide][usage-url]
+- [Features][features-url]
+- [Troubleshooting][troubleshooting-url]
+- [FAQs][faq-url]
+- [Translation Guide][translation-url]
+
+[docs-url]: https://arsentech.github.io/clamav-gui/
+[installation-url]: https://arsentech.github.io/clamav-gui/getting-started/installation
+[usage-url]: https://arsentech.github.io/clamav-gui/getting-started/usage
+[features-url]: https://arsentech.github.io/clamav-gui/features
+[troubleshooting-url]: https://arsentech.github.io/clamav-gui/troubleshooting
+[faq-url]: https://arsentech.github.io/clamav-gui/faq
+[translation-url]: https://arsentech.github.io/clamav-gui/contributing/translation
 
 ## Versioning
 This website follows [Semantic Versioning](https://semver.org/). You can view the full [Changelog][changelog-url] for details on each website version.
@@ -226,7 +237,6 @@ ClamAV is a trademark of Cisco Systems, Inc. This project is an independent, ope
 [contributing-url]: https://github.com/ArsenTech/clamav-gui/blob/main/docs/CONTRIBUTING.md
 [changelog-url]: https://github.com/ArsenTech/clamav-gui/blob/main/CHANGELOG.md
 [website-url]: https://arsentech-yt.vercel.app
-[docs-url]: https://github.com/ArsenTech/clamav-gui/blob/main/docs/README.md
 [sponsors-list]: https://raw.githubusercontent.com/ArsenTech/clamav-gui/main/public/sponsors/sponsors.svg
 [sponsors-link]: https://github.com/sponsors/ArsenTech
 [sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge

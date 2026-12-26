@@ -8,23 +8,11 @@
 
 <h1 align="center">ArsenTech's ClamAV GUI Documentation</h1>
 
-Welcome to the documentation of **ArsenTech's ClamAV GUI** version 1.0.7!
+The documentation has moved to a dedicated website.
 
-Here are some quick links to get you started:
-- To use the ClamAV GUI, continue to the [Usage Guide](./usage.md)
-- To install the GUI on your device, See the [Installation Guide](./installation.md)
-- Having Problems? See [Troubleshooting](./troubleshooting.md)
+📖 **[Visit the official documentation](https://arsentech.github.io/clamav-gui/)**
 
----
-### Navigation
-- Docs
-  - [Usage Guide](./usage.md)
-  - [Installation Guide](./installation.md)
-  - [Troubleshooting](./troubleshooting.md)
-  - [FAQs](./faq.md)
-  - [Translation Guide](./translation.md)
-  - [Contribution Guide](./CONTRIBUTING.md)
-- [← Back to README](../README.md)
+For development and contributions, see the [main repository](../README.md).
 
 > GitHub [@ArsenTech][github-url] &nbsp;&middot;&nbsp;
 > YouTube [@ArsenTech][yt-url] &nbsp;&middot;&nbsp;
