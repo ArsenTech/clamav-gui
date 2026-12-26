@@ -104,21 +104,14 @@ pub fn get_freshclam_config(custom_path: Option<String>) -> Result<Option<PathBu
     let Some(path) = custom_path.filter(|p| !p.trim().is_empty()) else {
         return Ok(None);
     };
-
     let path = PathBuf::from(path);
-
     if !path.is_file() {
         return Err(backend_errors::NO_FRESHCLAM_CONFIG.into());
     }
-
     Ok(Some(path))
 }
 
 pub fn check_freshclam_config(path: &std::path::Path) -> Result<FreshclamStatus, String> {
-    if !path.is_file() {
-        return Err(backend_errors::NO_FRESHCLAM_CONFIG.into());
-        // "Freshclam configuration not found"
-    }
     match std::fs::read_to_string(path) {
         Ok(contents) => {
             if contents.lines().any(|line| line.trim() == "Example") {

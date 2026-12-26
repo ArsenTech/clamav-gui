@@ -61,5 +61,25 @@
                },
                "changelog": "Open Changelog"
           }
+     },
+     "freshclam": {
+          "title": "Freshclam settings",
+          "status": {
+               "ready": "Freshclam is ready",
+               "missing": "Freshclam configuration is missing",
+               "invalid": "Invalid configuration",
+               "permission-denied": "Permission Denied",
+               "unknown": "Unknown"
+          },
+          "configure-btn": "Configure freshclam",
+          "config-path": {
+               "title": "Configuration file",
+               "desc": "The definition updater config file",
+               "placeholder": "Path to freshclam.conf"
+          },
+          "errors": {
+               "unspecified": "Freshclam configuration file is not specified",
+               "open-failed": "Failed to open the Freshclam configuration"
+          }
      }
 }

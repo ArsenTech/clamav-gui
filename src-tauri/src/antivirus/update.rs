@@ -125,15 +125,11 @@ pub fn get_clamav_version(app: tauri::AppHandle) -> Result<String, String> {
         &app,
         SettingKeyString::ClamAvPath,
     )?;
-    let config_path = get_settings_as_string(&app, SettingKeyString::FreshclamPath)?;
-    let freshclam_config = get_freshclam_config(config_path)?;
     let freshclam = get_freshclam_path(custom_path)?;
-    let mut cmd = silent_command(&freshclam);
-    cmd.arg("--stdout");
-    if let Some(config) = freshclam_config {
-        cmd.arg("--config-file").arg(config);
-    }
-    let output = cmd.output().map_err(|e| e.to_string())?;
+    let output = silent_command(&freshclam)
+        .arg("--version")
+        .output()
+        .map_err(|e| e.to_string())?;
     Ok(String::from_utf8_lossy(&output.stdout).trim().to_string())
 }
 
@@ -146,9 +142,8 @@ pub fn get_freshclam_status(
         &app,
         SettingKeyString::FreshclamPath
     )?;
-    match get_freshclam_config(config_path)? {
-        Some(path) => check_freshclam_config(&path),
+    match config_path.filter(|p| !p.trim().is_empty()) {
+        Some(path) => check_freshclam_config(std::path::Path::new(&path)),
         None => Err(backend_errors::NO_AUTO_FRESHCLAM_CONF_DETECTION.into()),
-        // "Automatic Freshclam config detection is not implemented"
     }
 }

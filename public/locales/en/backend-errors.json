@@ -26,7 +26,9 @@
           "no-realtime-paths": "No paths provided for real-time scanning",
           "scan-already-running": "Scan is already running",
           "scan-failed": "Scan failed",
-          "invalid-scan-target": "Invalid scan target: {{path}}"
+          "invalid-scan-target": "Invalid scan target: {{path}}",
+          "no-freshclam-config": "Freshclam configuration not found",
+          "no-auto-freshclam-config": "Automatic Freshclam config detection is not implemented"
      },
      "log": {
           "id-empty": "Log ID cannot be empty",

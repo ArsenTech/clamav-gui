@@ -61,5 +61,25 @@
                },
                "changelog": "Բացել Changelog-ը"
           }
+     },
+     "freshclam": {
+          "title": "Freshclam կարգավորումներ",
+          "status": {
+               "ready": "Freshclam-ը պատրաստ է",
+               "missing": "Freshclam-ի կոնֆիգուրացիան բացակայում է",
+               "invalid": "Անվավեր կոնֆիգուրացիա",
+               "permission-denied": "Թույլտվությունը մերժված է",
+               "unknown": "Անհայտ"
+          },
+          "configure-btn": "Կարգավորել freshclam-ը",
+          "config-path": {
+               "title": "Կոնֆիգուրացիայի ֆայլ",
+               "desc": "Սահմանմանել freshclam-ի կոնֆիգուրացիայի ֆայլը",
+               "placeholder": "freshclam.conf-ի տեղանք"
+          },
+          "errors": {
+               "unspecified": "Freshclam-ի կոնֆիգուրացիայի ֆայլը նշված չէ",
+               "open-failed": "Freshclam-ի կոնֆիգուրացիան բացելը չստացվեց"
+          }
      }
 }

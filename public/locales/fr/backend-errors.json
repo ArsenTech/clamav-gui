@@ -26,7 +26,9 @@
           "no-realtime-paths": "Aucun chemin fourni pour l'analyse en temps réel",
           "scan-already-running": "Une analyse est déjà en cours",
           "scan-failed": "Échec de l'analyse",
-          "invalid-scan-target": "Cible d'analyse non valide : {{path}}"
+          "invalid-scan-target": "Cible d'analyse non valide : {{path}}",
+          "no-freshclam-config": "",
+          "no-auto-freshclam-config": ""
      },
      "log": {
           "id-empty": "L'ID du log ne peut pas être vide",

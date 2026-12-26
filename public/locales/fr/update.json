@@ -61,5 +61,25 @@
                },
                "changelog": "Ouvrir le journal des modifications"
           }
+     },
+     "freshclam": {
+          "title": "",
+          "status": {
+               "ready": "",
+               "missing": "",
+               "invalid": "",
+               "permission-denied": "",
+               "unknown": ""
+          },
+          "configure-btn": "",
+          "config-path": {
+               "title": "",
+               "desc": "",
+               "placeholder": ""
+          },
+          "errors": {
+               "unspecified": "",
+               "open-failed": ""
+          }
      }
 }

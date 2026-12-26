@@ -61,5 +61,25 @@
                },
                "changelog": "Открыть Changelog"
           }
+     },
+     "freshclam": {
+          "title": "Настройки Freshclam",
+          "status": {
+               "ready": "Freshclam готов",
+               "missing": "Отсутствует конфигурация Freshclam",
+               "invalid": "Неверная конфигурация",
+               "permission-denied": "Отказано в доступе",
+               "unknown": "Неизвестно"
+          },
+          "configure-btn": "Настроить freshclam",
+          "config-path": {
+               "title": "Файл конфигурации",
+               "desc": "Файл конфигурации обновления определений",
+               "placeholder": "Путь к freshclam.conf"
+          },
+          "errors": {
+               "unspecified": "Файл конфигурации Freshclam не указан",
+               "open-failed": "Не удалось открыть конфигурацию Freshclam"
+          }
      }
 }

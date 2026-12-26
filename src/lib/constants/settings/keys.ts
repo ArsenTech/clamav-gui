@@ -47,5 +47,7 @@ export const GET_SETTINGS_KEYS = (t: TFunction<"settings">, updateTxt: TFunction
      [SettingsTab.Update]: [
           {key: "definitions", name: updateTxt("definitions.title")},
           {key: "gui", name: updateTxt("gui.title")},
+          {key: "freshclam-settings", name: updateTxt("freshclam.title")},
+          {key: "freshclam-path", name: updateTxt("freshclam.config-path.title")}
      ] as const,
 })

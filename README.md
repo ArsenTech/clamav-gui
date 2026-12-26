@@ -84,12 +84,12 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [ ] Tray & Startup Settings
   - [ ] Minimized Auto Start setting ([#12](https://github.com/ArsenTech/clamav-gui/issues/12))
 - [ ] ClamAV Initial Setup
-  - [ ] Detect missing/unconfigured `freshclam.conf`
+  - [X] Detect missing/unconfigured `freshclam.conf`
   - [ ] Provide platform-appropriate configuration defaults
-  - [ ] Configure virus definition updates
+  - [X] Configure virus definition updates
   - [ ] Run initial `freshclam` update
-  - [ ] Provide actionable permission/configuration errors
-  - [ ] Investigate and possibly fix ClamAV availability detection
+  - [X] Provide actionable permission/configuration errors
+  - [X] Investigate and possibly fix ClamAV availability detection
 - [ ] Investigate Linux AppImage packaging compliance
   - [X] Add/fix missing `.DirIcon`
   - [X] Review AppImage desktop/icon metadata
@@ -134,10 +134,10 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
 - [ ] Continue writing the Troubleshooting Guide once it has new or missing info
 - [ ] Continue writing the FAQ section once it has new or missing info
 - [ ] Translate new parts after running `npm run i18n:missing-keys [lang-codes]`
-  - [ ] **🇫🇷 French** (`fr`) — 99%
-  - [ ] **🇵🇱 Polish** (`pl`) — 83%
-  - [ ] **🇹🇷 Turkish** (`tr`) — 99%
-  - [ ] **🇨🇳 Mandarin Chinese** (`zh-CN`) — 91%
+  - [ ] **🇫🇷 French** (`fr`) — 97%
+  - [ ] **🇵🇱 Polish** (`pl`) — 82%
+  - [ ] **🇹🇷 Turkish** (`tr`) — 97%
+  - [ ] **🇨🇳 Mandarin Chinese** (`zh-CN`) — 89%
 
 ### Built With
 - [![Tauri][tauri-shield]][tauri-url]

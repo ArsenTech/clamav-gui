@@ -23,6 +23,7 @@ import FreshclamSettings from "./freshclam";
 export default function UpdateSettings(){
      const [updateState, setUpdateState] = useState<IDefsUpdaterState>(INITIAL_DEF_UPDATE_STATE);
      const [clamAvVersion, setClamavVersion] = useState<IClamAvVersion|null>(()=>JSON.parse(localStorage.getItem("clamav-version") as string) || null);
+     const [isCheckingDefs, setIsCheckingDefs] = useState(true);
      const {t} = useTranslation("update");
      const {t: backendTxt} = useTranslation("backend-errors");
      const {dateFns} = useLocale();
@@ -44,7 +45,10 @@ export default function UpdateSettings(){
           (async()=>{
                try{
                     const clamAvVersion = await getClamAvVersion();
-                    if(!clamAvVersion) return;
+                    if (!clamAvVersion) {
+                         setState({ isRequired: true });
+                         return;
+                    }
                     const stored = localStorage.getItem("last-updated");
                     setState({
                          lastUpdated: stored
@@ -57,6 +61,8 @@ export default function UpdateSettings(){
                     setState({
                          isRequired: true,
                     });
+               } finally {
+                    setIsCheckingDefs(false);
                }
           })()
      },[])
@@ -96,11 +102,10 @@ export default function UpdateSettings(){
           }
      },[])
      const {isRequired, exitMsg, lastUpdated, isUpdatingDefs} = updateState
-     const isInitializing = !lastUpdated && !isUpdatingDefs
-     const Icon = (isUpdatingDefs || isInitializing) ? Spinner : !isRequired ? CheckCircle : AlertCircle;
+     const Icon = (isUpdatingDefs || isCheckingDefs) ? Spinner : !isRequired ? CheckCircle : AlertCircle;
      const {status, currProgress, relaunchApp, updateGUI, isChecking, isUpdating, openReleaseNotes, checkForUpdates} = useGuiUpdater()
      const exitCodes = t("definitions.exit-codes",{returnObjects: true});
-     const definitionsText = useMemo(()=>isUpdatingDefs ? "updating" : isInitializing ? "checking" : isRequired ? "outdated" : "updated",[isUpdatingDefs,isInitializing,isRequired])
+     const definitionsText = useMemo(()=>isUpdatingDefs ? "updating" : isCheckingDefs ? "checking" : isRequired ? "outdated" : "updated",[isUpdatingDefs,isCheckingDefs,isRequired])
      return (
           <div className="px-1 py-2 space-y-3">
                <SettingsItem
@@ -152,12 +157,12 @@ export default function UpdateSettings(){
                     id="definitions"
                >
                     <div className="flex justify-center items-center gap-4">
-                         <Icon className={cn("size-12",isRequired ? "text-destructive" : "text-emerald-600", (isUpdatingDefs || isInitializing) && "text-muted-foreground")}/>
+                         <Icon className={cn("size-12",isRequired ? "text-destructive" : "text-emerald-600", (isUpdatingDefs || isCheckingDefs) && "text-muted-foreground")}/>
                          <div className="text-center sm:text-left space-y-0.5">
                               <h2 className={cn(
                                    "text-xl md:text-2xl lg:text-3xl xl:text-[32px] font-semibold",
                                    isRequired && !isUpdatingDefs ? "text-red-900 dark:text-red-300" :
-                                   (isUpdatingDefs || isInitializing) ? "text-muted-foreground" :
+                                   (isUpdatingDefs || isCheckingDefs) ? "text-muted-foreground" :
                                    "text-emerald-900 dark:text-emerald-300")}
                               >{t(`definitions.status.${definitionsText}`)}</h2>
                               {lastUpdated && (
