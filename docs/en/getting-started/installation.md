@@ -15,7 +15,7 @@
 - [**ClamAV Engine**](https://www.clamav.net/) to make the ClamAV GUI work
 
 ## Downloading the GUI
-Download the latest version of ClamAV GUI from the Repo's Releases section
+Download the latest version of ClamAV GUI from the [Repo's Releases section](https://github.com/ArsenTech/clamav-gui/releases/latest)
 ### Windows
 Launch a Command Prompt Window and use the `certutil` command to verify the download:
 ```cmd

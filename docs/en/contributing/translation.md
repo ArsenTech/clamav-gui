@@ -212,7 +212,7 @@ Once the translation is reviewed and merged, your language contribution will be 
 ## Synchronizing translation keys
 
 Run the following command to add missing keys from English:
-```
+```bash
 npm run i18n:sync-keys-with-base fr
 ```
 Missing translations are inserted as empty strings.

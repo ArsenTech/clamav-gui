@@ -21,17 +21,18 @@ export default defineConfig({
     },
   ],
   themeConfig: {
+    lastUpdated: true,
     socialLinks: [
       {
         icon: 'github',
-        mode: 'link',
+        mode: 'github-stars',
         content: 'https://github.com/ArsenTech/clamav-gui',
       },
       {
         icon: "youtube",
         mode: "link",
         content: "https://www.youtube.com/@ArsenTech"
-      }
+      },
     ],
   },
 });
