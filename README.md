@@ -201,6 +201,10 @@ This website follows [Semantic Versioning](https://semver.org/). You can view th
 Check out our awesome sponsors! ❤️
 [![Sponsors List][sponsors-list]][sponsors-link]
 
+[sponsors-list]: https://raw.githubusercontent.com/ArsenTech/clamav-gui/main/public/sponsors/sponsors.svg
+[sponsors-link]: https://github.com/sponsors/ArsenTech
+[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge
+
 ## Contributing
 Contributions are Always Welcome! Please read both [Code of Conduct][code-of-conduct-url] and [CONTRIBUTING.md][contributing-url] before contributing.
 ### Top Contributors
@@ -208,6 +212,9 @@ Contributions are Always Welcome! Please read both [Code of Conduct][code-of-con
 
 ## Star History
 [![Star History Chart][star-history-chart]][star-history-url]
+
+[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
+[star-history-url]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
 
 ## License
 This project is licensed under the [GNU General Public License v3.0 or later][license-url].
@@ -240,11 +247,8 @@ ClamAV is a trademark of Cisco Systems, Inc. This project is an independent, ope
 [created-at-shield]: https://img.shields.io/github/created-at/ArsenTech/clamav-gui?style=for-the-badge
 [repo-size-shield]: https://img.shields.io/github/repo-size/ArsenTech/clamav-gui?style=for-the-badge
 [download-shield]: https://img.shields.io/github/downloads/ArsenTech/clamav-gui/latest/total?style=for-the-badge&label=Download&color=%2322b455
-[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86&style=for-the-badge
 
 <!-- Markdown Links -->
-[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
-[star-history-url]: https://api.star-history.com/svg?repos=ArsenTech/clamav-gui&type=Date
 [contributors-url]: https://github.com/ArsenTech/clamav-gui/graphs/contributors
 [top-contributors]: https://contrib.rocks/image?repo=ArsenTech/clamav-gui
 [forks-url]: https://github.com/ArsenTech/clamav-gui/network/members
@@ -258,8 +262,6 @@ ClamAV is a trademark of Cisco Systems, Inc. This project is an independent, ope
 [contributing-url]: https://github.com/ArsenTech/clamav-gui/blob/main/docs/CONTRIBUTING.md
 [changelog-url]: https://github.com/ArsenTech/clamav-gui/blob/main/CHANGELOG.md
 [website-url]: https://arsentech-yt.vercel.app
-[sponsors-list]: https://raw.githubusercontent.com/ArsenTech/clamav-gui/main/public/sponsors/sponsors.svg
-[sponsors-link]: https://github.com/sponsors/ArsenTech
 
 <!-- External Links -->
 [yt-shield]: https://img.shields.io/badge/ArsenTech%20-222222.svg?&style=for-the-badge&logo=YouTube&logoColor=%23FF0000
