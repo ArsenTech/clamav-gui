@@ -1,6 +1,6 @@
 # ClamAV GUI Documentation
 
-The official documentation website for [ArsenTech's ClamAV GUI](https://github.com/ArsenTech/clamav-gui), built using [Rspress](https://rspress.rs/).
+The official documentation website for [ArsenTech's ClamAV GUI][repo-url], built using [Rspress](https://rspress.rs/).
 
 **📖 Documentation Preview:** [https://arsentech.github.io/clamav-gui/](https://arsentech.github.io/clamav-gui/)
 
