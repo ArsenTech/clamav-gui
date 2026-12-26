@@ -29,7 +29,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Updated the Installation Guide with the three-step initial ClamAV setup process.
 - Improved troubleshooting instructions for ClamAV path detection on Windows and Linux.
 - Updated the Translation Guide with the new `i18n:sync-keys-with-base` command and fallback translation behavior.
-- Migrated documentation to a dedicated [Rspress-powered website](https://arsentech.github.io/clamav-gui/) with improved navigation and search.
+- Migrated documentation to a dedicated [Rspress-powered website](https://arsentech.github.io/clamav-gui/) with improved navigation and search - Acknowledged [#8](https://github.com/ArsenTech/clamav-gui/discussions/8)
 
 [1.0.8]: https://github.com/ArsenTech/clamav-gui/releases/tag/v1.0.8
 
