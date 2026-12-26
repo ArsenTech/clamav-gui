@@ -87,7 +87,9 @@ Built with Tauri, React, and modern desktop and web tools. This software is prov
   - [X] Detect missing/unconfigured `freshclam.conf`
   - [ ] Provide platform-appropriate configuration defaults
   - [X] Configure virus definition updates
-  - [ ] Run initial `freshclam` update
+  - [ ] Run initial `freshclam` update during setup
+    - [ ] Add Freshclam configuration as Step 4
+    - [ ] Reuse the existing definitions updater
   - [X] Provide actionable permission/configuration errors
   - [X] Investigate and possibly fix ClamAV availability detection
 - [ ] Investigate Linux AppImage packaging compliance
