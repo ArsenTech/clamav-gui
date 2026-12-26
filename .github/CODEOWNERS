@@ -19,6 +19,7 @@ LICENSE.md                    @ArsenTech
 docs/**                       @ArsenTech
 CHANGELOG.md                  @ArsenTech
 .gitignore                    @ArsenTech
+.github/release-template.md   @ArsenTech
 
 # Credits data
 src/components/credits.tsx    @ArsenTech
