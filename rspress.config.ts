@@ -35,7 +35,7 @@ export default defineConfig({
       },
     ],
     footer: {
-      message: `© ${new Date().getFullYear()} <a href="https://github.com/ArsenTech">ArsenTech</a>`,
+      message: `© ${new Date().getFullYear()} <a href="https://github.com/ArsenTech" target="_blank" rel="noopener nofollow noreferrer">ArsenTech</a>`,
     },
   },
 });
