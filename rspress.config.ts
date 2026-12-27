@@ -34,5 +34,8 @@ export default defineConfig({
         content: "https://www.youtube.com/@ArsenTech"
       },
     ],
+    footer: {
+      message: `© ${new Date().getFullYear()} <a href="https://github.com/ArsenTech">ArsenTech</a>`,
+    },
   },
 });
