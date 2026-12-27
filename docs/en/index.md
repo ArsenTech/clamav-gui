@@ -11,7 +11,7 @@ hero:
       text: Get Started
       link: /getting-started/installation
     - theme: alt
-      text: Download ClamAV GUI
+      text: Download
       link: https://github.com/ArsenTech/clamav-gui/releases/latest
     - theme: alt
       text: GitHub
